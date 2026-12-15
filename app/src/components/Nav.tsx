@@ -1,4 +1,8 @@
+'use client'
+
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import { useTheme } from './ThemeProvider'
 import ThemeToggle from './ThemeToggle'
 
 const NAV_LINKS = [
@@ -11,6 +15,27 @@ const NAV_LINKS = [
 ]
 
 export default function Nav() {
+  const pathname = usePathname()
+  const { preference, setPreference } = useTheme()
+  if (pathname === '/') {
+    return (
+      <header className="calculator-mast">
+        <div className="calculator-width">
+          <Link className="calculator-brand" href="/"><span>Token</span>Rate</Link>
+          <nav aria-label="Main navigation">
+            <Link href="/models">Models</Link>
+            <Link href="/tools">Tools</Link>
+            <Link href="/blog">Guides</Link>
+            <select aria-label="Appearance" value={preference} onChange={event => setPreference(event.target.value as typeof preference)}>
+              <option value="system">System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </nav>
+        </div>
+      </header>
+    )
+  }
   return (
     <header className="sticky top-0 z-40 bg-zinc-50/80 dark:bg-zinc-950/80 backdrop-blur border-b border-zinc-200 dark:border-zinc-800">
       <div className="mx-auto max-w-5xl px-5 h-14 flex items-center justify-between gap-3">

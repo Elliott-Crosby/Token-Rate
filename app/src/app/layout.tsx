@@ -83,7 +83,7 @@ export default function RootLayout({
           <JsonLd key={i} data={s} />
         ))}
         <ThemeProvider>
-          <div className="h-0.5 w-full bg-gradient-to-r from-emerald-500 via-emerald-400 to-sky-400" />
+          <div className="site-accent h-0.5 w-full bg-gradient-to-r from-emerald-500 via-emerald-400 to-sky-400" />
           <Nav />
           <main>{children}</main>
           <Footer />

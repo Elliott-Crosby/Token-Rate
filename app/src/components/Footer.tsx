@@ -63,7 +63,7 @@ const FOOTER_COLS = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 mt-16">
+    <footer className="site-footer border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 mt-16">
       <div className="mx-auto max-w-5xl px-6 py-12">
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 mb-12">
           {FOOTER_COLS.map((col) => (
