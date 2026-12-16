@@ -12,8 +12,8 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 262144
   },
   "deepseek/deepseek-v4.1-flash-1214": {
-    "input": 0.3,
-    "output": 1.2,
+    "input": 0.15,
+    "output": 0.6,
     "context": 1048576
   },
   "deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -257,13 +257,13 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 1048576
   },
   "minimax/minimax-m3.1-flash": {
-    "input": 0.15,
-    "output": 0.6,
+    "input": 0.075,
+    "output": 0.3,
     "context": 1048576
   },
   "deepseek/deepseek-v4.1-flash-1017": {
-    "input": 0.036,
-    "output": 0.5,
+    "input": 0.045,
+    "output": 0.25,
     "context": 1048576
   },
   "deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -587,8 +587,8 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 1000000
   },
   "deepseek/deepseek-v4-pro-0813": {
-    "input": 1.32,
-    "output": 3.96,
+    "input": 0.66,
+    "output": 1.98,
     "context": 1048576
   },
   "x-ai/grok-4.6": {
@@ -877,8 +877,8 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 1000000
   },
   "qwen/qwen3.6-35b-a3b": {
-    "input": 0.117,
-    "output": 0.878,
+    "input": 0.12,
+    "output": 0.9,
     "context": 262144
   },
   "qwen/qwen3.6-27b": {
@@ -912,8 +912,8 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 1050000
   },
   "deepseek/deepseek-v4-pro": {
-    "input": 0.5815,
-    "output": 1.5239,
+    "input": 0.8367,
+    "output": 1.5369,
     "context": 1048576
   },
   "deepseek/deepseek-v4-flash": {
@@ -952,8 +952,8 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 202752
   },
   "google/gemma-4-26b-a4b-it": {
-    "input": 0.0765,
-    "output": 0.2295,
+    "input": 0.09,
+    "output": 0.27,
     "context": 262144
   },
   "google/gemma-4-26b-a4b-it:tee": {
@@ -1087,8 +1087,8 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 65536
   },
   "qwen/qwen3.5-35b-a3b": {
-    "input": 0.15,
-    "output": 1,
+    "input": 0.065,
+    "output": 0.75,
     "context": 262144
   },
   "qwen/qwen3.5-27b": {
@@ -1392,8 +1392,8 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 163840
   },
   "qwen/qwen3-vl-235b-a22b-instruct": {
-    "input": 0.2,
-    "output": 0.88,
+    "input": 0.21,
+    "output": 1.9,
     "context": 262144
   },
   "deepseek/deepseek-v3.1-terminus": {
@@ -1407,7 +1407,7 @@ export const LIVE_PRICING: Record<string, { input: number; output: number; conte
     "context": 1000000
   },
   "qwen/qwen3-next-80b-a3b-instruct": {
-    "input": 0.09,
+    "input": 0.1,
     "output": 1.1,
     "context": 262144
   },
@@ -1994,7 +1994,7 @@ export const EXTRA_MODELS: ModelData[] = [
     "relatedSlugs": [
       "qwen3-7-flash",
       "qwen3-8-27b",
-      "qwen3-5-flash-02-23"
+      "qwen3-5-35b-a3b"
     ],
     "openRouterIds": [
       "qwen/qwen4-35b-a3b"
@@ -2146,7 +2146,7 @@ export const EXTRA_MODELS: ModelData[] = [
     "relatedSlugs": [
       "qwen3-8-27b",
       "qwen4-35b-a3b",
-      "qwen3-5-flash-02-23"
+      "qwen3-5-35b-a3b"
     ],
     "openRouterIds": [
       "qwen/qwen3.7-flash"
@@ -2223,7 +2223,7 @@ export const EXTRA_MODELS: ModelData[] = [
     "relatedSlugs": [
       "qwen3-7-flash",
       "qwen4-35b-a3b",
-      "qwen3-5-flash-02-23"
+      "qwen3-5-35b-a3b"
     ],
     "openRouterIds": [
       "qwen/qwen3.8-27b"
@@ -2268,45 +2268,6 @@ export const EXTRA_MODELS: ModelData[] = [
     ],
     "auto": true,
     "variant": false
-  },
-  {
-    "slug": "deepseek-v4-1-flash-1017",
-    "name": "DeepSeek V4.1 Flash 1017",
-    "provider": "DeepSeek",
-    "providerSlug": "deepseek",
-    "inputPricePerMillion": 0.036,
-    "outputPricePerMillion": 0.5,
-    "contextWindow": 1048576,
-    "outputLimit": 943718,
-    "tier": "fast",
-    "updatedAt": "2026-12-16",
-    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name.",
-    "strengths": [
-      "Extremely cheap at $0.036/1M input tokens",
-      "Massive 1M-token context window",
-      "Low latency for high-throughput workloads",
-      "Multimodal: understands images as well as text"
-    ],
-    "weaknesses": [
-      "Less capable than flagship models on complex reasoning",
-      "Quality and availability can vary by hosting provider"
-    ],
-    "useCases": [
-      "High-volume classification",
-      "Text extraction and summarization",
-      "Simple chat and Q&A",
-      "Cost-sensitive pipelines"
-    ],
-    "relatedSlugs": [
-      "deepseek-v4-1-flash",
-      "deepseek-v4-flash-0731",
-      "deepseek-v4-flash"
-    ],
-    "openRouterIds": [
-      "deepseek/deepseek-v4.1-flash-1017"
-    ],
-    "auto": true,
-    "variant": true
   },
   {
     "slug": "command-r7b-12-2024",
@@ -2385,6 +2346,45 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": false
   },
   {
+    "slug": "deepseek-v4-1-flash-1017",
+    "name": "DeepSeek V4.1 Flash 1017",
+    "provider": "DeepSeek",
+    "providerSlug": "deepseek",
+    "inputPricePerMillion": 0.045,
+    "outputPricePerMillion": 0.25,
+    "contextWindow": 1048576,
+    "outputLimit": 943718,
+    "tier": "fast",
+    "updatedAt": "2026-12-16",
+    "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name.",
+    "strengths": [
+      "Extremely cheap at $0.045/1M input tokens",
+      "Massive 1M-token context window",
+      "Low latency for high-throughput workloads",
+      "Multimodal: understands images as well as text"
+    ],
+    "weaknesses": [
+      "Less capable than flagship models on complex reasoning",
+      "Quality and availability can vary by hosting provider"
+    ],
+    "useCases": [
+      "High-volume classification",
+      "Text extraction and summarization",
+      "Simple chat and Q&A",
+      "Cost-sensitive pipelines"
+    ],
+    "relatedSlugs": [
+      "deepseek-v4-1-flash",
+      "deepseek-v4-flash-0731",
+      "deepseek-v4-flash"
+    ],
+    "openRouterIds": [
+      "deepseek/deepseek-v4.1-flash-1017"
+    ],
+    "auto": true,
+    "variant": true
+  },
+  {
     "slug": "lfm-2-5-24b-a2b",
     "name": "LFM2.5-24B-A2B",
     "provider": "Liquid AI",
@@ -2449,8 +2449,8 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
-      "deepseek-v4-flash-0731",
       "deepseek-v4-1-flash-1017",
+      "deepseek-v4-flash-0731",
       "deepseek-v4-flash"
     ],
     "openRouterIds": [
@@ -2527,8 +2527,8 @@ export const EXTRA_MODELS: ModelData[] = [
     ],
     "relatedSlugs": [
       "gemma-3-12b-it",
-      "gemma-4-26b-a4b-it",
-      "gemma-3-27b-it"
+      "gemma-3-27b-it",
+      "gemma-4-26b-a4b-it"
     ],
     "openRouterIds": [
       "google/gemma-3-4b-it"
@@ -2565,8 +2565,8 @@ export const EXTRA_MODELS: ModelData[] = [
     ],
     "relatedSlugs": [
       "gemma-3-4b-it",
-      "gemma-4-26b-a4b-it",
-      "gemma-3-27b-it"
+      "gemma-3-27b-it",
+      "gemma-4-26b-a4b-it"
     ],
     "openRouterIds": [
       "google/gemma-3-12b-it"
@@ -2876,6 +2876,45 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": false
   },
   {
+    "slug": "qwen3-5-35b-a3b",
+    "name": "Qwen3.5-35B-A3B",
+    "provider": "Qwen",
+    "providerSlug": "qwen",
+    "inputPricePerMillion": 0.065,
+    "outputPricePerMillion": 0.75,
+    "contextWindow": 262144,
+    "outputLimit": 131072,
+    "tier": "fast",
+    "updatedAt": "2026-12-16",
+    "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency.",
+    "strengths": [
+      "Extremely cheap at $0.065/1M input tokens",
+      "Large 262K-token context window",
+      "Low latency for high-throughput workloads",
+      "Multimodal: understands images as well as text"
+    ],
+    "weaknesses": [
+      "Less capable than flagship models on complex reasoning",
+      "Quality and availability can vary by hosting provider"
+    ],
+    "useCases": [
+      "High-volume classification",
+      "Text extraction and summarization",
+      "Simple chat and Q&A",
+      "Cost-sensitive pipelines"
+    ],
+    "relatedSlugs": [
+      "qwen3-5-flash-02-23",
+      "qwen3-32b",
+      "qwen3-5-9b"
+    ],
+    "openRouterIds": [
+      "qwen/qwen3.5-35b-a3b"
+    ],
+    "auto": true,
+    "variant": false
+  },
+  {
     "slug": "qwen3-5-flash-02-23",
     "name": "Qwen3.5-Flash",
     "provider": "Qwen",
@@ -2904,9 +2943,9 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
+      "qwen3-5-35b-a3b",
       "qwen3-32b",
-      "qwen3-5-9b",
-      "qwen3-next-80b-a3b-instruct"
+      "qwen3-5-9b"
     ],
     "openRouterIds": [
       "qwen/qwen3.5-flash-02-23"
@@ -3143,6 +3182,45 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": false
   },
   {
+    "slug": "minimax-m3-1-flash",
+    "name": "MiniMax M3.1 Flash",
+    "provider": "MiniMax",
+    "providerSlug": "minimax",
+    "inputPricePerMillion": 0.075,
+    "outputPricePerMillion": 0.3,
+    "contextWindow": 1048576,
+    "outputLimit": 524288,
+    "tier": "fast",
+    "updatedAt": "2026-12-16",
+    "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity.",
+    "strengths": [
+      "Extremely cheap at $0.075/1M input tokens",
+      "Massive 1M-token context window",
+      "Low latency for high-throughput workloads",
+      "Multimodal: understands images as well as text"
+    ],
+    "weaknesses": [
+      "Less capable than flagship models on complex reasoning",
+      "Quality and availability can vary by hosting provider"
+    ],
+    "useCases": [
+      "High-volume classification",
+      "Text extraction and summarization",
+      "Simple chat and Q&A",
+      "Cost-sensitive pipelines"
+    ],
+    "relatedSlugs": [
+      "minimax-m3",
+      "minimax-m2-5",
+      "minimax-m2-7"
+    ],
+    "openRouterIds": [
+      "minimax/minimax-m3.1-flash"
+    ],
+    "auto": true,
+    "variant": false
+  },
+  {
     "slug": "nemotron-3-super-120b-a12b",
     "name": "Nemotron 3 Super",
     "provider": "NVIDIA",
@@ -3219,45 +3297,6 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": false
   },
   {
-    "slug": "gemma-4-26b-a4b-it",
-    "name": "Gemma 4 26B A4B",
-    "provider": "Google",
-    "providerSlug": "google",
-    "inputPricePerMillion": 0.0765,
-    "outputPricePerMillion": 0.2295,
-    "contextWindow": 262144,
-    "outputLimit": 235929,
-    "tier": "fast",
-    "updatedAt": "2026-12-16",
-    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind.",
-    "strengths": [
-      "Extremely cheap at $0.076/1M input tokens",
-      "Large 262K-token context window",
-      "Low latency for high-throughput workloads",
-      "Multimodal: understands images as well as text"
-    ],
-    "weaknesses": [
-      "Less capable than flagship models on complex reasoning",
-      "Quality and availability can vary by hosting provider"
-    ],
-    "useCases": [
-      "High-volume classification",
-      "Text extraction and summarization",
-      "Simple chat and Q&A",
-      "Cost-sensitive pipelines"
-    ],
-    "relatedSlugs": [
-      "gemma-3-27b-it",
-      "gemini-2-5-flash-lite",
-      "gemma-3-4b-it"
-    ],
-    "openRouterIds": [
-      "google/gemma-4-26b-a4b-it"
-    ],
-    "auto": true,
-    "variant": false
-  },
-  {
     "slug": "lfm-3-1-7b",
     "name": "LFM3-1.7B",
     "provider": "Liquid AI",
@@ -3322,8 +3361,8 @@ export const EXTRA_MODELS: ModelData[] = [
     ],
     "relatedSlugs": [
       "qwen3-5-9b",
-      "qwen3-next-80b-a3b-instruct",
-      "qwen3-235b-a22b-2507"
+      "qwen3-235b-a22b-2507",
+      "qwen3-5-35b-a3b"
     ],
     "openRouterIds": [
       "qwen/qwen3-32b"
@@ -3398,9 +3437,9 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
-      "qwen3-next-80b-a3b-instruct",
       "qwen3-235b-a22b-2507",
-      "qwen3-32b"
+      "qwen3-32b",
+      "qwen3-next-80b-a3b-instruct"
     ],
     "openRouterIds": [
       "qwen/qwen3.5-9b"
@@ -3484,21 +3523,22 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": false
   },
   {
-    "slug": "qwen3-next-80b-a3b-instruct",
-    "name": "Qwen3 Next 80B A3B Instruct",
-    "provider": "Qwen",
-    "providerSlug": "qwen",
+    "slug": "gemma-4-26b-a4b-it",
+    "name": "Gemma 4 26B A4B",
+    "provider": "Google",
+    "providerSlug": "google",
     "inputPricePerMillion": 0.09,
-    "outputPricePerMillion": 1.1,
+    "outputPricePerMillion": 0.27,
     "contextWindow": 262144,
-    "outputLimit": 16384,
+    "outputLimit": 235929,
     "tier": "fast",
     "updatedAt": "2026-12-16",
-    "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces.",
+    "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind.",
     "strengths": [
       "Extremely cheap at $0.090/1M input tokens",
       "Large 262K-token context window",
-      "Low latency for high-throughput workloads"
+      "Low latency for high-throughput workloads",
+      "Multimodal: understands images as well as text"
     ],
     "weaknesses": [
       "Less capable than flagship models on complex reasoning",
@@ -3511,12 +3551,12 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
-      "qwen3-235b-a22b-2507",
-      "qwen3-5-9b",
-      "qwen3-32b"
+      "gemma-3-27b-it",
+      "gemini-2-5-flash-lite",
+      "gemma-3-4b-it"
     ],
     "openRouterIds": [
-      "qwen/qwen3-next-80b-a3b-instruct"
+      "google/gemma-4-26b-a4b-it"
     ],
     "auto": true,
     "variant": false
@@ -3587,9 +3627,9 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
-      "qwen3-next-80b-a3b-instruct",
       "qwen3-5-9b",
-      "qwen3-32b"
+      "qwen3-32b",
+      "qwen3-next-80b-a3b-instruct"
     ],
     "openRouterIds": [
       "qwen/qwen3-235b-a22b-2507"
@@ -3866,6 +3906,44 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": true
   },
   {
+    "slug": "qwen3-next-80b-a3b-instruct",
+    "name": "Qwen3 Next 80B A3B Instruct",
+    "provider": "Qwen",
+    "providerSlug": "qwen",
+    "inputPricePerMillion": 0.1,
+    "outputPricePerMillion": 1.1,
+    "contextWindow": 262144,
+    "outputLimit": 235929,
+    "tier": "fast",
+    "updatedAt": "2026-12-16",
+    "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces.",
+    "strengths": [
+      "Extremely cheap at $0.100/1M input tokens",
+      "Large 262K-token context window",
+      "Low latency for high-throughput workloads"
+    ],
+    "weaknesses": [
+      "Less capable than flagship models on complex reasoning",
+      "Quality and availability can vary by hosting provider"
+    ],
+    "useCases": [
+      "High-volume classification",
+      "Text extraction and summarization",
+      "Simple chat and Q&A",
+      "Cost-sensitive pipelines"
+    ],
+    "relatedSlugs": [
+      "qwen3-30b-a3b-instruct-2507",
+      "qwen3-235b-a22b-2507",
+      "qwen3-5-9b"
+    ],
+    "openRouterIds": [
+      "qwen/qwen3-next-80b-a3b-instruct"
+    ],
+    "auto": true,
+    "variant": false
+  },
+  {
     "slug": "qwen3-30b-a3b-instruct-2507",
     "name": "Qwen3 30B A3B Instruct 2507",
     "provider": "Qwen",
@@ -3970,8 +4048,8 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
-      "gemma-3-27b-it",
       "gemma-4-26b-a4b-it",
+      "gemma-3-27b-it",
       "gemma-3-4b-it"
     ],
     "openRouterIds": [
@@ -4099,15 +4177,15 @@ export const EXTRA_MODELS: ModelData[] = [
     "name": "Qwen3.6 35B A3B",
     "provider": "Qwen",
     "providerSlug": "qwen",
-    "inputPricePerMillion": 0.117,
-    "outputPricePerMillion": 0.878,
+    "inputPricePerMillion": 0.12,
+    "outputPricePerMillion": 0.9,
     "contextWindow": 262144,
     "outputLimit": 65536,
     "tier": "fast",
     "updatedAt": "2026-12-16",
     "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token.",
     "strengths": [
-      "Extremely cheap at $0.117/1M input tokens",
+      "Extremely cheap at $0.120/1M input tokens",
       "Large 262K-token context window",
       "Low latency for high-throughput workloads",
       "Multimodal: understands images as well as text"
@@ -4161,9 +4239,9 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
+      "qwen3-6-35b-a3b",
       "qwen3-30b-a3b",
-      "qwen3-14b",
-      "qwen3-6-35b-a3b"
+      "qwen3-14b"
     ],
     "openRouterIds": [
       "qwen/qwen3-coder-next"
@@ -4199,9 +4277,9 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
+      "qwen3-6-35b-a3b",
       "qwen3-coder-next",
-      "qwen3-14b",
-      "qwen3-6-35b-a3b"
+      "qwen3-14b"
     ],
     "openRouterIds": [
       "qwen/qwen3-30b-a3b"
@@ -4237,9 +4315,9 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
+      "qwen3-6-35b-a3b",
       "qwen3-coder-next",
-      "qwen3-30b-a3b",
-      "qwen3-6-35b-a3b"
+      "qwen3-30b-a3b"
     ],
     "openRouterIds": [
       "qwen/qwen3-14b"
@@ -4278,7 +4356,7 @@ export const EXTRA_MODELS: ModelData[] = [
     "relatedSlugs": [
       "qwen3-8-omni-flash",
       "qwen3-8-flash",
-      "qwen3-5-35b-a3b"
+      "qwen3-vl-30b-a3b-instruct"
     ],
     "openRouterIds": [
       "qwen/qwen3.8-flash-next"
@@ -4287,17 +4365,17 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": false
   },
   {
-    "slug": "minimax-m3-1-flash",
-    "name": "MiniMax M3.1 Flash",
-    "provider": "MiniMax",
-    "providerSlug": "minimax",
+    "slug": "deepseek-v4-1-flash-1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "provider": "DeepSeek",
+    "providerSlug": "deepseek",
     "inputPricePerMillion": 0.15,
     "outputPricePerMillion": 0.6,
     "contextWindow": 1048576,
-    "outputLimit": 524288,
+    "outputLimit": 393216,
     "tier": "fast",
     "updatedAt": "2026-12-16",
-    "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity.",
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
     "strengths": [
       "Extremely cheap at $0.150/1M input tokens",
       "Massive 1M-token context window",
@@ -4315,15 +4393,15 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
-      "minimax-m3",
-      "minimax-m2-5",
-      "minimax-m2-7"
+      "deepseek-v4-flash",
+      "deepseek-v4-flash-vision-exp",
+      "deepseek-v4-flash-0731"
     ],
     "openRouterIds": [
-      "minimax/minimax-m3.1-flash"
+      "deepseek/deepseek-v4.1-flash-1214"
     ],
     "auto": true,
-    "variant": false
+    "variant": true
   },
   {
     "slug": "nemotron-3-5-super-vl",
@@ -4395,7 +4473,7 @@ export const EXTRA_MODELS: ModelData[] = [
     "relatedSlugs": [
       "qwen3-8-flash-next",
       "qwen3-8-flash",
-      "qwen3-5-35b-a3b"
+      "qwen3-vl-30b-a3b-instruct"
     ],
     "openRouterIds": [
       "qwen/qwen3.8-omni-flash"
@@ -4434,7 +4512,7 @@ export const EXTRA_MODELS: ModelData[] = [
     "relatedSlugs": [
       "qwen3-8-flash-next",
       "qwen3-8-omni-flash",
-      "qwen3-5-35b-a3b"
+      "qwen3-vl-30b-a3b-instruct"
     ],
     "openRouterIds": [
       "qwen/qwen3.8-flash"
@@ -4517,45 +4595,6 @@ export const EXTRA_MODELS: ModelData[] = [
     ],
     "auto": true,
     "variant": true
-  },
-  {
-    "slug": "qwen3-5-35b-a3b",
-    "name": "Qwen3.5-35B-A3B",
-    "provider": "Qwen",
-    "providerSlug": "qwen",
-    "inputPricePerMillion": 0.15,
-    "outputPricePerMillion": 1,
-    "contextWindow": 262144,
-    "outputLimit": 235929,
-    "tier": "fast",
-    "updatedAt": "2026-12-16",
-    "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency.",
-    "strengths": [
-      "Extremely cheap at $0.150/1M input tokens",
-      "Large 262K-token context window",
-      "Low latency for high-throughput workloads",
-      "Multimodal: understands images as well as text"
-    ],
-    "weaknesses": [
-      "Less capable than flagship models on complex reasoning",
-      "Quality and availability can vary by hosting provider"
-    ],
-    "useCases": [
-      "High-volume classification",
-      "Text extraction and summarization",
-      "Simple chat and Q&A",
-      "Cost-sensitive pipelines"
-    ],
-    "relatedSlugs": [
-      "qwen3-8-flash-next",
-      "qwen3-8-omni-flash",
-      "qwen3-8-flash"
-    ],
-    "openRouterIds": [
-      "qwen/qwen3.5-35b-a3b"
-    ],
-    "auto": true,
-    "variant": false
   },
   {
     "slug": "ministral-8b-2512",
@@ -4969,8 +5008,8 @@ export const EXTRA_MODELS: ModelData[] = [
       "Cost-sensitive pipelines"
     ],
     "relatedSlugs": [
-      "qwen3-vl-235b-a22b-instruct",
       "qwen3-6-flash",
+      "qwen3-vl-235b-a22b-instruct",
       "qwen3-8-flash-next"
     ],
     "openRouterIds": [
@@ -5175,45 +5214,6 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": true
   },
   {
-    "slug": "qwen3-vl-235b-a22b-instruct",
-    "name": "Qwen3 VL 235B A22B Instruct",
-    "provider": "Qwen",
-    "providerSlug": "qwen",
-    "inputPricePerMillion": 0.2,
-    "outputPricePerMillion": 0.88,
-    "contextWindow": 262144,
-    "outputLimit": 16384,
-    "tier": "fast",
-    "updatedAt": "2026-12-16",
-    "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video.",
-    "strengths": [
-      "Extremely cheap at $0.200/1M input tokens",
-      "Large 262K-token context window",
-      "Low latency for high-throughput workloads",
-      "Multimodal: understands images as well as text"
-    ],
-    "weaknesses": [
-      "Less capable than flagship models on complex reasoning",
-      "Quality and availability can vary by hosting provider"
-    ],
-    "useCases": [
-      "High-volume classification",
-      "Text extraction and summarization",
-      "Simple chat and Q&A",
-      "Cost-sensitive pipelines"
-    ],
-    "relatedSlugs": [
-      "qwen3-coder-flash",
-      "qwen3-6-flash",
-      "qwen3-vl-8b-instruct"
-    ],
-    "openRouterIds": [
-      "qwen/qwen3-vl-235b-a22b-instruct"
-    ],
-    "auto": true,
-    "variant": false
-  },
-  {
     "slug": "glm-4-5-air",
     "name": "GLM 4.5 Air",
     "provider": "Zhipu AI",
@@ -5286,6 +5286,45 @@ export const EXTRA_MODELS: ModelData[] = [
     ],
     "openRouterIds": [
       "moonshotai/kimi-k3.1-pro"
+    ],
+    "auto": true,
+    "variant": false
+  },
+  {
+    "slug": "qwen3-vl-235b-a22b-instruct",
+    "name": "Qwen3 VL 235B A22B Instruct",
+    "provider": "Qwen",
+    "providerSlug": "qwen",
+    "inputPricePerMillion": 0.21,
+    "outputPricePerMillion": 1.9,
+    "contextWindow": 262144,
+    "outputLimit": 32768,
+    "tier": "fast",
+    "updatedAt": "2026-12-16",
+    "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video.",
+    "strengths": [
+      "Affordable at $0.21/1M input tokens",
+      "Large 262K-token context window",
+      "Low latency for high-throughput workloads",
+      "Multimodal: understands images as well as text"
+    ],
+    "weaknesses": [
+      "Less capable than flagship models on complex reasoning",
+      "Quality and availability can vary by hosting provider"
+    ],
+    "useCases": [
+      "High-volume classification",
+      "Text extraction and summarization",
+      "Simple chat and Q&A",
+      "Cost-sensitive pipelines"
+    ],
+    "relatedSlugs": [
+      "qwen3-coder-flash",
+      "qwen3-6-flash",
+      "qwen3-vl-8b-instruct"
+    ],
+    "openRouterIds": [
+      "qwen/qwen3-vl-235b-a22b-instruct"
     ],
     "auto": true,
     "variant": false
@@ -6012,52 +6051,13 @@ export const EXTRA_MODELS: ModelData[] = [
     "relatedSlugs": [
       "deepseek-v3-2-exp",
       "deepseek-v3-1-terminus",
-      "deepseek-v4-1-flash-1214"
+      "deepseek-chat"
     ],
     "openRouterIds": [
       "deepseek/deepseek-v3.2"
     ],
     "auto": true,
     "variant": false
-  },
-  {
-    "slug": "deepseek-v4-1-flash-1214",
-    "name": "DeepSeek V4.1 Flash 1214",
-    "provider": "DeepSeek",
-    "providerSlug": "deepseek",
-    "inputPricePerMillion": 0.3,
-    "outputPricePerMillion": 1.2,
-    "contextWindow": 1048576,
-    "outputLimit": 393216,
-    "tier": "fast",
-    "updatedAt": "2026-12-16",
-    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use.",
-    "strengths": [
-      "Affordable at $0.30/1M input tokens",
-      "Massive 1M-token context window",
-      "Low latency for high-throughput workloads",
-      "Multimodal: understands images as well as text"
-    ],
-    "weaknesses": [
-      "Less capable than flagship models on complex reasoning",
-      "Quality and availability can vary by hosting provider"
-    ],
-    "useCases": [
-      "High-volume classification",
-      "Text extraction and summarization",
-      "Simple chat and Q&A",
-      "Cost-sensitive pipelines"
-    ],
-    "relatedSlugs": [
-      "deepseek-v3-2",
-      "deepseek-v3-2-exp",
-      "deepseek-v3-1-terminus"
-    ],
-    "openRouterIds": [
-      "deepseek/deepseek-v4.1-flash-1214"
-    ],
-    "auto": true,
-    "variant": true
   },
   {
     "slug": "command-a-plus",
@@ -7201,53 +7201,15 @@ export const EXTRA_MODELS: ModelData[] = [
       "Research assistance"
     ],
     "relatedSlugs": [
-      "deepseek-v4-pro",
-      "deepseek-v4-1-flash-1214",
-      "deepseek-v3-2"
+      "deepseek-v4-pro-0813",
+      "deepseek-v3-2",
+      "deepseek-v3-2-exp"
     ],
     "openRouterIds": [
       "deepseek/deepseek-r1-0528"
     ],
     "auto": true,
     "variant": true
-  },
-  {
-    "slug": "deepseek-v4-pro",
-    "name": "DeepSeek V4 Pro 0423",
-    "provider": "DeepSeek",
-    "providerSlug": "deepseek",
-    "inputPricePerMillion": 0.5815,
-    "outputPricePerMillion": 1.5239,
-    "contextWindow": 1048576,
-    "outputLimit": 393216,
-    "tier": "flagship",
-    "updatedAt": "2026-12-16",
-    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window.",
-    "strengths": [
-      "Affordable at $0.58/1M input tokens",
-      "Massive 1M-token context window",
-      "Frontier-class quality on complex tasks"
-    ],
-    "weaknesses": [
-      "Quality and availability can vary by hosting provider",
-      "Quality and availability can vary by hosting provider"
-    ],
-    "useCases": [
-      "Complex research and analysis",
-      "Advanced coding and architecture",
-      "Long-form content generation",
-      "High-stakes production workloads"
-    ],
-    "relatedSlugs": [
-      "deepseek-r1-0528",
-      "deepseek-v4-1-flash-1214",
-      "deepseek-v3-2"
-    ],
-    "openRouterIds": [
-      "deepseek/deepseek-v4-pro"
-    ],
-    "auto": true,
-    "variant": false
   },
   {
     "slug": "llama-3-3-70b-instruct",
@@ -7665,6 +7627,44 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": false
   },
   {
+    "slug": "deepseek-v4-pro-0813",
+    "name": "DeepSeek V4 Pro 0813",
+    "provider": "DeepSeek",
+    "providerSlug": "deepseek",
+    "inputPricePerMillion": 0.66,
+    "outputPricePerMillion": 1.98,
+    "contextWindow": 1048576,
+    "outputLimit": 393216,
+    "tier": "flagship",
+    "updatedAt": "2026-12-16",
+    "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
+    "strengths": [
+      "Affordable at $0.66/1M input tokens",
+      "Massive 1M-token context window",
+      "Frontier-class quality on complex tasks"
+    ],
+    "weaknesses": [
+      "Quality and availability can vary by hosting provider",
+      "Quality and availability can vary by hosting provider"
+    ],
+    "useCases": [
+      "Complex research and analysis",
+      "Advanced coding and architecture",
+      "Long-form content generation",
+      "High-stakes production workloads"
+    ],
+    "relatedSlugs": [
+      "deepseek-r1-0528",
+      "deepseek-v4-pro",
+      "deepseek-v3-2"
+    ],
+    "openRouterIds": [
+      "deepseek/deepseek-v4-pro-0813"
+    ],
+    "auto": true,
+    "variant": true
+  },
+  {
     "slug": "qwen-2-5-coder-32b-instruct",
     "name": "Qwen2.5 Coder 32B Instruct",
     "provider": "Qwen",
@@ -8056,6 +8056,44 @@ export const EXTRA_MODELS: ModelData[] = [
     "variant": false,
     "qualityIndex": 77,
     "qualitySource": "arena"
+  },
+  {
+    "slug": "deepseek-v4-pro",
+    "name": "DeepSeek V4 Pro 0423",
+    "provider": "DeepSeek",
+    "providerSlug": "deepseek",
+    "inputPricePerMillion": 0.8367,
+    "outputPricePerMillion": 1.5369,
+    "contextWindow": 1048576,
+    "outputLimit": 393216,
+    "tier": "flagship",
+    "updatedAt": "2026-12-16",
+    "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window.",
+    "strengths": [
+      "Affordable at $0.84/1M input tokens",
+      "Massive 1M-token context window",
+      "Frontier-class quality on complex tasks"
+    ],
+    "weaknesses": [
+      "Quality and availability can vary by hosting provider",
+      "Quality and availability can vary by hosting provider"
+    ],
+    "useCases": [
+      "Complex research and analysis",
+      "Advanced coding and architecture",
+      "Long-form content generation",
+      "High-stakes production workloads"
+    ],
+    "relatedSlugs": [
+      "deepseek-v4-pro-0813",
+      "deepseek-r1-0528",
+      "deepseek-v3-2"
+    ],
+    "openRouterIds": [
+      "deepseek/deepseek-v4-pro"
+    ],
+    "auto": true,
+    "variant": false
   },
   {
     "slug": "glm-5-1",
@@ -8771,44 +8809,6 @@ export const EXTRA_MODELS: ModelData[] = [
     ],
     "openRouterIds": [
       "google/gemini-2.5-pro-preview"
-    ],
-    "auto": true,
-    "variant": true
-  },
-  {
-    "slug": "deepseek-v4-pro-0813",
-    "name": "DeepSeek V4 Pro 0813",
-    "provider": "DeepSeek",
-    "providerSlug": "deepseek",
-    "inputPricePerMillion": 1.32,
-    "outputPricePerMillion": 3.96,
-    "contextWindow": 1048576,
-    "outputLimit": 393216,
-    "tier": "flagship",
-    "updatedAt": "2026-12-16",
-    "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
-    "strengths": [
-      "Massive 1M-token context window",
-      "Frontier-class quality on complex tasks",
-      "Strong general-purpose performance"
-    ],
-    "weaknesses": [
-      "Quality and availability can vary by hosting provider",
-      "Quality and availability can vary by hosting provider"
-    ],
-    "useCases": [
-      "Complex research and analysis",
-      "Advanced coding and architecture",
-      "Long-form content generation",
-      "High-stakes production workloads"
-    ],
-    "relatedSlugs": [
-      "deepseek-v4-pro",
-      "deepseek-r1-0528",
-      "deepseek-v4-1-flash-1214"
-    ],
-    "openRouterIds": [
-      "deepseek/deepseek-v4-pro-0813"
     ],
     "auto": true,
     "variant": true
