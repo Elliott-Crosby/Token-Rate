@@ -1,5 +1,12 @@
 export type Tier = 'flagship' | 'balanced' | 'fast' | 'reasoning'
 
+export const TIER_LABELS: Record<Tier, string> = {
+  flagship: 'Frontier',
+  balanced: 'Balanced',
+  fast: 'Fast',
+  reasoning: 'Reasoning',
+}
+
 /** Classify a model into a coarse tier from its display name. Used by the
  *  calculator's "most popular" sort and the tier badges. Order matters:
  *  reasoning → fast → flagship → balanced (first match wins). */

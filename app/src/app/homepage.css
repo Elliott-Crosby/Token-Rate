@@ -1,4 +1,4 @@
-#tr-mix{--bg:light-dark(#fafbf8,#171b18);--ink:light-dark(#18221d,#edf4ee);--dim:light-dark(#506054,#acbdb2);--rule:light-dark(#d9e2db,#39483e);--field:light-dark(#fff,#202822);--soft:light-dark(#eef3ef,#252e28);--green:light-dark(#00684a,#83dbb3);--blue:light-dark(#075f9e,#94cfff);--mint:light-dark(#ddf2e7,#234634);--amber:light-dark(#faedd4,#4a3823);--amber-ink:light-dark(#795017,#f3cc89);--row-selected:light-dark(#e2effc,#243d52);background:var(--bg);color:var(--ink);font:14px/1.45 var(--font-geist-sans), system-ui, sans-serif;container-type:inline-size}
+#tr-mix{--mint:light-dark(#ddf2e7,#234634);--amber:light-dark(#faedd4,#4a3823);--amber-ink:light-dark(#795017,#f3cc89);--row-selected:light-dark(#e2effc,#243d52);background:var(--site-paper);color:var(--site-ink);font:14px/1.45 var(--font-geist-sans), system-ui, sans-serif;container-type:inline-size}
 #tr-mix * {
   box-sizing:border-box;
 }
@@ -12,39 +12,17 @@
   width:min(100% - 48px,970px);
   margin:auto;
 }
-#tr-mix .tr-mast {
-  border-bottom:1px solid var(--rule);
-}
-#tr-mix .tr-mast .tr-wrap,#tr-mix footer,#tr-mix .tr-search {
+#tr-mix .tr-search {
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:8px 16px;
 }
-#tr-mix .tr-mast .tr-wrap {
-  min-height:55px;
-}
-#tr-mix a{color:inherit;text-decoration:none}#tr-mix a:hover{text-decoration:underline}
-#tr-mix .tr-brand {
-  font-size:20px;
-  font-weight:700;
-  letter-spacing:-.055em;
-}
-#tr-mix .tr-brand strong {
-  color:var(--green);
-}
-#tr-mix nav {
-  display:flex;
-  align-items:center;
-  gap:clamp(8px,2vw,21px);
-  color:var(--dim);
-  font-weight:500;
-}
 #tr-mix .calculator-content {
   padding:24px 0 18px;
 }
 #tr-mix h1 {
-  color:var(--ink);
+  color:var(--site-ink);
   font:700 clamp(27px,4vw,36px)/1.15 var(--font-geist-sans), system-ui, sans-serif;
   letter-spacing:-.045em;
   margin-bottom:15px;
@@ -77,21 +55,21 @@
   display:block;
   border-radius:100px;
   padding:6px 11px;
-  color:var(--dim);
+  color:var(--site-muted);
   font-weight:600;
   font-size:13px;
 }
 #tr-mix fieldset input:checked+span {
-  color:var(--green);
+  color:var(--site-green);
   background:var(--mint);
 }
 @media(hover:hover) and (pointer:fine){
  #tr-mix fieldset span{transition:background-color 140ms ease,color 140ms ease}
- #tr-mix fieldset label:hover input:not(:checked)+span{background:var(--soft);color:var(--green)}
- #tr-mix fieldset label:hover input:checked+span{background:color-mix(in srgb,var(--mint) 90%,var(--green))}
+ #tr-mix fieldset label:hover input:not(:checked)+span{background:var(--site-soft);color:var(--site-green)}
+ #tr-mix fieldset label:hover input:checked+span{background:color-mix(in srgb,var(--mint) 90%,var(--site-green))}
 }
 #tr-mix fieldset input:focus-visible+span,#tr-mix :is(.tr-amount,.tr-search label):focus-within {
-  outline:2px solid var(--green);
+  outline:2px solid var(--site-green);
   outline-offset:2px;
 }
 #tr-mix .tr-amount,#tr-mix .tr-search label {
@@ -100,9 +78,9 @@
   gap:6px;
   min-width:0;
   border-radius:12px;
-  background:var(--field);
-  border:1px solid var(--rule);
-  color:var(--dim);
+  background:var(--site-field);
+  border:1px solid var(--site-rule);
+  color:var(--site-muted);
   padding-inline:10px;
 }
 #tr-mix .tr-amount {
@@ -110,7 +88,7 @@
 }
 #tr-mix .tr-amount input,#tr-mix .tr-search input {
   font:inherit;
-  color:var(--ink);
+  color:var(--site-ink);
   background:transparent;
   border:0;
   outline:none;
@@ -128,7 +106,7 @@
 }
 #tr-mix .tr-search {
   margin:17px 0 8px;
-  color:var(--dim);
+  color:var(--site-muted);
   font-size:12px;
   flex-wrap:wrap;
 }
@@ -139,7 +117,7 @@
   font-size:13px;
 }
 #tr-mix .tr-search input::placeholder {
-  color:var(--dim);
+  color:var(--site-muted);
   opacity:1;
 }
 #tr-mix .tr-search svg {
@@ -156,9 +134,9 @@
 }
 #tr-mix :is(select,#mix-filters,#mix-reset) {
   font:inherit;
-  color:var(--dim);
-  background:var(--field);
-  border:1px solid var(--rule);
+  color:var(--site-muted);
+  background:var(--site-field);
+  border:1px solid var(--site-rule);
   border-radius:10px;
   padding:6px 9px;
   min-height:34px;
@@ -166,13 +144,8 @@
 #tr-mix #mix-sort {
   max-width:152px;
 }
-#tr-mix #mix-theme {
-  font-size:12px;
-  min-height:30px;
-  padding:3px 4px;
-}
 #tr-mix #mix-filters[aria-expanded=true] {
-  color:var(--green);
+  color:var(--site-green);
   background:var(--mint);
 }
 #tr-mix .tr-filter-panel {
@@ -180,7 +153,7 @@
   flex-wrap:wrap;
   align-items:end;
   gap:9px 14px;
-  background:var(--soft);
+  background:var(--site-soft);
   border-radius:13px;
   padding:11px 12px;
   margin-bottom:9px;
@@ -188,14 +161,14 @@
 #tr-mix .tr-filter-panel label {
   display:grid;
   gap:4px;
-  color:var(--dim);
+  color:var(--site-muted);
   font-size:12px;
   font-weight:600;
 }
 #tr-mix #mix-reset {
   background:transparent;
   border-color:transparent;
-  color:var(--green);
+  color:var(--site-green);
   font-size:12px;
   font-weight:600;
 }
@@ -203,7 +176,7 @@
   opacity:.55;
 }
 #tr-mix :is(select,button):focus-visible {
-  outline:2px solid var(--green);
+  outline:2px solid var(--site-green);
   outline-offset:2px;
 }
 #tr-mix table {
@@ -216,16 +189,16 @@
   padding:8px 7px;
   background:transparent;
   border:0;
-  border-bottom:1px solid var(--rule);
+  border-bottom:1px solid var(--site-rule);
   text-align:left;
   vertical-align:middle;
 }
 #tr-mix thead th {
-  border-top:1px solid var(--rule);
-  background:var(--soft);
+  border-top:1px solid var(--site-rule);
+  background:var(--site-soft);
   font-size:12px;
   font-weight:600;
-  color:var(--dim);
+  color:var(--site-muted);
 }
 #tr-mix .model {
   width:25%;
@@ -245,28 +218,31 @@
 #tr-mix tbody tr, #tr-mix tbody tr button {
   cursor:default;
 }
+#tr-mix tbody {
+  background: var(--site-field);
+}
 #tr-mix tbody tr.selected {
   background:var(--row-selected);
 }
 @media(prefers-reduced-motion:reduce){#tr-mix fieldset span{transition:none}}
 #tr-mix .model small {
   display:block;
-  color:var(--dim);
+  color:var(--site-muted);
   font-weight:400;
   font-size:11px;
 }
 #tr-mix .tier {
   width:12%;
-  color:var(--dim);
+  color:var(--site-muted);
 }
 #tr-mix .rates {
   width:19%;
-  color:var(--dim);
+  color:var(--site-muted);
 }
 #tr-mix .quality,#tr-mix .value {
   width:8%;
   text-align:right;
-  color:var(--dim);
+  color:var(--site-muted);
 }
 #tr-mix .in,#tr-mix .out {
   width:14%;
@@ -274,7 +250,7 @@
   font-weight:600;
   overflow-wrap:anywhere;
 }
-#tr-mix .in{color:var(--green)}#tr-mix .out{color:var(--blue)}
+#tr-mix .in{color:var(--site-green)}#tr-mix .out{color:var(--site-blue)}
 #tr-mix tbody :is(.tier,.quality,.rates,.value) {
   font-size:12px;
 }
@@ -294,25 +270,15 @@
 }
 #tr-mix .tr-note,#tr-mix .tr-empty {
   margin-top:9px;
-  color:var(--dim);
+  color:var(--site-muted);
   font-size:12px;
-}
-#tr-mix footer {
-  border-top:1px solid var(--rule);
-  min-height:44px;
-  color:var(--dim);
-  font-size:12px;
-}
-#tr-mix footer a {
-  color:var(--green);
-  font-weight:600;
 }
 @container(max-width:620px){
  #tr-mix .tr-wrap{width:calc(100% - 26px)}
- #tr-mix table{display:block;border-top:1px solid var(--rule)}
+ #tr-mix table{display:block;border-top:1px solid var(--site-rule)}
  #tr-mix thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
  #tr-mix tbody{display:block}
- #tr-mix tbody tr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:5px 7px;border-bottom:1px solid var(--rule);padding:8px 0;align-items:baseline}
+ #tr-mix tbody tr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:5px 7px;border-bottom:1px solid var(--site-rule);padding:8px 0;align-items:baseline}
  #tr-mix tbody :is(th,td){width:auto!important;padding:0;border:0}
  #tr-mix tbody :is(.quality,.value,.rates){text-align:left}
  #tr-mix tbody .model{grid-row:1;grid-column:1}
@@ -322,66 +288,8 @@
  #tr-mix tbody .quality{grid-row:2;grid-column:2}
  #tr-mix tbody .value{grid-row:2;grid-column:3}
  #tr-mix tbody .rates{grid-row:3;grid-column:1/-1}
- #tr-mix .tr-mobile{display:inline;color:var(--dim);font-weight:400;font-size:11px}
+ #tr-mix .tr-mobile{display:inline;color:var(--site-muted);font-weight:400;font-size:11px}
  #tr-mix :is(.in,.out) .tr-mobile{display:block}
 }
-@container(max-width:380px){#tr-mix .tr-mast .tr-wrap{gap:5px;flex-wrap:wrap;padding-block:7px}#tr-mix .tr-brand{font-size:18px}#tr-mix nav{font-size:12px}#tr-mix .tr-search label{width:100%}}
-@media(pointer:coarse){#tr-mix fieldset span,#tr-mix nav a{display:grid;align-content:center;min-height:44px}#tr-mix .tr-search input{min-height:44px;font-size:16px}#tr-mix :is(select,#mix-filters,#mix-reset){min-height:44px}}
-
-html { color-scheme: light; }
-html.dark { color-scheme: dark; }
-
-body:has(#tr-mix) {
-  background: light-dark(#fafbf8, #171b18);
-}
-body:has(#tr-mix) :is(.site-footer, .site-accent) {
-  display: none;
-}
-.calculator-mast {
-  border-bottom: 1px solid light-dark(#d9e2db, #39483e);
-  color: light-dark(#18221d, #edf4ee);
-  font: 500 14px/1.45 var(--font-geist-sans), system-ui, sans-serif;
-}
-.calculator-mast .calculator-width {
-  width: min(100% - 48px, 970px);
-  margin: auto;
-  min-height: 55px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 5px 16px;
-  flex-wrap: wrap;
-  padding-block: 6px;
-}
-.calculator-mast nav {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px clamp(8px, 2vw, 21px);
-  color: light-dark(#506054, #acbdb2);
-}
-.calculator-mast :is(a:hover, a:focus-visible) { text-decoration: underline; }
-.calculator-brand {
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: -.055em;
-}
-.calculator-brand span { color: light-dark(#00684a, #83dbb3); }
-.calculator-mast select {
-  font: inherit;
-  font-size: 12px;
-  border: 1px solid light-dark(#d9e2db, #39483e);
-  background: light-dark(#fff, #202822);
-  border-radius: 10px;
-  padding: 5px 6px;
-}
-#tr-mix .calculator-footer {
-  flex-wrap: wrap;
-  padding-block: 14px 18px;
-}
-#tr-mix .calculator-footer small { display: block; font-size: 12px; }
-#tr-mix .calculator-footer nav { flex-wrap: wrap; gap: 6px 17px; }
-@media (max-width: 620px) {
-  .calculator-mast .calculator-width { width: calc(100% - 26px); }
-  .calculator-mast nav { font-size: 12px; }
-}
+@container(max-width:380px){#tr-mix .tr-search label{width:100%}}
+@media(pointer:coarse){#tr-mix fieldset span{display:grid;align-content:center;min-height:44px}#tr-mix .tr-search input{min-height:44px;font-size:16px}#tr-mix :is(select,#mix-filters,#mix-reset){min-height:44px}}

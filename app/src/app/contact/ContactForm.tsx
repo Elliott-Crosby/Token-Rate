@@ -15,6 +15,7 @@ export default function ContactForm() {
     setStatus('sending')
     try {
       const endpoint = process.env.NEXT_PUBLIC_CONTACT_FORM_ENDPOINT ?? ''
+      if (!endpoint) throw new Error('Contact endpoint unavailable')
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -33,16 +34,16 @@ export default function ContactForm() {
 
   if (status === 'sent') {
     return (
-      <div className="p-6 rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/30 text-sm text-emerald-700 dark:text-emerald-400">
-        Message sent — we&apos;ll get back to you soon.
+      <div role="status" className="site-note">
+        Message sent.
       </div>
     )
   }
 
   return (
-    <form onSubmit={handleSubmit} className="flex flex-col gap-6 p-6 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900">
+    <form onSubmit={handleSubmit} className="grid gap-4">
       <div className="flex flex-col gap-2">
-        <label htmlFor="email" className="text-xs font-semibold uppercase tracking-widest text-zinc-400 dark:text-zinc-500">
+        <label htmlFor="email" className="text-sm font-semibold">
           Your Email
         </label>
         <input
@@ -53,11 +54,11 @@ export default function ContactForm() {
           value={form.email}
           onChange={handleChange}
           placeholder="you@example.com"
-          className="rounded-lg border border-zinc-200 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-4 py-2.5 text-sm text-zinc-800 dark:text-zinc-200 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 transition-all placeholder:text-zinc-300 dark:placeholder:text-zinc-600"
+          className="site-control"
         />
       </div>
       <div className="flex flex-col gap-2">
-        <label htmlFor="subject" className="text-xs font-semibold uppercase tracking-widest text-zinc-400 dark:text-zinc-500">
+        <label htmlFor="subject" className="text-sm font-semibold">
           Subject
         </label>
         <input
@@ -68,11 +69,11 @@ export default function ContactForm() {
           value={form.subject}
           onChange={handleChange}
           placeholder="Pricing question, bug report, etc."
-          className="rounded-lg border border-zinc-200 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-4 py-2.5 text-sm text-zinc-800 dark:text-zinc-200 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 transition-all placeholder:text-zinc-300 dark:placeholder:text-zinc-600"
+          className="site-control"
         />
       </div>
       <div className="flex flex-col gap-2">
-        <label htmlFor="message" className="text-xs font-semibold uppercase tracking-widest text-zinc-400 dark:text-zinc-500">
+        <label htmlFor="message" className="text-sm font-semibold">
           Message
         </label>
         <textarea
@@ -83,11 +84,11 @@ export default function ContactForm() {
           value={form.message}
           onChange={handleChange}
           placeholder="Your message..."
-          className="rounded-lg border border-zinc-200 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-800 px-4 py-2.5 text-sm text-zinc-800 dark:text-zinc-200 outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 transition-all placeholder:text-zinc-300 dark:placeholder:text-zinc-600 resize-y"
+          className="site-control"
         />
       </div>
       {status === 'error' && (
-        <p className="text-xs text-red-500 dark:text-red-400">
+        <p role="alert" className="text-sm text-red-700 dark:text-red-300">
           Something went wrong. Please email us directly at{' '}
           <a href="mailto:nodea.ai@gmail.com" className="underline">nodea.ai@gmail.com</a>.
         </p>
@@ -95,7 +96,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === 'sending'}
-        className="self-start px-6 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 disabled:cursor-not-allowed text-white text-sm font-semibold transition-colors"
+        className="site-control site-action justify-self-start disabled:opacity-50"
       >
         {status === 'sending' ? 'Sending…' : 'Send Message'}
       </button>

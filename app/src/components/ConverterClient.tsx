@@ -2,27 +2,19 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import type { InputMode, ModelPricing, ProviderGroup } from '@/lib/types'
-import { calculate, formatMoney, formatNumber } from '@/lib/conversions'
-import { COST_PRESETS, QUALITY_PRESETS, type CostPreset, type QualityPreset } from './FilterPanel'
+import { calculate, formatMoney, formatNumber, formatTokenRate } from '@/lib/conversions'
+import { COST_PRESETS, QUALITY_PRESETS, type CostPreset, type QualityPreset } from '@/lib/pricing-filters'
 import { track } from '@/lib/track'
-import { detectTier, type Tier } from '@/lib/tier'
+import { detectTier, TIER_LABELS, type Tier } from '@/lib/tier'
 import { byNewest } from '@/lib/sort'
 
 type SortOption = 'newest' | 'value' | 'quality' | 'cheapest' | 'expensive' | 'name' | 'provider'
-const TIER_LABEL: Record<Tier, string> = { flagship: 'Frontier', balanced: 'Balanced', fast: 'Fast', reasoning: 'Reasoning' }
 const MODES = [
   { id: 'money', label: 'Dollars', amount: '13' },
   { id: 'tokens', label: 'Tokens', amount: '100,000' },
   { id: 'characters', label: 'Characters', amount: '400,000' },
 ] as const
 const AMOUNT_LABEL: Record<InputMode, string> = { money: 'Amount in dollars', tokens: 'Token count', characters: 'Character count' }
-
-function fmtRate(perToken: number): string {
-  const pm = perToken * 1_000_000
-  if (pm >= 1) return '$' + pm.toFixed(2)
-  if (pm >= 0.01) return '$' + pm.toFixed(3)
-  return '$' + pm.toFixed(4)
-}
 
 export default function ConverterClient({ providerGroups, pricingLive }: { providerGroups: ProviderGroup[]; pricingLive: boolean }) {
   const [mode, setMode] = useState<InputMode>('money')
@@ -45,7 +37,7 @@ export default function ConverterClient({ providerGroups, pricingLive }: { provi
     const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean)
     let models = allModels.filter(model => {
       const tier = detectTier(model.name)
-      const searchable = [model.name, model.provider, tier, TIER_LABEL[tier]].join(' ').toLowerCase()
+      const searchable = [model.name, model.provider, tier, TIER_LABELS[tier]].join(' ').toLowerCase()
       return (tierFilter === 'all' || tierFilter === tier) && terms.every(term => searchable.includes(term))
     })
 
@@ -182,10 +174,10 @@ export default function ConverterClient({ providerGroups, pricingLive }: { provi
         <label>Tier<select value={tierFilter} onChange={event => {
           const value = event.target.value as Tier | 'all'
           setTierFilter(value)
-          track('filter_applied', { type: 'tier', tiers: value === 'all' ? Object.keys(TIER_LABEL) : [value] })
+          track('filter_applied', { type: 'tier', tiers: value === 'all' ? Object.keys(TIER_LABELS) : [value] })
         }}>
           <option value="all">All tiers</option>
-          {Object.entries(TIER_LABEL).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+          {Object.entries(TIER_LABELS).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
         </select></label>
         <label>Input per 1M<select value={costPreset} onChange={event => {
           const value = event.target.value as CostPreset
@@ -234,12 +226,12 @@ export default function ConverterClient({ providerGroups, pricingLive }: { provi
                   <button type="button" aria-pressed={selected}>{model.name}</button>
                   <small>{model.provider}</small>
                 </th>
-                <td className="tier" role="cell"><span className={tier === 'flagship' ? 'frontier' : undefined}>{TIER_LABEL[tier]}</span></td>
+                <td className="tier" role="cell"><span className={tier === 'flagship' ? 'frontier' : undefined}>{TIER_LABELS[tier]}</span></td>
                 <td className="quality" role="cell" title={score == null ? undefined : `${qualitySource} quality score`}>
                   <span className="tr-mobile" aria-hidden="true">Quality </span>{score ?? '—'}
                 </td>
                 <td className="rates" role="cell"><span className="tr-mobile" aria-hidden="true">In / out per 1M </span>
-                  {fmtRate(model.inputPricePerToken)} / {fmtRate(model.outputPricePerToken)}
+                  {formatTokenRate(model.inputPricePerToken)} / {formatTokenRate(model.outputPricePerToken)}
                 </td>
                 <td className="in" role="cell"><span className="tr-mobile" aria-hidden="true">Input</span>{amountValid ? input : '—'}</td>
                 <td className="out" role="cell"><span className="tr-mobile" aria-hidden="true">Output</span>{amountValid ? output : '—'}</td>

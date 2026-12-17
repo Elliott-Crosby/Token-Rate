@@ -11,23 +11,22 @@ function fmt(n: number): string {
   return '$' + n.toFixed(4)
 }
 
-function Slider({ label, value, min, max, step, onChange, display }: {
-  label: string; value: number; min: number; max: number; step: number;
-  onChange: (n: number) => void; display: string
+function Slider({ label, value, min, max, step, onChange }: {
+  label: string
+  value: number
+  min: number
+  max: number
+  step: number
+  onChange: (value: number) => void
 }) {
   return (
-    <div className="flex flex-col gap-2">
-      <div className="flex justify-between items-baseline">
-        <label className="text-sm font-medium text-zinc-700 dark:text-zinc-300">{label}</label>
-        <span className="text-sm font-mono font-bold text-emerald-600 dark:text-emerald-400">{display}</span>
-      </div>
-      <input
-        type="range"
-        min={min} max={max} step={step} value={value}
-        onChange={(e) => onChange(Number(e.target.value))}
-        className="w-full h-1.5 rounded-full appearance-none bg-zinc-200 dark:bg-zinc-700 accent-emerald-500 cursor-pointer"
-      />
-    </div>
+    <label className="grid gap-2 text-sm">
+      <span className="flex items-baseline justify-between gap-2">
+        {label}<strong className="site-in tabular-nums">{value.toLocaleString('en-US')}</strong>
+      </span>
+      <input className="w-full accent-emerald-600" type="range" aria-label={label}
+        min={min} max={max} step={step} value={value} onChange={event => onChange(Number(event.target.value))} />
+    </label>
   )
 }
 
@@ -63,72 +62,33 @@ export default function ApiCostClient() {
   )
 
   return (
-    <div className="flex flex-col gap-8">
-      {/* Sliders */}
-      <div className="flex flex-col gap-6 p-6 rounded-xl border border-zinc-200 dark:border-zinc-700 bg-white dark:bg-zinc-900">
-        <Slider
-          label="Avg. input tokens per request"
-          value={inputTokens}
-          min={100} max={10000} step={100}
-          onChange={(n) => { setInputTokens(n); interacted.current = true }}
-          display={inputTokens.toLocaleString()}
-        />
-        <Slider
-          label="Avg. output tokens per request"
-          value={outputTokens}
-          min={50} max={5000} step={50}
-          onChange={(n) => { setOutputTokens(n); interacted.current = true }}
-          display={outputTokens.toLocaleString()}
-        />
-        <Slider
-          label="Requests per day"
-          value={requestsPerDay}
-          min={100} max={100000} step={100}
-          onChange={(n) => { setRequestsPerDay(n); interacted.current = true }}
-          display={requestsPerDay.toLocaleString()}
-        />
-
-        <div className="grid grid-cols-3 gap-3 pt-2 border-t border-zinc-100 dark:border-zinc-800">
-          {[
-            { label: 'Tokens/request', value: (inputTokens + outputTokens).toLocaleString() },
-            { label: 'Requests/month', value: requestsPerMonth.toLocaleString() },
-            { label: 'Total tokens/month', value: ((inputTokens + outputTokens) * requestsPerMonth / 1_000_000).toFixed(1) + 'M' },
-          ].map((s) => (
-            <div key={s.label} className="text-center">
-              <p className="text-base font-black font-mono text-zinc-800 dark:text-zinc-100">{s.value}</p>
-              <p className="text-xs text-zinc-400 dark:text-zinc-500">{s.label}</p>
-            </div>
-          ))}
-        </div>
+    <div className="site-stack">
+      <div className="grid gap-4">
+        <Slider label="Input tokens per request" value={inputTokens} min={100} max={10000} step={100}
+          onChange={value => { setInputTokens(value); interacted.current = true }} />
+        <Slider label="Output tokens per request" value={outputTokens} min={50} max={5000} step={50}
+          onChange={value => { setOutputTokens(value); interacted.current = true }} />
+        <Slider label="Requests per day" value={requestsPerDay} min={100} max={100000} step={100}
+          onChange={value => { setRequestsPerDay(value); interacted.current = true }} />
+        <dl className="site-facts">
+          <div><dt>Tokens / request</dt><dd>{(inputTokens + outputTokens).toLocaleString('en-US')}</dd></div>
+          <div><dt>Requests / month</dt><dd>{requestsPerMonth.toLocaleString('en-US')}</dd></div>
+          <div><dt>Total tokens / month</dt><dd>{((inputTokens + outputTokens) * requestsPerMonth / 1_000_000).toFixed(1)}M</dd></div>
+        </dl>
       </div>
-
-      {/* Results table */}
-      <div className="rounded-xl border border-zinc-200 dark:border-zinc-700 overflow-hidden overflow-x-auto shadow-sm">
-        <table className="w-full text-sm border-collapse">
-          <thead>
-            <tr className="bg-zinc-50 dark:bg-zinc-800/80 border-b border-zinc-200 dark:border-zinc-700">
-              <th className="px-4 py-3 font-semibold text-zinc-700 dark:text-zinc-300 text-left">Model</th>
-              <th className="px-4 py-3 font-semibold text-zinc-400 text-left hidden sm:table-cell">Provider</th>
-              <th className="px-4 py-3 font-semibold text-emerald-700 dark:text-emerald-400 text-right">Est. Monthly Cost</th>
+      <div>
+        <table className="site-data" aria-label="Estimated monthly costs">
+          <thead><tr><th scope="col">Model</th><th scope="col" className="hidden sm:table-cell">Provider</th><th scope="col" className="site-in text-right">Monthly cost</th></tr></thead>
+          <tbody>{results.map(({ model, monthly }) => (
+            <tr key={model.slug}>
+              <th scope="row" className="text-left"><Link href={`/models/${model.slug}`} prefetch={false} className="hover:underline">{model.name}</Link></th>
+              <td className="hidden sm:table-cell">{model.provider}</td>
+              <td className="site-in whitespace-nowrap text-right">{fmt(monthly)}</td>
             </tr>
-          </thead>
-          <tbody className="divide-y divide-zinc-100 dark:divide-zinc-800">
-            {results.map(({ model, monthly }, i) => (
-              <tr key={model.slug} className={i % 2 === 0 ? 'bg-white dark:bg-zinc-900' : 'bg-zinc-50/60 dark:bg-zinc-800/30'}>
-                <td className="px-4 py-3 font-medium text-zinc-800 dark:text-zinc-200 whitespace-nowrap">{model.name}</td>
-                <td className="px-4 py-3 text-zinc-400 dark:text-zinc-500 hidden sm:table-cell">{model.provider}</td>
-                <td className="px-4 py-3 text-right font-mono font-bold text-emerald-700 dark:text-emerald-400 whitespace-nowrap">
-                  {fmt(monthly)}
-                </td>
-              </tr>
-            ))}
-          </tbody>
+          ))}</tbody>
         </table>
+        <p className="site-meta">Based on a 30-day month and catalog rates. <Link className="site-action" href="/">Check live rates →</Link></p>
       </div>
-      <p className="text-xs text-zinc-400 dark:text-zinc-500 -mt-4">
-        Estimates based on static pricing data. Actual costs may vary. See{' '}
-        <Link href="/" className="underline hover:text-zinc-600 dark:hover:text-zinc-300">the calculator</Link> for live pricing.
-      </p>
     </div>
   )
 }

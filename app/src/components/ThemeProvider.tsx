@@ -6,8 +6,6 @@ type Theme = 'light' | 'dark'
 type Preference = Theme | 'system'
 
 const ThemeContext = createContext<{
-  theme: Theme
-  toggle: () => void
   preference: Preference
   setPreference: (value: Preference) => void
 } | null>(null)
@@ -19,7 +17,6 @@ export function useTheme() {
 }
 
 export default function ThemeProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setTheme] = useState<Theme>('light')
   const [preference, setStoredPreference] = useState<Preference>('system')
 
   useEffect(() => {
@@ -30,7 +27,6 @@ export default function ThemeProvider({ children }: { children: React.ReactNode 
       const value = stored === 'dark' || stored === 'light' ? stored : 'system'
       const current = value === 'system' ? (media.matches ? 'dark' : 'light') : value
       setStoredPreference(value)
-      setTheme(current)
       document.documentElement.classList.toggle('dark', current === 'dark')
     }
     const frame = window.requestAnimationFrame(sync)
@@ -52,12 +48,11 @@ export default function ThemeProvider({ children }: { children: React.ReactNode 
       else localStorage.setItem('theme', value)
     } catch {}
     setStoredPreference(value)
-    setTheme(next)
     document.documentElement.classList.toggle('dark', next === 'dark')
   }
 
   return (
-    <ThemeContext.Provider value={{ theme, preference, setPreference, toggle: () => setPreference(theme === 'light' ? 'dark' : 'light') }}>
+    <ThemeContext.Provider value={{ preference, setPreference }}>
       {children}
     </ThemeContext.Provider>
   )

@@ -54,9 +54,10 @@ export function formatNumber(n: number): string {
   return n.toLocaleString('en-US', { maximumFractionDigits: 2 })
 }
 
-export function formatMoney(n: number): string {
+export function formatMoney(n: number, fixedDecimals?: number): string {
   if (!isFinite(n) || n <= 0) return '$0.00'
   if (n >= 0.01) {
+    if (fixedDecimals !== undefined) return '$' + n.toFixed(fixedDecimals)
     return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 4 })
   }
   // Sub-cent: spell out the decimals with ~3 significant digits, no scientific notation.
@@ -72,6 +73,12 @@ export function formatMoney(n: number): string {
     }
   }
   return '$' + s
+}
+
+export function formatTokenRate(pricePerToken: number): string {
+  const perMillion = pricePerToken * 1_000_000
+  const digits = perMillion >= 1 ? 2 : perMillion >= 0.01 ? 3 : 4
+  return '$' + perMillion.toFixed(digits)
 }
 
 export function formatPricePerMillion(pricePerToken: number): string {

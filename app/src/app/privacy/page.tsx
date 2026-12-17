@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { buildMetadata } from '@/lib/seo'
-import Breadcrumb from '@/components/Breadcrumb'
+import SitePage from '@/components/SitePage'
 
 export const metadata: Metadata = buildMetadata({
   title: 'Privacy Policy',
@@ -11,22 +11,17 @@ export const metadata: Metadata = buildMetadata({
 
 export default function PrivacyPage() {
   return (
-    <div className="mx-auto max-w-2xl px-6 py-10">
-      <Breadcrumb crumbs={[{ label: 'Home', href: '/' }, { label: 'Privacy Policy' }]} />
-
-      <h1 className="text-3xl font-bold text-zinc-900 dark:text-zinc-50 mb-2">Privacy Policy</h1>
-      <p className="text-xs text-zinc-400 dark:text-zinc-500 mb-8">Last updated: May 2026</p>
-
-      <div className="flex flex-col gap-6 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Overview</h2>
+    <SitePage title="Privacy Policy" narrow meta={<p className="site-meta">Last updated May 2026</p>}>
+      <div className="site-stack site-prose">
+        <section className="site-section">
+          <h2>Overview</h2>
           <p>
             TokenRate (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) operates the website tokenrate.dev. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, and how third-party advertising works on this site.
           </p>
         </section>
 
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Data We Collect</h2>
+        <section className="site-section">
+          <h2>Data We Collect</h2>
           <p>
             <strong className="text-zinc-800 dark:text-zinc-200">We do not collect personal information.</strong> TokenRate does not require account creation, login, or any personally identifiable information to use.
           </p>
@@ -38,8 +33,8 @@ export default function PrivacyPage() {
           </p>
         </section>
 
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Advertising & Google AdSense</h2>
+        <section className="site-section">
+          <h2>Advertising & Google AdSense</h2>
           <p>
             TokenRate uses <strong className="text-zinc-800 dark:text-zinc-200">Google AdSense</strong> to display advertisements. Google AdSense is a third-party advertising service operated by Google LLC.
           </p>
@@ -81,8 +76,8 @@ export default function PrivacyPage() {
           </p>
         </section>
 
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Cookies</h2>
+        <section className="site-section">
+          <h2>Cookies</h2>
           <p>
             TokenRate uses cookies in the following ways:
           </p>
@@ -96,15 +91,15 @@ export default function PrivacyPage() {
           </ul>
         </section>
 
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Local Storage</h2>
+        <section className="site-section">
+          <h2>Local Storage</h2>
           <p>
             In addition to cookies, TokenRate uses browser <code className="font-mono text-xs bg-zinc-100 dark:bg-zinc-800 px-1 py-0.5 rounded">localStorage</code> to store your theme preference. This data never leaves your device and is not accessible to third parties.
           </p>
         </section>
 
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Third-Party Services</h2>
+        <section className="site-section">
+          <h2>Third-Party Services</h2>
           <p>
             Pricing data is fetched from{' '}
             <a href="https://openrouter.ai" className="text-emerald-600 dark:text-emerald-400 hover:underline" target="_blank" rel="noopener noreferrer">OpenRouter</a>{' '}
@@ -122,22 +117,22 @@ export default function PrivacyPage() {
           </p>
         </section>
 
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Your Rights</h2>
+        <section className="site-section">
+          <h2>Your Rights</h2>
           <p>
             Depending on your location, you may have rights under applicable privacy laws (including GDPR and CCPA) to access, correct, or delete personal data we hold about you. Since we do not collect personal data directly, most of these rights apply to data held by our third-party service providers (Google, Vercel). You may exercise your rights with those providers directly via the links in this policy.
           </p>
         </section>
 
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Changes</h2>
+        <section className="site-section">
+          <h2>Changes</h2>
           <p>
             We may update this privacy policy from time to time. The &ldquo;last updated&rdquo; date at the top of this page will reflect any changes.
           </p>
         </section>
 
-        <section>
-          <h2 className="text-lg font-bold text-zinc-900 dark:text-zinc-50 mb-2">Contact</h2>
+        <section className="site-section">
+          <h2>Contact</h2>
           <p>
             Questions about this policy? Email us at{' '}
             <a href="mailto:nodea.ai@gmail.com" className="text-emerald-600 dark:text-emerald-400 hover:underline">
@@ -146,6 +141,6 @@ export default function PrivacyPage() {
           </p>
         </section>
       </div>
-    </div>
+    </SitePage>
   )
 }
