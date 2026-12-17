@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useTheme } from './ThemeProvider'
+import BrandLink from './BrandLink'
 
 export default function Nav() {
   const pathname = usePathname()
@@ -14,7 +15,7 @@ export default function Nav() {
   return (
     <header className="calculator-mast">
       <div className="calculator-width">
-        <Link className="calculator-brand" href="/"><span>Token</span>Rate</Link>
+        <BrandLink />
         <nav aria-label="Main navigation">
           <Link href="/models" aria-current={models ? (pathname === '/models' ? 'page' : 'location') : undefined}>Models</Link>
           <Link href="/tools" aria-current={tools ? (pathname === '/tools' ? 'page' : 'location') : undefined}>Tools</Link>

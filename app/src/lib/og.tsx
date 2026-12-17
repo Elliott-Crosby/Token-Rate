@@ -91,8 +91,8 @@ function header(iconSrc: string, live: boolean) {
         />
         {/* Satori inserts a fixed gap between adjacent text runs; pull the second
             color run back so the two-tone wordmark reads as one word "TokenRate". */}
-        <span style={{ fontSize: 31, fontWeight: 900, color: C.emerald, letterSpacing: '-0.02em' }}>Token</span>
-        <span style={{ fontSize: 31, fontWeight: 900, color: C.ink, letterSpacing: '-0.02em', marginLeft: -9 }}>
+        <span style={{ fontSize: 31, fontWeight: 900, color: C.ink, letterSpacing: '-0.02em' }}>Token</span>
+        <span style={{ fontSize: 31, fontWeight: 900, color: C.emeraldLt, letterSpacing: '-0.02em', marginLeft: -9 }}>
           Rate
         </span>
       </div>

@@ -53,12 +53,30 @@ html.dark { color-scheme: dark; }
   text-decoration-thickness: 2px;
   text-underline-offset: 7px;
 }
-.calculator-brand {
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: -.055em;
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: clamp(122px, 18vw, 154px);
+  min-height: 32px;
+  color: var(--site-ink);
 }
-.calculator-brand span { color: light-dark(#00684a, #83dbb3); }
+.brand-logo { width: 100%; height: auto; }
+.brand-dark {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  font-size: clamp(18px, 2.5vw, 22px);
+  font-weight: 750;
+  letter-spacing: -.05em;
+}
+.brand-dark img { width: 29px; height: 29px; }
+.brand-rate { color: var(--site-green); }
+.dark .brand-logo { display: none; }
+.dark .brand-dark { display: inline-flex; }
+.site-footer .brand-link { width: 110px; min-height: 24px; }
+.site-footer .brand-dark { font-size: 16px; }
+.site-footer .brand-dark img { width: 21px; height: 21px; }
 .calculator-mast select {
   font: inherit;
   font-size: 12px;

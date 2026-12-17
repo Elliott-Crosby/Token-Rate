@@ -1,26 +1,19 @@
 import sharp from 'sharp'
-import { writeFileSync, readFileSync, unlinkSync, existsSync } from 'node:fs'
+import { writeFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const appDir = join(__dirname, '..', 'src', 'app')
-const src = join(appDir, 'tr-logo-source.webp')
-
-if (!existsSync(src)) {
-  console.error(`Missing source: ${src}`)
-  process.exit(1)
-}
+const src = join(__dirname, '..', 'assets', 'brand', 'icon.png')
 
 // PNGs Next.js will serve via file-convention routes.
-// We bake on a transparent background so the navy circle in the source
-// becomes the visible icon shape.
+// Preserve the transparency of the supplied mark.
 const targets = [
   { out: join(appDir, 'icon.png'), size: 512 },
   { out: join(appDir, 'apple-icon.png'), size: 180 },
 ]
 
-const buffers = {}
 for (const { out, size } of targets) {
   const buf = await sharp(src)
     .resize(size, size, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 } })
@@ -28,7 +21,6 @@ for (const { out, size } of targets) {
     .png()
     .toBuffer()
   writeFileSync(out, buf)
-  buffers[size] = buf
   console.log(`wrote ${out} (${buf.length} bytes)`)
 }
 
@@ -59,8 +51,8 @@ for (let i = 0; i < icoSizes.length; i++) {
   const s = icoSizes[i]
   const png = pngs[i]
   const e = Buffer.alloc(16)
-  e.writeUInt8(s === 256 ? 0 : s, 0) // width (0 = 256)
-  e.writeUInt8(s === 256 ? 0 : s, 1) // height
+  e.writeUInt8(s, 0)                 // width
+  e.writeUInt8(s, 1)                 // height
   e.writeUInt8(0, 2)                 // color count
   e.writeUInt8(0, 3)                 // reserved
   e.writeUInt16LE(1, 4)              // color planes
@@ -76,7 +68,3 @@ const ico = Buffer.concat([header, ...entries, ...images])
 const icoPath = join(appDir, 'favicon.ico')
 writeFileSync(icoPath, ico)
 console.log(`wrote ${icoPath} (${ico.length} bytes)`)
-
-// Clean up the source artifact so it doesn't ship.
-unlinkSync(src)
-console.log(`removed source ${src}`)

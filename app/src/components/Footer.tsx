@@ -1,10 +1,11 @@
 import Link from 'next/link'
+import BrandLink from './BrandLink'
 
 export default function Footer() {
   return (
     <footer className="site-footer">
       <div>
-        <Link href="/" className="font-semibold">TokenRate</Link>
+        <BrandLink />
         <p>Pricing via OpenRouter</p>
       </div>
       <nav aria-label="Footer">
