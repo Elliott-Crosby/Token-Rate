@@ -1,3 +1,4 @@
+import { unstable_cache } from 'next/cache'
 import type { ProviderGroup, ModelPricing } from './types'
 import { ALL_MODELS, PROVIDER_PREFIXES } from './models'
 import { getQualityMap, lookupQuality } from './quality-index'
@@ -28,24 +29,26 @@ const PROVIDER_MAP: { prefix: string; label: string }[] = PROVIDER_PREFIXES.map(
   label: p.name,
 }))
 
-export async function getPricingCatalog(): Promise<{ providerGroups: ProviderGroup[]; pricingLive: boolean }> {
-  try {
-    const [orRes, qualityMap] = await Promise.all([
+// Cache the timestamp with the rates so a cache hit keeps the original check time.
+const getLivePricingCatalog = unstable_cache(
+  async () => {
+    const [{ models, checkedAt }, qualityMap] = await Promise.all([
       fetch('https://openrouter.ai/api/v1/models', {
-        next: { revalidate: 3600 },
+        cache: 'no-store',
         headers: { Accept: 'application/json' },
+      }).then(async response => {
+        if (!response.ok) throw new Error(`OpenRouter ${response.status}`)
+        const json: { data: OpenRouterModel[] } = await response.json()
+        return { models: json.data, checkedAt: new Date().toISOString() }
       }),
       getQualityMap(),
     ])
-    if (!orRes.ok) throw new Error(`OpenRouter ${orRes.status}`)
-
-    const json: { data: OpenRouterModel[] } = await orRes.json()
 
     const groups: Record<string, ModelPricing[]> = {}
     const seen: Record<string, Set<string>> = {}
     PROVIDER_MAP.forEach(({ label }) => { groups[label] = []; seen[label] = new Set() })
 
-    for (const m of json.data) {
+    for (const m of models) {
       const entry = PROVIDER_MAP.find(({ prefix }) => m.id.startsWith(prefix))
       if (!entry) continue
 
@@ -85,7 +88,15 @@ export async function getPricingCatalog(): Promise<{ providerGroups: ProviderGro
       models: groups[label].sort((a, b) => b.inputPricePerToken - a.inputPricePerToken),
     }))
     if (!providerGroups.length) throw new Error('No eligible live models')
-    return { providerGroups, pricingLive: true }
+    return { providerGroups, checkedAt }
+  },
+  ['openrouter-pricing-catalog'],
+  { revalidate: 3600 },
+)
+
+export async function getPricingCatalog(): Promise<{ providerGroups: ProviderGroup[]; pricingLive: boolean; checkedAt: string | null }> {
+  try {
+    return { ...await getLivePricingCatalog(), pricingLive: true }
   } catch {
     const groups = new Map<string, ModelPricing[]>()
     for (const model of ALL_MODELS) {
@@ -103,6 +114,6 @@ export async function getPricingCatalog(): Promise<{ providerGroups: ProviderGro
       })
       groups.set(model.provider, rows)
     }
-    return { providerGroups: Array.from(groups, ([name, models]) => ({ name, models })), pricingLive: false }
+    return { providerGroups: Array.from(groups, ([name, models]) => ({ name, models })), pricingLive: false, checkedAt: null }
   }
 }

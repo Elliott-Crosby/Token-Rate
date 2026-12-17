@@ -7,6 +7,7 @@ import { COST_PRESETS, QUALITY_PRESETS, type CostPreset, type QualityPreset } fr
 import { track } from '@/lib/track'
 import { detectTier, TIER_LABELS, type Tier } from '@/lib/tier'
 import { byNewest } from '@/lib/sort'
+import PricingStatus from './PricingStatus'
 
 type SortOption = 'newest' | 'value' | 'quality' | 'cheapest' | 'expensive' | 'name' | 'provider'
 const MODES = [
@@ -16,7 +17,7 @@ const MODES = [
 ] as const
 const AMOUNT_LABEL: Record<InputMode, string> = { money: 'Amount in dollars', tokens: 'Token count', characters: 'Character count' }
 
-export default function ConverterClient({ providerGroups, pricingLive }: { providerGroups: ProviderGroup[]; pricingLive: boolean }) {
+export default function ConverterClient({ providerGroups, checkedAt }: { providerGroups: ProviderGroup[]; checkedAt: string | null }) {
   const [mode, setMode] = useState<InputMode>('money')
   const [raw, setRaw] = useState('13')
   const [edited, setEdited] = useState(false)
@@ -146,6 +147,7 @@ export default function ConverterClient({ providerGroups, pricingLive }: { provi
             </label>
           ))}
         </fieldset>
+        <PricingStatus checkedAt={checkedAt} />
       </div>
       {amount !== '' && !amountValid && <p id="mix-error" role="alert">Enter a valid nonnegative number.</p>}
       <div className="tr-search">
@@ -242,9 +244,7 @@ export default function ConverterClient({ providerGroups, pricingLive }: { provi
         </tbody>
       </table>
       {results.length === 0 && <p className="tr-empty" role="status">No matching models.</p>}
-      <p className="tr-note">{mode === 'characters' ? 'Estimated at 4 characters per token.' : 'Each result uses the full amount at its own rate.'}
-        {!pricingLive && ' Rates are from the saved catalog.'}
-      </p>
+      <p className="tr-note">{mode === 'characters' ? 'Estimated at 4 characters per token.' : 'Each result uses the full amount at its own rate.'}</p>
     </>
   )
 }

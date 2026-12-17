@@ -13,14 +13,14 @@ export const metadata: Metadata = {
 }
 
 export default async function Home() {
-  const { providerGroups, pricingLive } = await getPricingCatalog()
+  const { providerGroups, checkedAt } = await getPricingCatalog()
 
   return (
     <div id="tr-mix">
       <JsonLd data={webAppSchema()} />
       <div className="tr-wrap calculator-content">
         <h1>AI token calculator</h1>
-        <ConverterClient providerGroups={providerGroups} pricingLive={pricingLive} />
+        <ConverterClient providerGroups={providerGroups} checkedAt={checkedAt} />
       </div>
     </div>
   )
