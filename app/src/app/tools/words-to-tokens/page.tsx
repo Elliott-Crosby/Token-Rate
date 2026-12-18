@@ -18,7 +18,7 @@ const HOW_TO_STEPS = [
   },
   {
     name: 'Read the token count',
-    text: 'The estimator instantly displays the approximate token count using the standard 4-characters-per-token English approximation.',
+    text: 'The estimator instantly displays the approximate token count using the rough English estimate of four characters per token.',
   },
   {
     name: 'Compare costs across models',
@@ -29,25 +29,25 @@ const HOW_TO_STEPS = [
 export default function WordsToTokensPage() {
   return (
     <ToolPage title="Words to tokens" path="/tools/words-to-tokens"
-      intro="Estimate tokens and costs from pasted text. The estimate uses four characters per token." narrow
+      intro="Estimate tokens and costs from pasted text. The estimate uses about four characters per English token. Code, emoji and other languages can vary widely." narrow
       instructions={{ name: "Words to tokens", description: "Estimate tokens in a piece of text and compare API costs.",
         url: SITE_URL + '/tools/words-to-tokens', totalTime: 'PT30S', steps: HOW_TO_STEPS }}>
       <WordsToTokensClient />
       <details className="site-disclosure">
-        <summary>Word-to-token reference</summary>
+        <summary>English reference · about 0.75 words per token</summary>
         <table className="site-data">
           <thead><tr><th scope="col">Example</th><th scope="col" className="text-right">Words</th><th scope="col" className="text-right site-in">Est. tokens</th></tr></thead>
           <tbody>
             {[
-              ['Short email', 100, 133],
-              ['Standard email', 250, 333],
-              ['Blog post', 1000, 1333],
-              ['Long article', 3000, 4000],
-              ['Short story', 7500, 10000],
-              ['Novella', 40000, 53333],
-              ['Full novel', 80000, 106666],
-            ].map(([label, words, tokens]) => (
-              <tr key={label}><th scope="row" className="text-left">{label}</th><td className="text-right">{words.toLocaleString('en-US')}</td><td className="site-in text-right">~{tokens.toLocaleString('en-US')}</td></tr>
+              ['Short email', 100] as const,
+              ['Standard email', 250] as const,
+              ['Blog post', 1000] as const,
+              ['Long article', 3000] as const,
+              ['Short story', 7500] as const,
+              ['Novella', 40000] as const,
+              ['Full novel', 80000] as const,
+            ].map(([label, words]) => (
+              <tr key={label}><th scope="row" className="text-left">{label}</th><td className="text-right">{words.toLocaleString('en-US')}</td><td className="site-in text-right">~{Math.round(words / 0.75).toLocaleString('en-US')}</td></tr>
             ))}
           </tbody>
         </table>

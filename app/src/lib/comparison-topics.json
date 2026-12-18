@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "claude-sonnet-5-vs-opus-4-8",
+    "title": "Claude Sonnet 5 vs Claude Opus 4.8",
+    "modelSlugs": [
+      "claude-sonnet-5",
+      "claude-opus-4-8"
+    ]
+  },
+  {
+    "slug": "claude-sonnet-5-vs-sonnet-4-6",
+    "title": "Claude Sonnet 5 vs Claude Sonnet 4.6",
+    "modelSlugs": [
+      "claude-sonnet-5",
+      "claude-sonnet-4-6"
+    ]
+  },
+  {
+    "slug": "gpt-4o-vs-claude-sonnet-4",
+    "title": "GPT-4o vs Claude Sonnet 4",
+    "modelSlugs": [
+      "gpt-4o",
+      "claude-sonnet-4"
+    ]
+  },
+  {
+    "slug": "cheapest-ai-models",
+    "title": "Lowest base token costs for a sample request",
+    "modelSlugs": [
+      "llama-3-1-8b",
+      "gemini-1-5-flash",
+      "gemini-2-0-flash",
+      "mistral-nemo",
+      "gpt-4o-mini",
+      "claude-haiku-4",
+      "mistral-small"
+    ]
+  },
+  {
+    "slug": "claude-opus-4-vs-gpt-o3",
+    "title": "Claude Opus 4 vs OpenAI o3",
+    "modelSlugs": [
+      "claude-opus-4",
+      "gpt-o3"
+    ]
+  },
+  {
+    "slug": "gemini-flash-vs-claude-haiku",
+    "title": "Gemini Flash vs Claude Haiku",
+    "modelSlugs": [
+      "gemini-2-0-flash",
+      "claude-haiku-4"
+    ]
+  },
+  {
+    "slug": "best-models-for-coding",
+    "title": "Coding model API costs",
+    "modelSlugs": [
+      "gpt-o3",
+      "claude-sonnet-4",
+      "deepseek-v3",
+      "gpt-4o",
+      "gemini-2-5-pro",
+      "codestral"
+    ]
+  },
+  {
+    "slug": "deepseek-v3-vs-gpt-4o",
+    "title": "DeepSeek V3 vs GPT-4o",
+    "modelSlugs": [
+      "deepseek-v3",
+      "gpt-4o"
+    ]
+  },
+  {
+    "slug": "open-source-vs-proprietary-llms",
+    "title": "Hosted open-weight and proprietary model costs",
+    "modelSlugs": [
+      "llama-3-1-405b",
+      "deepseek-v3",
+      "mistral-large",
+      "claude-opus-4",
+      "gpt-4o",
+      "gemini-2-5-pro"
+    ]
+  },
+  {
+    "slug": "reasoning-models-compared",
+    "title": "Reasoning model API costs",
+    "modelSlugs": [
+      "gpt-o3",
+      "deepseek-r1",
+      "o4-mini"
+    ]
+  },
+  {
+    "slug": "long-context-models-compared",
+    "title": "Long-Context AI Models Compared",
+    "modelSlugs": [
+      "gemini-2-5-pro",
+      "gemini-1-5-pro",
+      "gemini-2-5-flash",
+      "claude-opus-4"
+    ]
+  },
+  {
+    "slug": "llama-3-1-vs-gpt-4o",
+    "title": "Llama 3.1 405B vs GPT-4o",
+    "modelSlugs": [
+      "llama-3-1-405b",
+      "gpt-4o"
+    ]
+  },
+  {
+    "slug": "claude-opus-5-vs-fable-5",
+    "title": "Claude Opus 5 vs Claude Fable 5",
+    "modelSlugs": [
+      "claude-opus-5",
+      "claude-fable-5"
+    ]
+  },
+  {
+    "slug": "claude-opus-5-vs-gpt-5-6-sol",
+    "title": "Claude Opus 5 vs GPT-5.6 Sol",
+    "modelSlugs": [
+      "claude-opus-5",
+      "gpt-5-6-sol"
+    ]
+  },
+  {
+    "slug": "claude-opus-5-vs-kimi-k3",
+    "title": "Claude Opus 5 vs Kimi K3",
+    "modelSlugs": [
+      "claude-opus-5",
+      "kimi-k3"
+    ]
+  },
+  {
+    "slug": "claude-opus-5-vs-gemini-3-1-pro",
+    "title": "Claude Opus 5 vs Gemini 3.1 Pro",
+    "modelSlugs": [
+      "claude-opus-5",
+      "gemini-3-1-pro"
+    ]
+  },
+  {
+    "slug": "claude-opus-5-vs-opus-4-8",
+    "title": "Claude Opus 5 vs Claude Opus 4.8",
+    "modelSlugs": [
+      "claude-opus-5",
+      "claude-opus-4-8"
+    ]
+  }
+]

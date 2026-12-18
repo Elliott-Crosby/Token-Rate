@@ -1,0 +1,235 @@
+[
+  {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com",
+    "prefixes": [
+      "anthropic/"
+    ]
+  },
+  {
+    "slug": "openai",
+    "name": "OpenAI",
+    "url": "https://openai.com",
+    "prefixes": [
+      "openai/"
+    ]
+  },
+  {
+    "slug": "google",
+    "name": "Google",
+    "url": "https://ai.google",
+    "prefixes": [
+      "google/"
+    ]
+  },
+  {
+    "slug": "meta",
+    "name": "Meta",
+    "url": "https://llama.meta.com",
+    "prefixes": [
+      "meta-llama/"
+    ]
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "url": "https://www.deepseek.com",
+    "prefixes": [
+      "deepseek/"
+    ]
+  },
+  {
+    "slug": "xai",
+    "name": "xAI",
+    "url": "https://x.ai",
+    "prefixes": [
+      "x-ai/"
+    ]
+  },
+  {
+    "slug": "mistral",
+    "name": "Mistral",
+    "url": "https://mistral.ai",
+    "prefixes": [
+      "mistralai/"
+    ]
+  },
+  {
+    "slug": "qwen",
+    "name": "Qwen",
+    "url": "https://qwenlm.github.io",
+    "prefixes": [
+      "qwen/"
+    ]
+  },
+  {
+    "slug": "cohere",
+    "name": "Cohere",
+    "url": "https://cohere.com",
+    "prefixes": [
+      "cohere/"
+    ]
+  },
+  {
+    "slug": "amazon",
+    "name": "Amazon",
+    "url": "https://aws.amazon.com/bedrock",
+    "prefixes": [
+      "amazon/"
+    ]
+  },
+  {
+    "slug": "microsoft",
+    "name": "Microsoft",
+    "url": "https://azure.microsoft.com/en-us/products/phi",
+    "prefixes": [
+      "microsoft/"
+    ]
+  },
+  {
+    "slug": "zhipu",
+    "name": "Zhipu AI",
+    "url": "https://z.ai",
+    "prefixes": [
+      "z-ai/"
+    ]
+  },
+  {
+    "slug": "moonshot",
+    "name": "Moonshot AI",
+    "url": "https://www.moonshot.ai",
+    "prefixes": [
+      "moonshotai/"
+    ]
+  },
+  {
+    "slug": "nvidia",
+    "name": "NVIDIA",
+    "url": "https://build.nvidia.com",
+    "prefixes": [
+      "nvidia/"
+    ]
+  },
+  {
+    "slug": "minimax",
+    "name": "MiniMax",
+    "url": "https://www.minimax.io",
+    "prefixes": [
+      "minimax/"
+    ]
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "prefixes": [
+      "perplexity/"
+    ]
+  },
+  {
+    "slug": "nous",
+    "name": "Nous Research",
+    "url": "https://nousresearch.com",
+    "prefixes": [
+      "nousresearch/"
+    ]
+  },
+  {
+    "slug": "bytedance",
+    "name": "ByteDance",
+    "url": "https://seed.bytedance.com",
+    "prefixes": [
+      "bytedance-seed/",
+      "bytedance/"
+    ]
+  },
+  {
+    "slug": "arcee",
+    "name": "Arcee AI",
+    "url": "https://www.arcee.ai",
+    "prefixes": [
+      "arcee-ai/"
+    ]
+  },
+  {
+    "slug": "ai21",
+    "name": "AI21 Labs",
+    "url": "https://www.ai21.com",
+    "prefixes": [
+      "ai21/"
+    ]
+  },
+  {
+    "slug": "reka",
+    "name": "Reka AI",
+    "url": "https://www.reka.ai",
+    "prefixes": [
+      "rekaai/"
+    ]
+  },
+  {
+    "slug": "ibm",
+    "name": "IBM",
+    "url": "https://www.ibm.com/granite",
+    "prefixes": [
+      "ibm-granite/"
+    ]
+  },
+  {
+    "slug": "tencent",
+    "name": "Tencent",
+    "url": "https://hunyuan.tencent.com",
+    "prefixes": [
+      "tencent/"
+    ]
+  },
+  {
+    "slug": "inflection",
+    "name": "Inflection AI",
+    "url": "https://inflection.ai",
+    "prefixes": [
+      "inflection/"
+    ]
+  },
+  {
+    "slug": "liquid",
+    "name": "Liquid AI",
+    "url": "https://www.liquid.ai",
+    "prefixes": [
+      "liquid/"
+    ]
+  },
+  {
+    "slug": "allenai",
+    "name": "Allen Institute for AI",
+    "url": "https://allenai.org",
+    "prefixes": [
+      "allenai/"
+    ]
+  },
+  {
+    "slug": "baidu",
+    "name": "Baidu",
+    "url": "https://yiyan.baidu.com",
+    "prefixes": [
+      "baidu/"
+    ]
+  },
+  {
+    "slug": "writer",
+    "name": "Writer",
+    "url": "https://writer.com",
+    "prefixes": [
+      "writer/"
+    ]
+  },
+  {
+    "slug": "upstage",
+    "name": "Upstage",
+    "url": "https://www.upstage.ai",
+    "prefixes": [
+      "upstage/"
+    ]
+  }
+]

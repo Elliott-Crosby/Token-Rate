@@ -118,7 +118,7 @@ function header(iconSrc: string, live: boolean) {
             }}
           />
           <span style={{ fontSize: 20, fontWeight: 700, color: C.emeraldTx, letterSpacing: '0.01em' }}>
-            Prices updated daily
+            OpenRouter rates
           </span>
         </div>
       ) : (
@@ -248,7 +248,7 @@ export async function renderOGCard({
           ) : null}
         </div>
 
-        {footer('AI token calculator · live pricing comparison')}
+        {footer('AI token calculator · OpenRouter comparison')}
       </div>
     ),
     { ...OG_SIZE, fonts },
@@ -258,10 +258,10 @@ export async function renderOGCard({
 // ── The homepage "site thumbnail": a live price board ────────
 // Recognisable flagships spanning the price range, priced from the live-updated
 // catalogue so the numbers on the card are the numbers on the site.
-const BOARD_SLUGS = ['claude-sonnet-5', 'gpt-4o', 'gemini-2-5-pro', 'llama-4-maverick']
+const BOARD_SLUGS = ['claude-sonnet-5', 'gpt-4o', 'gemini-3-1-pro', 'llama-4-maverick']
 
 function fmtPrice(n: number): string {
-  return '$' + n.toFixed(2)
+  return '$' + n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 10})
 }
 
 export async function renderPriceBoardCard(): Promise<ImageResponse> {
@@ -362,7 +362,7 @@ export async function renderPriceBoardCard(): Promise<ImageResponse> {
                   color: C.faint,
                 }}
               >
-                LIVE PRICE · $ PER 1M INPUT TOKENS
+                OPENROUTER · $ PER 1M INPUT TOKENS
               </span>
             </div>
 
@@ -391,7 +391,7 @@ export async function renderPriceBoardCard(): Promise<ImageResponse> {
           </div>
         </div>
 
-        {footer('Money, tokens & characters · live data from OpenRouter')}
+        {footer('Money, tokens & characters · prices from OpenRouter')}
       </div>
     ),
     { ...OG_SIZE, fonts },

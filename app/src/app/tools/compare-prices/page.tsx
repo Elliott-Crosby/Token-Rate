@@ -9,12 +9,12 @@ export const metadata = buildMetadata({
   path: '/tools/compare-prices',
 })
 
-export default async function ComparePricesPage() {
-  const { providerGroups, pricingLive } = await getPricingCatalog()
+export default function ComparePricesPage() {
+  const { providerGroups } = getPricingCatalog()
   return (
     <ToolPage title="Compare model prices" path="/tools/compare-prices">
       <PriceCompareClient providerGroups={providerGroups} />
-      {!pricingLive && <p className="site-meta">Rates are from the saved catalog.</p>}
+      <p className="site-meta">OpenRouter base rates. Quality uses the Artificial Analysis index. Value divides that score by input dollars per million tokens.</p>
     </ToolPage>
   )
 }

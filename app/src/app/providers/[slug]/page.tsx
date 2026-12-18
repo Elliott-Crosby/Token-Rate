@@ -23,10 +23,11 @@ export async function generateMetadata({
   const models = getModelsByProvider(slug)
   const cheapest = [...models].sort((a, b) => a.inputPricePerMillion - b.inputPricePerMillion)[0]
   return buildMetadata({
-    title: `${provider.name} API Pricing — All Models Compared`,
+    title: `${provider.name} Model Pricing on OpenRouter`,
     description: cheapest
-      ? `${provider.name} API pricing for ${models.length} models, starting at $${cheapest.inputPricePerMillion}/1M input tokens.`
-      : provider.description,
+      ? `${provider.name} model pricing on OpenRouter for ${models.length} models, starting at $${cheapest.inputPricePerMillion}/1M input tokens.`
+      : 'No current OpenRouter listings.',
+    noIndex: !models.length,
     path: `/providers/${slug}`,
   })
 }
@@ -48,9 +49,9 @@ export default async function ProviderPage({ params }: { params: Promise<{ slug:
         name: `${provider.name} models`,
         urls: models.map(model => `https://tokenrate.dev/models/${model.slug}`),
       })} />}
-      <SitePage title={`${provider.name} API pricing`} intro={provider.description}
-        action={<Link className="site-action" href="/providers">All providers →</Link>}
-        meta={provider.url && <p className="site-meta"><a className="site-action" href={provider.url} target="_blank" rel="noopener noreferrer">Provider website ↗</a></p>}>
+      <SitePage title={`${provider.name} model pricing on OpenRouter`}
+        action={<Link className="site-action" href="/providers">All creators →</Link>}
+        meta={provider.url && <p className="site-meta"><a className="site-action" href={provider.url} target="_blank" rel="noopener noreferrer">Creator website ↗</a></p>}>
         {models.length > 0
           ? <ModelDirectory models={models.map(catalogEntry)} singleProvider />
           : <p className="site-note">The catalog has no model rates for {provider.name} yet.</p>}

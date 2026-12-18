@@ -3,13 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node scripts/build-models.mjs && node scripts/build-blog-catalog.mjs && next dev",
-    "build": "node scripts/build-models.mjs && node scripts/build-blog-catalog.mjs && next build",
-    "vercel-build": "node scripts/build-models.mjs && node scripts/build-blog-catalog.mjs && next build",
+    "dev": "node scripts/build-blog-catalog.mjs && next dev",
+    "build": "node scripts/build-blog-catalog.mjs && next build",
+    "vercel-build": "node scripts/build-blog-catalog.mjs && next build",
     "build:models": "node scripts/build-models.mjs",
     "build:blog-catalog": "node scripts/build-blog-catalog.mjs",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "node --test tests/*.test.mjs",
+    "check:site": "node scripts/check-site.mjs",
+    "approve:draft": "node scripts/approve-draft.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

@@ -1,0 +1,60 @@
+{
+  "slug": "gpt-6-3-astra-vs-mistral-5-flash-workload-costs",
+  "category": "comparisons",
+  "publishedAt": "2026-12-18",
+  "kind": "guide",
+  "readTime": "2 min read",
+  "title": "GPT-6.3 Astra vs Mistral 5 Flash for extraction and long answers",
+  "description": "How the output budget affects the cost of two text workloads at equal request volume.",
+  "comparison": {
+    "caption": "Base USD rates per million tokens and total USD for 10,000 requests, observed 2026-12-18 UTC.",
+    "columns": [
+      "Listing",
+      "Input",
+      "Output",
+      "8,000 in / 200 out",
+      "1,000 in / 2,000 out"
+    ],
+    "rows": [
+      [
+        "GPT-6.3 Astra",
+        "$8.00",
+        "$40.00",
+        "$720.00",
+        "$880.00"
+      ],
+      [
+        "Mistral 5 Flash",
+        "$0.105",
+        "$0.30",
+        "$9.00",
+        "$7.05"
+      ]
+    ]
+  },
+  "faq": [],
+  "sources": [
+    {
+      "label": "OpenRouter model catalog",
+      "url": "https://openrouter.ai/api/v1/models"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What the estimate buys",
+      "body": "Start with the same prompts for [GPT-6.3 Astra](/models/gpt-6-3-astra) and [Mistral 5 Flash](/models/mistral-5-flash). The table holds the token counts fixed to isolate the rate difference. For a production decision, record the billable counts and accepted answers separately on each model."
+    },
+    {
+      "heading": "Document extraction",
+      "body": "With 8,000 input and 200 output tokens per call, 10,000 calls cost $720.00 for GPT-6.3 Astra and $9.00 for Mistral 5 Flash. Mistral 5 Flash costs $711.00 less. Extra retries or fees above that amount erase the advantage. Removing 1,000 repeated input tokens per request would save $80.00 for GPT-6.3 Astra. Try removing repeated boilerplate first and compare the extracted fields on the same documents."
+    },
+    {
+      "heading": "Long replies and revisions",
+      "body": "With 1,000 input and 2,000 output tokens per call, 10,000 calls cost $880.00 for GPT-6.3 Astra and $7.05 for Mistral 5 Flash. Mistral 5 Flash costs $872.95 less. For a long-answer task, include any extra calls to finish truncated responses. Reducing each response by 500 tokens would save $200.00 for GPT-6.3 Astra. Check that shorter replies still meet the acceptance criteria."
+    },
+    {
+      "heading": "When the result changes",
+      "body": "Changing the input-to-output ratio alone cannot reverse the order at these base prices. Use [the request calculator](/tools/token-to-usd) with observed counts. Include billed reasoning in output and price any cache reads, writes and tools separately. Divide the resulting bill by the number of acceptable responses."
+    }
+  ]
+}

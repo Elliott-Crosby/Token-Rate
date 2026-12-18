@@ -1,0 +1,55 @@
+{
+  "slug": "claude-haiku-5-5-vs-gpt-6-luna",
+  "category": "comparisons",
+  "placement": "comparison",
+  "kind": "guide",
+  "keyword": "Claude Haiku 5.5 vs GPT-6 Luna",
+  "title": "Claude Haiku 5.5 vs GPT-6 Luna: Which Low-Cost API Is Cheaper?",
+  "seoTitle": "Claude Haiku 5.5 vs GPT-6 Luna: API Cost",
+  "description": "Compare Haiku 5.5 and GPT-6 Luna token rates, batch prices and the impact of prompt-length thresholds.",
+  "tldr": "Claude Haiku 5.5 and GPT-6 Luna both list $0.10 input and $0.50 output per million tokens for short standard requests. They also offer the same short batch input/output prices. Haiku’s rate increases when a prompt exceeds 100,000 input tokens; Luna’s standard long threshold is above 272,000, making Luna the less expensive option for equal token usage in the intermediate range.",
+  "readTime": "4 min read",
+  "publishedAt": "2026-12-17",
+  "pricingAsOf": "2026-12-17",
+  "tags": [
+    "Haiku vs Luna API cost",
+    "cheap model classification"
+  ],
+  "sections": [
+    {
+      "heading": "Direct API rate card",
+      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| Claude Haiku 5.5 (short) | $0.1 | $0.5 | $0.01 | $0.05 / $0.25 |\n| Claude Haiku 5.5 (> 100,000 input) | $0.5 | $2.5 | $0.05 | $0.25 / $1.25 |\n| GPT-6 Luna (short) | $0.1 | $0.5 | $0.01 | $0.05 / $0.25 |\n| GPT-6 Luna (> 272,000 input) | $0.2 | $1 | $0.02 | Not shown |"
+    },
+    {
+      "heading": "Calculated workload costs",
+      "body": "The estimates multiply uncached input and total billable output (including reasoning where the endpoint bills it) by their respective per-million rates, divide by 1,000,000, then multiply by request count. They exclude cache writes/reads unless explicitly included in a scenario, tools, tax, regional premiums, retries and contracted discounts. Equal token counts are controlled assumptions, not benchmark observations. If an output usage total already includes reasoning, do not add reasoning a second time. Use the provider’s actual usage response to establish the billable units.\n\n| Workload per request | Requests | Claude Haiku 5.5 | GPT-6 Luna |\n|---|---:|---:|---:|\n| 1,500 input + 200 output | 1,000,000 | $250 | $250 |\n| 95,000 input + 2,000 output | 1,000 | $10.5 | $10.5 |\n| 150,000 input + 2,000 output | 1,000 | $80 | $16 |\n\nFor live route prices and workload planning, consult the [Claude Haiku 5.5 model page](/models/claude-haiku-5-5), [GPT-6 Luna model page](/models/gpt-6-luna) and [cheapest model guide](/compare/cheapest-ai-models). For a second perspective on the billing decision, see the [tokens-to-USD calculator](/tools/token-to-usd)."
+    },
+    {
+      "heading": "High-volume tasks: start with the cheap tier",
+      "body": "Haiku and Luna are natural candidates for tagging, routing, short summaries and structured extraction. These are suggested evaluation tasks rather than claims that their output accuracy is equal. For 1,000,000 emails with 1,500 input tokens and 200 billed output tokens each, the input and output charges together total $250 per model. At eligible short batch rates the cost is $125.\n\nAt this scale, even a small change in output length matters. A second 200 output tokens on every request costs another $100 at standard short rates. Keep both the schema and the output limits tight; longer answers do not necessarily improve an extraction result."
+    },
+    {
+      "heading": "When inexpensive turns expensive",
+      "body": "A retrieval system can accidentally stuff long documents into an otherwise simple classification prompt. At 150,000 input and 2,000 billed output tokens, Haiku uses its higher tier on the entire request; Luna remains in the shorter tier. Use token counts before sending a request rather than estimating with word counts or file size. Haiku’s threshold counts cache reads and writes in total prompt length.\n\nBoth standard short cache reads are $0.01 per million tokens. For an eligible 20,000-token prefix read 100 times, the read portion costs $0.02 instead of $0.20 in fresh input. The real net saving depends on the initial write and subsequent cache expiration. Cache discounts do not remove Haiku’s long-tier step."
+    },
+    {
+      "heading": "Practical acceptance test",
+      "body": "Measure missed entities, invalid JSON and false classifications, not subjective eloquence. A false negative may require manual investigation, which can exceed the API price by orders of magnitude. Validate exact schemas and keep an escalation path to a more capable model for uncertain classifications.\n\nSuppose each low-cost request costs $0.00025 and a human review costs $0.10. One percentage point more manual review across a million requests adds $1,000, four times the modeled token bill. The review rate and review price are hypothetical; replace them with actual data. This is why choosing solely by fractions of a cent per million tokens can be misleading.\n\nChoose Luna for a first economic evaluation when many prompts fall in the intermediate length band, and evaluate both for short work. For jobs exceeding both thresholds, select the appropriate long rate and retest."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "label": "Claude Platform API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "label": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    }
+  ],
+  "relatedSlugs": [
+    "claude-haiku-5-5-long-context-pricing",
+    "ai-model-routing-cost-analysis"
+  ]
+}

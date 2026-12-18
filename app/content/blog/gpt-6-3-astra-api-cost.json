@@ -1,0 +1,58 @@
+{
+  "slug": "gpt-6-3-astra-api-cost",
+  "category": "providers",
+  "kind": "guide",
+  "keyword": "GPT-6.3 Astra pricing",
+  "title": "GPT-6.3 Astra API Pricing: Long Context, Batch and Reasoning Costs",
+  "seoTitle": "GPT-6.3 Astra API Pricing: Reasoning & Batch Costs",
+  "description": "Estimate the direct cost of GPT-6.3 Astra including long prompts, cache writes, batch and background processing.",
+  "tldr": "GPT-6.3 Astra’s OpenAI API standard pricing is $8 per million input tokens, $40 per million billable output tokens and $0.40 per million cached input tokens for requests at or below 272,000 input tokens. Above that threshold, OpenAI’s current official rate card lists $16 input and $80 output per million for Standard Long. Batch starts at $4/$20 for the short tier.",
+  "readTime": "4 min read",
+  "publishedAt": "2026-12-17",
+  "pricingAsOf": "2026-12-17",
+  "tags": [
+    "GPT-6.3 Astra API cost",
+    "Astra persistent mode cost"
+  ],
+  "sections": [
+    {
+      "heading": "Direct API rate card",
+      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| GPT-6.3 Astra (short) | $8 | $40 | $0.4 | $4 / $20 |\n| GPT-6.3 Astra (> 272,000 input) | $16 | $80 | $0.8 | Not shown |\n| GPT-6.2 Sol (short) | $2 | $10 | $0.1 | $1 / $5 |\n| GPT-6.2 Sol (> 272,000 input) | $4 | $20 | $0.2 | Not shown |"
+    },
+    {
+      "heading": "Calculated workload costs",
+      "body": "The estimates multiply uncached input and total billable output (including reasoning where the endpoint bills it) by their respective per-million rates, divide by 1,000,000, then multiply by request count. They exclude cache writes/reads unless explicitly included in a scenario, tools, tax, regional premiums, retries and contracted discounts. Equal token counts are controlled assumptions, not benchmark observations. If an output usage total already includes reasoning, do not add reasoning a second time. Use the provider’s actual usage response to establish the billable units.\n\n| Workload per request | Requests | GPT-6.3 Astra | GPT-6.2 Sol |\n|---|---:|---:|---:|\n| 2,000 input + 1,000 output | 1,000 | $56 | $14 |\n| 50,000 input + 10,000 output | 1,000 | $800 | $200 |\n| 300,000 input + 10,000 output | 100 | $560 | $140 |\n\nFor live route prices and workload planning, consult the [GPT-6.3 Astra model page](/models/gpt-6-3-astra), [OpenAI model directory](/providers/openai) and [tokens-to-USD calculator](/tools/token-to-usd). For a second perspective on the billing decision, see the [OpenAI billing guide](/blog/providers/openai-api-pricing-guide-2026)."
+    },
+    {
+      "heading": "Why the long-context threshold matters",
+      "body": "The pricing tier depends on total input for a single request, including cached input. Once a request crosses 272,000 input tokens, the long rates apply to the entire request, not just its excess tokens. At 272,000 fresh input and 10,000 billable output tokens, the standard cost is $2.576. At 272,001 input and the same output, the rate is $5.152016. The one-token difference illustrates a billing threshold, not a meaningful difference in model quality.\n\nUse retrieval to select relevant files when possible. If a task genuinely needs the full context, accept the higher rate but measure whether it reduces follow-up requests. The model guide lists a 1.05M context window and 128K maximum output; neither is a subscription quota."
+    },
+    {
+      "heading": "Reasoning, background and persistent execution",
+      "body": "Astra supports extended reasoning workflows, including persistent mode. Budget for total billed output, not just the final answer. If a task produces 2,000 answer tokens and 8,000 additional billable reasoning tokens, its output cost at short Standard rates is $0.40 rather than $0.08. Repeated assistant and tool messages can also add input on subsequent calls.\n\nThe pricing documentation offers eligible background requests at 30% or 40% below Standard for the two-hour and eight-hour completion windows respectively. A short standard $1 token workload would become $0.70 or $0.60 if eligible, excluding other charges. Do not assume persistent mode itself constitutes a discount. Astra's half-price short Batch rate is for Batch, not Flex."
+    },
+    {
+      "heading": "Cache writes are not free reads",
+      "body": "The short Standard 30-minute write rate is $10 per million and the 12-hour rate is $20; reads are $0.40. If a 100,000-token prefix is explicitly written at the 30-minute rate and read five more times before expiry, its input cost is $1.20. Six fresh inputs would cost $4.80. Unchanged prefix content, timing and eligibility determine whether those savings can actually be achieved."
+    },
+    {
+      "heading": "When paying for Astra makes sense",
+      "body": "For 1,000 short jobs with 50,000 input and 10,000 output tokens, Astra costs $800 at standard rates while Sol costs $200. If you can first solve the routine jobs with Sol, send only the difficult remainder to Astra; do not assume that Sol meets Astra’s quality on every case. Validate with a task-specific evaluation and put per-request token limits and spend controls in place before running persistent agents."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "label": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "label": "OpenAI GPT-6.3 Astra guide",
+      "url": "https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra"
+    }
+  ],
+  "relatedSlugs": [
+    "gpt-6-3-astra-vs-claude-fable-5-2",
+    "ai-model-routing-cost-analysis"
+  ]
+}

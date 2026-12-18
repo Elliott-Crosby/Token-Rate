@@ -5,14 +5,12 @@ import { useSyncExternalStore } from 'react'
 const EASTERN_TIME = 'America/New_York'
 
 function createClock(locales: Intl.LocalesArgument, timeZone: string) {
-  const options = { hour: 'numeric', minute: '2-digit', timeZoneName: 'short', timeZone } as const
+  const options = { hour: 'numeric', month: 'short', day: 'numeric', minute: '2-digit', timeZoneName: 'short', timeZone } as const
   return {
     time: new Intl.DateTimeFormat(locales, options),
     full: new Intl.DateTimeFormat(locales, {
       ...options,
       year: 'numeric',
-      month: 'short',
-      day: 'numeric',
       second: '2-digit',
     }),
   }
@@ -33,7 +31,7 @@ export default function PricingStatus({ checkedAt }: { checkedAt: string | null 
   return (
     <span className="tr-pricing-status">
       <span className="tr-pricing-dot" aria-hidden="true" />
-      <strong>Last checked</strong>
+      <strong>OpenRouter checked</strong>
       <time dateTime={checkedAt} title={clock.full.format(checkedAtMs)}>{clock.time.format(checkedAtMs)}</time>
     </span>
   )

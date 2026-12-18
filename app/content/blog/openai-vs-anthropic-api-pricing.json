@@ -1,0 +1,59 @@
+{
+  "slug": "openai-vs-anthropic-api-pricing",
+  "category": "providers",
+  "kind": "guide",
+  "keyword": "OpenAI vs Anthropic API pricing",
+  "title": "OpenAI vs Anthropic API Pricing: Model Tiers, Cache and Batch Costs",
+  "seoTitle": "OpenAI vs Anthropic API Pricing: Cache & Batch",
+  "description": "Compare current OpenAI and Anthropic direct model tiers, caching, long-context costs and procurement scenarios.",
+  "tldr": "OpenAI and Anthropic currently offer matching short standard prices in three comparable tiers: GPT-6.3 Astra and Claude Fable 5.2 at $8/$40; GPT-6.2 Sol and Claude Sonnet 5.5 at $2/$10; GPT-6 Luna and Claude Haiku 5.5 at $0.10/$0.50 per million input/output tokens. The list prices tie, but cache rules, prompt-length tiers and actual billed output can make the invoices different.",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-17",
+  "pricingAsOf": "2026-12-17",
+  "tags": [
+    "Claude vs OpenAI API cost",
+    "AI provider cache pricing"
+  ],
+  "sections": [
+    {
+      "heading": "Direct API rate card",
+      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| GPT-6.3 Astra (short) | $8 | $40 | $0.4 | $4 / $20 |\n| GPT-6.3 Astra (> 272,000 input) | $16 | $80 | $0.8 | Not shown |\n| Claude Fable 5.2 | $8 | $40 | $0.2 | $4 / $20 |\n| GPT-6.2 Sol (short) | $2 | $10 | $0.1 | $1 / $5 |\n| GPT-6.2 Sol (> 272,000 input) | $4 | $20 | $0.2 | Not shown |\n| Claude Sonnet 5.5 | $2 | $10 | $0.1 | $1 / $5 |\n| GPT-6 Luna (short) | $0.1 | $0.5 | $0.01 | $0.05 / $0.25 |\n| GPT-6 Luna (> 272,000 input) | $0.2 | $1 | $0.02 | Not shown |\n| Claude Haiku 5.5 (short) | $0.1 | $0.5 | $0.01 | $0.05 / $0.25 |\n| Claude Haiku 5.5 (> 100,000 input) | $0.5 | $2.5 | $0.05 | $0.25 / $1.25 |\n| GPT-6.1 Terra (short) | $1 | $5 | $0.05 | $0.5 / $2.5 |\n| GPT-6.1 Terra (> 272,000 input) | $2 | $10 | $0.1 | Not shown |\n| Claude Opus 5.5 | $4 | $20 | $0.2 | $2 / $10 |"
+    },
+    {
+      "heading": "Calculated workload costs",
+      "body": "The estimates multiply uncached input and total billable output (including reasoning where the endpoint bills it) by their respective per-million rates, divide by 1,000,000, then multiply by request count. They exclude cache writes/reads unless explicitly included in a scenario, tools, tax, regional premiums, retries and contracted discounts. Equal token counts are controlled assumptions, not benchmark observations. If an output usage total already includes reasoning, do not add reasoning a second time. Use the provider’s actual usage response to establish the billable units.\n\n| Workload per request | Requests | GPT-6.3 Astra | Claude Fable 5.2 | GPT-6.2 Sol | Claude Sonnet 5.5 | GPT-6 Luna | Claude Haiku 5.5 | GPT-6.1 Terra | Claude Opus 5.5 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| 5,000 input + 1,000 output | 10,000 | $800 | $800 | $200 | $200 | $10 | $10 | $100 | $400 |\n| 50,000 input + 5,000 output | 1,000 | $600 | $600 | $150 | $150 | $7.5 | $7.5 | $75 | $300 |\n| 300,000 input + 10,000 output | 100 | $560 | $280 | $140 | $70 | $7 | $17.5 | $70 | $140 |\n\nFor live route prices and workload planning, consult the [OpenAI model directory](/providers/openai), [Anthropic model directory](/providers/anthropic) and [OpenAI billing guide](/blog/providers/openai-api-pricing-guide-2026). For a second perspective on the billing decision, see the [Claude billing guide](/blog/providers/claude-api-pricing-guide-2026)."
+    },
+    {
+      "heading": "Choose comparable price tiers, not provider-wide winners",
+      "body": "OpenAI also lists GPT-6.1 Terra at $1/$5, while Claude Opus 5.5 occupies the $4/$20 band. These are distinct products and price bands, not evidence that comparable capability comes at any given rate. A cross-provider rate card should help shortlist candidates before task-based evaluation.\n\nThink about the organization’s use cases independently. A coding assistant may require a different model than ticket classification. It is often cheaper to use a lower-cost model for bounded tasks and reserve a flagship for difficult cases than to negotiate around a single default rate."
+    },
+    {
+      "heading": "Compare cache duration and long-context economics",
+      "body": "OpenAI’s listed short Standard explicit write windows are 30 minutes and 12 hours; Anthropic’s are five minutes and one hour. Compare actual prefix lifetimes instead of equating write categories. At the flagship level Fable's standard read price is $0.20 per million versus Astra's $0.40. With 100 million cache-hit tokens, that is $20 versus $40 for the read portion, before writes or other charges.\n\nOpenAI’s official long standard tier applies beyond 272,000 input tokens for its listed flagship family. Anthropic’s latest large Claude models covered here use standard rates across their supported contexts except Haiku 5.5, which has its own 100,000-token threshold. Large prompts deserve their own budget bucket."
+    },
+    {
+      "heading": "A portfolio model for procurement",
+      "body": "Assume a company makes 100,000 short calls monthly, each with 5,000 fresh input and 1,000 billed output tokens. Allocate 90% to the budget tier, 9% to the mainstream tier and 1% to the flagship. Under either provider's three corresponding rate cards, that costs $350: $90 + $180 + $80. All mainstream calls would cost $2,000, provided that model meets the needed quality. The two approaches are not equivalent until validated; the allocation assumes perfect routing without retries."
+    },
+    {
+      "heading": "API pricing versus subscription and integration",
+      "body": "Consumer seats, API credits and enterprise contracts are separate from these list rates. Partner-operated endpoints such as managed cloud inference can use different billing rules. Include data residency, regional processing, tool fees, support and contracted discounts when procurement requires them. Check eligibility before combining discounts or relying on a rate designed for async jobs.\n\nHold a two-provider evaluation with the same representative requests and criteria. Store a breakdown of input, output, cached input, writes, tool calls and total costs. Compare actual cost per accepted result by feature, not just which company posts a cheaper headline price."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "label": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "label": "Claude Platform API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    }
+  ],
+  "relatedSlugs": [
+    "gpt-6-3-astra-vs-claude-fable-5-2",
+    "gpt-6-2-sol-vs-claude-sonnet-5-5",
+    "claude-haiku-5-5-long-context-pricing"
+  ]
+}

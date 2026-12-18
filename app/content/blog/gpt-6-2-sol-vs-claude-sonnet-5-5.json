@@ -1,0 +1,59 @@
+{
+  "slug": "gpt-6-2-sol-vs-claude-sonnet-5-5",
+  "category": "comparisons",
+  "placement": "comparison",
+  "kind": "guide",
+  "keyword": "GPT-6.2 Sol vs Claude Sonnet 5.5",
+  "title": "GPT-6.2 Sol vs Claude Sonnet 5.5: API Pricing and Workload Trade-offs",
+  "seoTitle": "GPT-6.2 Sol vs Claude Sonnet 5.5: API Pricing",
+  "description": "Compare equivalent mainstream model rates, cache durations, long-context bills and document-processing costs.",
+  "tldr": "GPT-6.2 Sol and Claude Sonnet 5.5 both cost $2 per million input and $10 per million output tokens at standard short-prompt rates. Both list $0.10 cached input reads and $1/$5 batch input/output. Sonnet 5.5’s standard token rates apply across its supported context, while Sol moves into a higher rate band above 272,000 input tokens.",
+  "readTime": "4 min read",
+  "publishedAt": "2026-12-17",
+  "pricingAsOf": "2026-12-17",
+  "tags": [
+    "Sol vs Sonnet API prices",
+    "Sonnet 5.5 vs GPT-6.2"
+  ],
+  "sections": [
+    {
+      "heading": "Direct API rate card",
+      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| GPT-6.2 Sol (short) | $2 | $10 | $0.1 | $1 / $5 |\n| GPT-6.2 Sol (> 272,000 input) | $4 | $20 | $0.2 | Not shown |\n| Claude Sonnet 5.5 | $2 | $10 | $0.1 | $1 / $5 |"
+    },
+    {
+      "heading": "Calculated workload costs",
+      "body": "The estimates multiply uncached input and total billable output (including reasoning where the endpoint bills it) by their respective per-million rates, divide by 1,000,000, then multiply by request count. They exclude cache writes/reads unless explicitly included in a scenario, tools, tax, regional premiums, retries and contracted discounts. Equal token counts are controlled assumptions, not benchmark observations. If an output usage total already includes reasoning, do not add reasoning a second time. Use the provider’s actual usage response to establish the billable units.\n\n| Workload per request | Requests | GPT-6.2 Sol | Claude Sonnet 5.5 |\n|---|---:|---:|---:|\n| 2,000 input + 500 output | 100,000 | $900 | $900 |\n| 50,000 input + 5,000 output | 10,000 | $1500 | $1500 |\n| 350,000 input + 5,000 output | 100 | $150 | $75 |\n\nFor live route prices and workload planning, consult the [GPT-6.2 Sol model page](/models/gpt-6-2-sol), [Claude Sonnet 5.5 model page](/models/claude-sonnet-5-5) and [cost per successful task guide](/blog/comparisons/compare-ai-models-cost-per-successful-task). For a second perspective on the billing decision, see the [model price comparison tool](/tools/compare-prices)."
+    },
+    {
+      "heading": "The main difference appears in large requests",
+      "body": "At 350,000 fresh input tokens and 5,000 billable output tokens, the two rate cards produce different costs even though the short rates match. Sol charges $4 input and $20 output per million in the Standard Long band; Sonnet stays at $2 and $10. If both can accept the document and achieve your quality target in one request, Sonnet offers a material token-cost advantage at this usage.\n\nHowever, forcing an entire document into a prompt can be wasteful. If a task only needs a few sections, retrieval may make the short-context models equally attractive again. Use the long-context test only where the whole document is relevant."
+    },
+    {
+      "heading": "Caching is a lifecycle decision",
+      "body": "OpenAI lists 30-minute and 12-hour explicit write prices for Sol. Anthropic lists five-minute and one-hour writes for Sonnet 5.5. The write prices for those pairs are $2.50/$5.00 and $2.50/$4.00 per million respectively. They are not identical service durations and must not be compared as though they were.\n\nFor a 50,000-token prefix using the shorter respective write rate, one write plus four hits costs $0.145 for either model. Five uncached copies cost $0.50. If the prefix is rewritten before each request, you may instead pay five write charges. Group jobs by stable prefix and track hits by model."
+    },
+    {
+      "heading": "Evaluate routine agent and document tasks",
+      "body": "Test search-grounded question answering, structured extraction, code maintenance and multi-turn instruction following. Choose task sets that reflect your business, and separate simple from difficult cases. Do not infer cross-model accuracy from the price tiers or vendor descriptions.\n\nFor a hypothetical 10,000 extraction requests at a fixed 2,000 input and 500 total output, the list-price cost is $90 on either model. A 90% acceptance rate would give 9,000 accepted outputs and a cost of $0.01 each; at 75% it becomes $0.012. Equal list prices thus leave room for a meaningful difference in accepted-task cost. Those pass rates are assumptions, not measured performance."
+    },
+    {
+      "heading": "Which is better value?",
+      "body": "For short standard jobs, there is no headline price winner. Choose the API that satisfies quality, support, latency and compliance requirements with the least total work. For many lengthy single-pass requests, evaluate Sonnet first on economics; still test Sol if its tool integration or task results could remove enough follow-up calls."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "label": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "label": "Claude Platform API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    }
+  ],
+  "relatedSlugs": [
+    "gpt-6-3-astra-vs-claude-fable-5-2",
+    "openai-vs-anthropic-api-pricing"
+  ]
+}

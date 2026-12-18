@@ -16,9 +16,7 @@ export interface BlogSource {
   note?: string
 }
 
-/** A structured comparison table. Built in code from live pricing data (never
- *  authored by the LLM), so the numbers are always accurate. Rendered as a real
- *  HTML table. `rows[0]` is the subject ("new") model and is highlighted. */
+/** Pricing tables carry their own source date and units in the caption. */
 export interface ComparisonTable {
   caption?: string
   columns: string[]
@@ -29,16 +27,19 @@ export interface ComparisonTable {
 export interface BlogPost {
   slug: string
   category: CategorySlug
+  placement?: 'comparison'
   /** 'guide' renders TLDR + Sources block; 'article' is the default blog layout. */
   kind?: 'article' | 'guide'
   keyword?: string
   title: string
+  seoTitle?: string
   description: string
   /** Optional answer-first summary rendered above the first section (guide layout). */
   tldr?: string
   readTime: string
   publishedAt: string
   updatedAt?: string
+  pricingAsOf?: string
   tags?: string[]
   sections: BlogSection[]
   faq: BlogFaq[]

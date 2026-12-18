@@ -17,12 +17,12 @@ const HOW_TO_STEPS = [
     text: 'Enter the typical input and output token counts for a single API call to your AI model.',
   },
   {
-    name: 'Set monthly request volume',
-    text: 'Estimate how many requests your application will make per month — start with current usage or a conservative projection.',
+    name: 'Set daily request volume',
+    text: 'Estimate how many requests your application will make per day — start with current usage or a conservative projection.',
   },
   {
-    name: 'Pick the models to compare',
-    text: 'Select one or more AI models. The estimator projects a monthly bill for each, so you can compare costs before committing.',
+    name: 'Compare base and cache costs',
+    text: 'Compare the uncached 30-day totals or open Prompt caching to price a reusable prefix on a selected route.',
   },
 ]
 

@@ -10,7 +10,7 @@ export const metadata: Metadata = buildMetadata({
 
 export default function TermsPage() {
   return (
-    <SitePage title="Terms of Use" narrow meta={<p className="site-meta">Last updated May 2026</p>}>
+    <SitePage title="Terms of Use" narrow meta={<p className="site-meta">Last updated December 17, 2026</p>}>
       <div className="site-stack site-prose">
         <section className="site-section">
           <h2>Acceptance of Terms</h2>
@@ -32,7 +32,7 @@ export default function TermsPage() {
         <section className="site-section">
           <h2>Permitted Use</h2>
           <p>
-            TokenRate is provided as a free tool for personal and commercial use. You may use the calculator, guides, and comparison pages for any lawful purpose. You may not scrape, reproduce, or redistribute our content in bulk without permission.
+            TokenRate is provided as a free tool for personal and commercial use. You may use the calculator, guides, and comparison pages for any lawful purpose. You may not scrape, reproduce, or redistribute our content in bulk without permission. Direct pricing data exported from Models.dev is available under its <a href="/models-dev-license.txt">MIT license</a>. Keep the notice with redistributions.
           </p>
         </section>
 

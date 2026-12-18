@@ -5,13 +5,31 @@ import type { CategorySlug } from './categories'
 export type { BlogPost, BlogSection, BlogFaq, BlogSource } from './blog-types'
 
 export function getAllBlogPosts(): BlogPost[] {
-  return [...ALL_BLOG_POSTS].sort((a, b) =>
-    (b.publishedAt ?? '').localeCompare(a.publishedAt ?? '')
-  )
+  return ALL_BLOG_POSTS.filter(post => post.placement !== 'comparison')
 }
 
 export function getBlogPost(slug: string): BlogPost | null {
-  return ALL_BLOG_POSTS.find((p) => p.slug === slug) ?? null
+  return ALL_BLOG_POSTS.find(post => post.slug === slug && post.placement !== 'comparison') ?? null
+}
+
+export function getComparisonArticles(): BlogPost[] {
+  return ALL_BLOG_POSTS.filter(post => post.placement === 'comparison')
+}
+
+export function getComparisonArticle(slug: string): BlogPost | undefined {
+  return ALL_BLOG_POSTS.find(post => post.slug === slug && post.placement === 'comparison')
+}
+
+export function articlePath(post: BlogPost): string {
+  return post.placement === 'comparison' ? `/compare/${post.slug}` : `/blog/${post.category}/${post.slug}`
+}
+
+export function getArticleLinks(post: BlogPost, fallback: BlogPost[] = []) {
+  const explicit = (post.relatedSlugs ?? []).flatMap(slug => ALL_BLOG_POSTS.find(item => item.slug === slug) ?? [])
+  const candidates = explicit.length < 3 ? [...explicit, ...fallback] : explicit
+  return [...new Map(candidates.filter(item => item.slug !== post.slug).map(item => [item.slug, item])).values()]
+    .slice(0, 4)
+    .map(item => ({ href: articlePath(item), label: item.title }))
 }
 
 /** How recent (in days) a post must be to earn the "New" badge, relative to

@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server'
 import { ALL_MODELS, PROVIDERS } from '@/lib/models'
 import { ALL_COMPARISONS } from '@/lib/comparisons'
-import { getAllBlogPosts } from '@/lib/blog'
+import { articlePath, getAllBlogPosts, getComparisonArticles } from '@/lib/blog'
 import { CATEGORIES } from '@/lib/categories'
 
 const BASE = 'https://tokenrate.dev'
@@ -25,8 +25,8 @@ function allUrls(): string[] {
   const compareUrls = ALL_COMPARISONS.map((c) => `${BASE}/compare/${c.slug}`)
   const providerUrls = PROVIDERS.map((p) => `${BASE}/providers/${p.slug}`)
   const categoryUrls = CATEGORIES.map((c) => `${BASE}/blog/${c.slug}`)
-  const blogUrls = getAllBlogPosts().map((p) => `${BASE}/blog/${p.category}/${p.slug}`)
-  return [...staticUrls, ...modelUrls, ...compareUrls, ...providerUrls, ...categoryUrls, ...blogUrls]
+  const articleUrls = [...getAllBlogPosts(), ...getComparisonArticles()].map(post => BASE + articlePath(post))
+  return [...staticUrls, ...modelUrls, ...compareUrls, ...providerUrls, ...categoryUrls, ...articleUrls]
 }
 
 export async function POST(req: Request) {

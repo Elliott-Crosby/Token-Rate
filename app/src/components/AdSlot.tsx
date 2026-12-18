@@ -1,57 +1,44 @@
 'use client'
 
+import Script from 'next/script'
 import { useEffect, useRef } from 'react'
+import { useConsent } from './OptionalServices'
 
-declare global {
-  interface Window {
-    adsbygoogle?: unknown[]
-  }
-}
+const network = process.env.NEXT_PUBLIC_APPROVED_AD_NETWORK
+const carbon = process.env.NEXT_PUBLIC_CARBON_SERVE
+const client = 'ca-pub-8739160864788471'
 
-const CLIENT_ID = 'ca-pub-8739160864788471'
-
-type Format = 'auto' | 'fluid' | 'rectangle' | 'horizontal' | 'vertical'
-
-type AdSlotProps = {
-  slot: string | undefined
-  format?: Format
-  responsive?: boolean
-  layout?: string
-  className?: string
-  style?: React.CSSProperties
-}
-
-export default function AdSlot({
-  slot,
-  format = 'auto',
-  responsive = true,
-  layout,
-  className,
-  style,
-}: AdSlotProps) {
+export default function AdSlot({ slot }: { slot?: string }) {
+  const consent = useConsent('advertising')
+  const container = useRef<HTMLElement>(null)
   const pushed = useRef(false)
+  const google = network === 'adsense' && !!slot && /^\d+$/.test(slot)
+  const useCarbon = network === 'carbon' && !!carbon && /^[a-zA-Z0-9]+$/.test(carbon)
 
   useEffect(() => {
-    if (!slot || pushed.current) return
-    try {
-      ;(window.adsbygoogle = window.adsbygoogle || []).push({})
+    if (!consent || !container.current) return
+    if (google && !pushed.current) {
+      const w = window as Window & { adsbygoogle?: unknown[] }
+      w.adsbygoogle ??= []
+      w.adsbygoogle.push({})
       pushed.current = true
-    } catch {
-      // adsbygoogle script not loaded yet or blocked — silently no-op
     }
-  }, [slot])
+    if (useCarbon) {
+      const script = document.createElement('script')
+      script.id = '_carbonads_js'
+      script.async = true
+      script.src = `https://cdn.carbonads.com/carbon.js?serve=${carbon}&placement=tokenratedev`
+      container.current.append(script)
+      return () => script.remove()
+    }
+  }, [consent, google, useCarbon])
 
-  if (!slot) return null
-
-  return (
-    <ins
-      className={`adsbygoogle block ${className ?? ''}`}
-      style={{ display: 'block', ...style }}
-      data-ad-client={CLIENT_ID}
-      data-ad-slot={slot}
-      data-ad-format={format}
-      data-ad-layout={layout}
-      data-full-width-responsive={responsive ? 'true' : 'false'}
-    />
-  )
+  if (!consent || !(google || useCarbon)) return null
+  return <aside ref={container} aria-label="Advertisement" className="site-meta">
+    Advertisement
+    {google && <>
+      <Script src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}`} crossOrigin="anonymous" />
+      <ins className="adsbygoogle block" data-ad-client={client} data-ad-slot={slot} data-ad-format="horizontal" data-full-width-responsive="true" />
+    </>}
+  </aside>
 }

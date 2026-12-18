@@ -1,24 +1,33 @@
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ALL_COMPARISONS, getComparisonBySlug, getComparisonModels } from '@/lib/comparisons'
-import { buildMetadata } from '@/lib/seo'
+import { ALL_COMPARISONS, exampleCost, getComparisonBySlug, getComparisonModels } from '@/lib/comparisons'
+import { articlePath, getArticleLinks, getComparisonArticle, getComparisonArticles } from '@/lib/blog'
+import type { BlogPost } from '@/lib/blog-types'
+import { buildMetadata, SITE_URL } from '@/lib/seo'
+import ArticleBody, { articleDate } from '@/components/ArticleBody'
+import RelatedPages from '@/components/RelatedPages'
 import SitePage from '@/components/SitePage'
 import ModelTable from '../../models/ModelTable'
-import FAQSection from '@/components/FAQSection'
-import JsonLd, { faqSchema, breadcrumbSchema, datasetSchema, itemListSchema } from '@/components/JsonLd'
-import { COMPARISON_FAQS } from '@/lib/faqs'
+import JsonLd, { articleSchema, breadcrumbSchema } from '@/components/JsonLd'
 
 export function generateStaticParams() {
-  return ALL_COMPARISONS.map((c) => ({ slug: c.slug }))
+  const slugs = new Set([...ALL_COMPARISONS, ...getComparisonArticles()].map(item => item.slug))
+  return Array.from(slugs, slug => ({ slug }))
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
+  const article = getComparisonArticle(slug)
+  if (article) return buildMetadata({
+    title: article.seoTitle ?? article.title,
+    description: article.description,
+    path: articlePath(article),
+  })
   const comp = getComparisonBySlug(slug)
   if (!comp) return {}
   return buildMetadata({
-    title: comp.title,
+    title: comp.title, noIndex: comp.noIndex,
     description: comp.description,
     path: `/compare/${slug}`,
   })
@@ -26,16 +35,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ComparePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
+  const article = getComparisonArticle(slug)
+  if (article) return <ComparisonArticle post={article} />
   const comparison = getComparisonBySlug(slug)
   if (!comparison) notFound()
 
   const models = getComparisonModels(comparison)
-  const blendedCost = (model: (typeof models)[number]) => model.inputPricePerMillion + 0.3 * model.outputPricePerMillion
-  const [least, next] = [...models].sort((a, b) => blendedCost(a) - blendedCost(b))
-  const cheapest = next && blendedCost(least) < blendedCost(next) ? least.slug : undefined
+  const [least, next] = [...models].sort((a, b) => exampleCost(a) - exampleCost(b))
+  const cheapest = next && exampleCost(least) < exampleCost(next) ? least.slug : undefined
   const markers = Object.fromEntries(models.map(model => [
     model.slug, [
-      ...(comparison.winnerSlug === model.slug ? ['Our pick'] : []),
       ...(cheapest === model.slug ? ['Lowest blended cost'] : []),
     ],
   ]))
@@ -43,46 +52,57 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
 
   return (
     <>
-      <JsonLd data={faqSchema(COMPARISON_FAQS)} />
       <JsonLd data={breadcrumbSchema([
         { name: 'TokenRate', url: 'https://tokenrate.dev' },
         { name: 'Comparisons', url: 'https://tokenrate.dev/compare' },
         { name: comparison.title, url },
       ])} />
-      <JsonLd data={datasetSchema({
-        name: comparison.title, description: comparison.description,
-        url, dateModified: comparison.updatedAt, keywords: comparison.tags,
-      })} />
-      <JsonLd data={itemListSchema({
-        name: comparison.title, urls: models.map(model => `https://tokenrate.dev/models/${model.slug}`),
-      })} />
       <SitePage title={comparison.title} intro={comparison.description}
         action={<Link className="site-action" href="/tools/compare-prices">Compare prices →</Link>}
-        meta={<p className="site-meta">Updated <time dateTime={comparison.updatedAt}>{comparison.updatedAt}</time></p>}>
+        meta={<p className="site-meta">OpenRouter · Base token rates</p>}>
         <div className="site-stack">
           <section className="site-section">
-            <h2>Verdict</h2>
-            <p className="site-prose">{comparison.verdict}</p>
+            <h2>Cost for 1,000 input and 300 output tokens</h2>
+            <p className="site-prose">{comparison.verdict || 'No current rates for this pair.'}</p>
           </section>
           <section className="site-section">
             <h2>Pricing and specs</h2>
-            <ModelTable models={models} markers={markers} />
+            {models.length > 0 && <ModelTable models={models} markers={markers} />}
+            {comparison.missing.map(slug => <p className="site-meta" key={slug}>No quote · <Link className="site-action" href={`/models/${slug}`}>{slug}</Link></p>)}
             {cheapest && <p className="site-meta">Blended cost assumes 3 output tokens per 10 input tokens.</p>}
           </section>
-          <section className="site-section">
-            <h2>Model notes</h2>
-            {models.map(model => (
-              <details className="site-disclosure" key={model.slug}>
-                <summary>{model.name}</summary>
-                <p>{model.description}</p>
-                {model.strengths.length > 0 && <ul className="list-disc space-y-1 pl-5">
-                  {model.strengths.slice(0, 2).map(strength => <li key={strength}>{strength}</li>)}
-                </ul>}
-              </details>
-            ))}
-          </section>
-          <FAQSection faqs={COMPARISON_FAQS} />
           <Link className="site-action" href="/compare">All comparisons →</Link>
+        </div>
+      </SitePage>
+    </>
+  )
+}
+
+function ComparisonArticle({ post }: { post: BlogPost }) {
+  const url = SITE_URL + articlePath(post)
+  const date = post.updatedAt ?? post.publishedAt
+
+  return (
+    <>
+      <JsonLd data={articleSchema({
+        title: post.title, description: post.description, url,
+        datePublished: post.publishedAt, dateModified: date, imageUrl: url + '/opengraph-image',
+      })} />
+      <JsonLd data={breadcrumbSchema([
+        { name: 'TokenRate', url: SITE_URL },
+        { name: 'Comparisons', url: SITE_URL + '/compare' },
+        { name: post.title, url },
+      ])} />
+      <SitePage narrow title={post.title} intro={post.description} meta={
+        <p className="site-meta">
+          <Link className="site-action" href="/compare">Comparisons</Link> · {post.updatedAt ? 'Updated ' : 'Published '}
+          <time dateTime={date}>{articleDate.format(new Date(date))}</time>{post.readTime && ` · ${post.readTime}`}
+        </p>
+      }>
+        <div className="site-stack">
+          {post.tldr && <p className="site-note">{post.tldr}</p>}
+          <ArticleBody post={post} />
+          <RelatedPages title="Related reading" pages={getArticleLinks(post)} />
         </div>
       </SitePage>
     </>

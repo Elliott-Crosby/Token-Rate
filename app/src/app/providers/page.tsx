@@ -6,8 +6,8 @@ import RelatedPages from '@/components/RelatedPages'
 import SitePage from '@/components/SitePage'
 
 export const metadata = buildMetadata({
-  title: 'AI API Providers — Pricing by Vendor',
-  description: 'Find model lineups and API pricing by provider.',
+  title: 'Model Creators — OpenRouter Rates',
+  description: 'Find model lineups and OpenRouter prices by creator.',
   path: '/providers',
 })
 
@@ -16,7 +16,7 @@ export default function ProvidersIndex() {
   for (const model of ALL_MODELS) counts.set(model.providerSlug, (counts.get(model.providerSlug) ?? 0) + 1)
   const pages = PROVIDERS.map(provider => {
     const count = counts.get(provider.slug) ?? 0
-    const description = count ? `${count} ${count === 1 ? 'model' : 'models'}` : 'Provider profile'
+    const description = count ? `${count} ${count === 1 ? 'model' : 'models'}` : 'No current listings'
     return { href: `/providers/${provider.slug}`, label: provider.name, description }
   })
   return (
@@ -25,7 +25,7 @@ export default function ProvidersIndex() {
         { name: 'TokenRate', url: 'https://tokenrate.dev' },
         { name: 'Providers', url: 'https://tokenrate.dev/providers' },
       ])} />
-      <SitePage title="Providers" action={<Link className="site-action" href="/models">All models →</Link>}>
+      <SitePage title="Model creators" action={<Link className="site-action" href="/models">All models →</Link>}>
         <RelatedPages pages={pages} />
       </SitePage>
     </>

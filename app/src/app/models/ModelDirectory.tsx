@@ -34,9 +34,9 @@ export default function ModelDirectory({ models, singleProvider }: { models: Cat
             <input type="search" aria-label="Search models" placeholder="Search models" autoComplete="off"
               value={query} onChange={event => setQuery(event.target.value)} />
           </label>
-          {!singleProvider && <select className={styles.providerFilter} aria-label="Filter by provider" value={provider}
+          {!singleProvider && <select className={styles.providerFilter} aria-label="Filter by creator" value={provider}
             onChange={event => setProvider(event.target.value)}>
-            <option value="">All providers</option>
+            <option value="">All creators</option>
             {providers.map(([slug, name]) => <option key={slug} value={slug}>{name}</option>)}
           </select>}
         </div>

@@ -1,0 +1,55 @@
+{
+  "slug": "gemini-4-carbon-vs-gemini-4-neon",
+  "category": "comparisons",
+  "placement": "comparison",
+  "kind": "guide",
+  "keyword": "Gemini 4 Carbon vs Gemini 4 Neon",
+  "title": "Gemini 4 Carbon vs Gemini 4 Neon: Is Carbon Worth the Extra Cost?",
+  "seoTitle": "Gemini 4 Carbon vs Neon: API Cost Comparison",
+  "description": "Calculate Carbon and Neon costs, compare their break-even usage and test which model merits the price premium.",
+  "tldr": "Gemini 4 Neon costs $3 per million input and $15 per million output tokens; Carbon costs $4 and $20. Neon is 25% cheaper than Carbon at identical standard token usage. Carbon needs to save enough billable work or produce sufficiently more accepted outcomes to justify the premium.",
+  "readTime": "4 min read",
+  "publishedAt": "2026-12-17",
+  "pricingAsOf": "2026-12-17",
+  "tags": [
+    "Gemini 4 Neon pricing vs Carbon",
+    "Carbon vs Neon API cost"
+  ],
+  "sections": [
+    {
+      "heading": "Direct API rate card",
+      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| Gemini 4 Carbon | $4 | $20 | $0.2 | $2 / $10 |\n| Gemini 4 Neon | $3 | $15 | $0.15 | $1.5 / $7.5 |"
+    },
+    {
+      "heading": "Calculated workload costs",
+      "body": "The estimates multiply uncached input and total billable output (including reasoning where the endpoint bills it) by their respective per-million rates, divide by 1,000,000, then multiply by request count. They exclude cache writes/reads unless explicitly included in a scenario, tools, tax, regional premiums, retries and contracted discounts. Equal token counts are controlled assumptions, not benchmark observations. If an output usage total already includes reasoning, do not add reasoning a second time. Use the provider’s actual usage response to establish the billable units.\n\n| Workload per request | Requests | Gemini 4 Carbon | Gemini 4 Neon |\n|---|---:|---:|---:|\n| 10,000 input + 2,000 output | 10,000 | $800 | $600 |\n| 100,000 input + 20,000 output | 1,000 | $800 | $600 |\n| 500,000 input + 10,000 output | 100 | $220 | $165 |\n\nFor live route prices and workload planning, consult the [Gemini 4 Carbon model page](/models/gemini-4-carbon), [Gemini 4 Neon model page](/models/gemini-4-neon) and [model price comparison tool](/tools/compare-prices). For a second perspective on the billing decision, see the [Google model directory](/providers/google)."
+    },
+    {
+      "heading": "Why a 25% price reduction is not necessarily a 25% cheaper task",
+      "body": "Google positions Neon for rapid completion of demanding work and Carbon for its strongest reasoning capabilities. These are provider descriptions. Their actual speed and correctness depend on the request, thinking settings, tools and service tier. The rate comparison does not determine capability.\n\nFor 100,000 fresh input and 20,000 billed output tokens, a Neon request costs $0.60 while Carbon costs $0.80. If Neon uses exactly that amount of input, Carbon can match its $0.60 price only if it limits billed output to 10,000 tokens. If Carbon instead needs fewer follow-up prompts, total task cost may still be lower despite the initial price."
+    },
+    {
+      "heading": "Break-even by acceptance rate",
+      "body": "If cost per attempt is $0.60 for Neon and $0.80 for Carbon, divide each by its measured pass rate. With a Neon pass rate of 60%, Carbon needs 80% to achieve the same $1 per accepted result. If Neon passes 90%, Carbon cannot outperform on that metric at unchanged attempt costs because its required success rate would exceed 100%. These are hypothetical examples, not benchmark outcomes.\n\nThis comparison is valuable for pipelines where an unsuccessful answer is automatically rejected by a deterministic test. For workflows where acceptance requires paid human review, add that review cost and any differences in time."
+    },
+    {
+      "heading": "Cache and batch treatment",
+      "body": "Standard cache reads are $0.15 per million for Neon and $0.20 for Carbon as of December 17. Both use implicit caching under the current model pricing pages. Beginning January 12, 2027, Google has announced a 1.25× write price for Gemini 4 caches and a predictable minimum read-discount window. Recheck the announced terms when they take effect. Batch rates are $1.50/$7.50 and $2/$10 respectively; the relative standard price gap is preserved when both jobs are eligible for that tier."
+    },
+    {
+      "heading": "When to use each",
+      "body": "Start with Neon for a representative suite of common multi-step requests. If its accepted results are sufficient, the lower token rate is a straightforward budget advantage. Escalate complex mathematical, scientific or engineering tasks to Carbon when Neon fails your acceptance criteria.\n\nCompare end-to-end costs after logging actual billable tokens and all search queries or other priced tools. For a production migration, change only one variable at a time: model, reasoning setting or tier. A lower bill after several changes cannot establish which model caused the savings."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "label": "Gemini Developer API pricing",
+      "url": "https://aistudio.google.com/docs/pricing"
+    }
+  ],
+  "relatedSlugs": [
+    "gemini-4-api-pricing-comparison",
+    "gpt-6-3-astra-vs-gemini-4-carbon"
+  ]
+}

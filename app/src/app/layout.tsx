@@ -1,13 +1,11 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
-import Script from 'next/script'
+import OptionalServices from '@/components/OptionalServices'
 import './globals.css'
 import ThemeProvider from '@/components/ThemeProvider'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 import JsonLd, { siteSchemas } from '@/components/JsonLd'
-import { Analytics } from '@vercel/analytics/next'
-import PostHogInit from '@/components/PostHogInit'
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -22,11 +20,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://tokenrate.dev'),
   title: {
-    default: 'TokenRate — AI Token Calculator, Prices Updated Daily',
+    default: 'TokenRate — AI Token Calculator, OpenRouter Prices',
     template: '%s | TokenRate',
   },
   description:
-    'Free AI token calculator with prices updated daily. Convert between money, tokens, and characters across Claude, GPT-5, Gemini, and 200+ models — and see exactly what your AI API calls cost. Always-current pricing, no sign-up.',
+    'Free AI token calculator with OpenRouter prices. Convert between money, tokens, and characters across model listings — and estimate API costs. No sign-up.',
   keywords: [
     'AI token calculator',
     'AI pricing comparison',
@@ -47,14 +45,14 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://tokenrate.dev',
     siteName: 'TokenRate',
-    title: 'AI Token Calculator — Prices Updated Daily | TokenRate',
+    title: 'AI Token Calculator — OpenRouter Prices | TokenRate',
     description:
-      'Free AI token calculator with prices updated daily. Convert tokens to dollars and compare AI cost across Claude, GPT-5, Gemini, and 200+ models — instantly.',
+      'Free AI token calculator with OpenRouter prices. Convert tokens to dollars and compare AI cost across model listings — instantly.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Token Calculator — Prices Updated Daily | TokenRate',
-    description: 'Free AI token calculator with prices updated daily. Convert tokens to dollars and compare AI cost across Claude, GPT-5, Gemini, and 200+ models.',
+    title: 'AI Token Calculator — OpenRouter Prices | TokenRate',
+    description: 'Free AI token calculator with OpenRouter prices. Convert tokens to dollars and compare AI cost across model listings.',
   },
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://tokenrate.dev' },
@@ -86,25 +84,8 @@ export default function RootLayout({
           <Nav />
           <main>{children}</main>
           <Footer />
-          <Analytics />
-          <PostHogInit />
+          <OptionalServices />
         </ThemeProvider>
-
-        {/* Google Analytics — afterInteractive: deferred until hydration */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-ZNFQWB6MV1"
-          strategy="afterInteractive"
-        />
-        <Script id="ga-init" strategy="afterInteractive">
-          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZNFQWB6MV1');`}
-        </Script>
-
-        {/* Google AdSense — lazyOnload: deferred to browser idle */}
-        <Script
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8739160864788471"
-          strategy="lazyOnload"
-          crossOrigin="anonymous"
-        />
       </body>
     </html>
   )

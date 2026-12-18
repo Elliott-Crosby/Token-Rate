@@ -6,7 +6,7 @@
 // initialized, so no events fired in production.
 //
 // Privacy posture:
-//   - persistence: 'memory'         → no cookies, no localStorage → no banner needed in most jurisdictions
+//   - persistence: 'memory'         → no cookies, no localStorage
 //   - disable_session_recording     → no DOM replay
 //   - autocapture: false            → only the events we explicitly fire from /lib/track
 //   - person_profiles: 'identified_only' → anonymous unless someone calls posthog.identify()
@@ -32,7 +32,6 @@ export default function PostHogInit() {
       })
     } catch (e) {
       // Never let analytics break the app
-      // eslint-disable-next-line no-console
       console.warn('[posthog] init failed', e)
     }
   }, [])

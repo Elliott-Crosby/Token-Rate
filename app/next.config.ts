@@ -17,8 +17,8 @@ function buildPostRedirects() {
     if (!filename.endsWith('.json')) continue
     try {
       const raw = fs.readFileSync(path.join(blogDir, filename), 'utf-8')
-      const data = JSON.parse(raw) as { slug?: string; category?: string }
-      if (!data.slug || !data.category) continue
+      const data = JSON.parse(raw) as { slug?: string; category?: string; placement?: string }
+      if (!data.slug || !data.category || data.placement === 'comparison') continue
       const dest = `/blog/${data.category}/${data.slug}`
       // Old flat blog URL
       redirects.push({ source: `/blog/${data.slug}`, destination: dest, permanent: true })

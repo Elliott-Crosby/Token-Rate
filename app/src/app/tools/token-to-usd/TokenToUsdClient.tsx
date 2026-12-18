@@ -7,9 +7,7 @@ import { track } from '@/lib/track'
 import Link from 'next/link'
 import { parseTokenCount, tokenCost } from '@/lib/token-cost.mjs'
 
-// Real models only — drop the noindex'd near-duplicate snapshots that add noise
-// without adding a genuinely different price point.
-const MODELS = ALL_MODELS.filter((m) => !m.variant)
+const MODELS = ALL_MODELS
 
 const PROVIDERS = [...new Set(MODELS.map(model => model.provider))].sort()
 
@@ -86,7 +84,7 @@ export default function TokenToUsdClient() {
     ]
   const columns: { key: SortKey; label: string; style: string }[] = [
     { key: 'name', label: 'Model', style: 'text-left' },
-    { key: 'provider', label: 'Provider', style: 'hidden text-left sm:table-cell' },
+    { key: 'provider', label: 'Creator', style: 'hidden text-left sm:table-cell' },
     { key: 'input', label: 'Input', style: 'site-in text-right' },
     { key: 'output', label: 'Output', style: 'site-out text-right' },
   ]
@@ -129,8 +127,8 @@ export default function TokenToUsdClient() {
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <input type="search" className="site-control" aria-label="Search models" placeholder="Search models"
             value={search} onChange={event => setSearch(event.target.value)} />
-          <select className="site-control" aria-label="Filter by provider" value={provider} onChange={event => setProvider(event.target.value)}>
-            <option value="All">All providers</option>
+          <select className="site-control" aria-label="Filter by creator" value={provider} onChange={event => setProvider(event.target.value)}>
+            <option value="All">All creators</option>
             {PROVIDERS.map(name => <option key={name}>{name}</option>)}
           </select>
           <span className="site-meta ml-auto" role="status">{rows.length} models</span>
@@ -162,7 +160,7 @@ export default function TokenToUsdClient() {
         </table>
         {!rows.length && <p className="site-meta">No matching models. <button className="site-action" type="button" onClick={() => { setSearch(''); setProvider('All') }}>Clear filters</button></p>}
         <p className="site-meta">
-          {mode === 'single' ? 'Input and output are separate estimates.' : 'Total combines input and output costs.'} Catalog updated <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time>.
+          {mode === 'single' ? 'Input and output are separate estimates.' : 'Total combines input and output costs.'} OpenRouter base rates checked <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time>.
         </p>
       </div>
     </div>

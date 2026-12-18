@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 export const SITE_URL = 'https://tokenrate.dev'
 export const SITE_NAME = 'TokenRate'
 export const SITE_DESCRIPTION =
-  'Free AI token calculator and pricing comparison. Convert between money, tokens, and characters across Claude, GPT-4o, Gemini, and more — with live pricing.'
+  'Free AI token calculator and pricing comparison. Convert between money, tokens, and characters across Claude, GPT-4o, Gemini, and more — with OpenRouter pricing.'
 
 export function buildMetadata({
   title,

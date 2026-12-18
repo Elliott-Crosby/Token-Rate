@@ -1,0 +1,57 @@
+{
+  "slug": "mistral-5-flash-api-cost",
+  "category": "providers",
+  "kind": "guide",
+  "keyword": "Mistral 5 Flash pricing",
+  "title": "Mistral 5 Flash API Pricing: Preview Rates, Nano and Actual Costs",
+  "seoTitle": "Mistral 5 Flash Pricing: API Cost & Nano Comparison",
+  "description": "Calculate Mistral 5 Flash and Nano preview API spend, compare direct rates with routed prices, and choose a workload.",
+  "tldr": "Mistral 5 Flash’s announced preview price is $0.21 per million input tokens, $0.60 per million output tokens and $0.025 per million cached input tokens. Mistral 5 Nano costs $0.105, $0.30 and $0.0125 respectively on the Mistral platform. Both were announced in December 2026; these are preview rates, not a guarantee of permanent pricing.",
+  "readTime": "4 min read",
+  "publishedAt": "2026-12-17",
+  "pricingAsOf": "2026-12-17",
+  "tags": [
+    "Mistral 5 Nano pricing",
+    "NemoChonk API cost"
+  ],
+  "sections": [
+    {
+      "heading": "Direct API rate card",
+      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| Mistral 5 Flash | $0.21 | $0.6 | $0.025 | Not verified |\n| Mistral 5 Nano | $0.105 | $0.3 | $0.0125 | Not verified |"
+    },
+    {
+      "heading": "Calculated workload costs",
+      "body": "The estimates multiply uncached input and total billable output (including reasoning where the endpoint bills it) by their respective per-million rates, divide by 1,000,000, then multiply by request count. They exclude cache writes/reads unless explicitly included in a scenario, tools, tax, regional premiums, retries and contracted discounts. Equal token counts are controlled assumptions, not benchmark observations. If an output usage total already includes reasoning, do not add reasoning a second time. Use the provider’s actual usage response to establish the billable units.\n\n| Workload per request | Requests | Mistral 5 Flash | Mistral 5 Nano |\n|---|---:|---:|---:|\n| 2,000 input + 500 output | 100,000 | $72 | $36 |\n| 8,000 input + 3,000 output | 10,000 | $34.8 | $17.4 |\n| 100,000 input + 10,000 output | 1,000 | $27 | $13.5 |\n\nFor live route prices and workload planning, consult the [Mistral 5 Flash model page](/models/mistral-5-flash), [Mistral model directory](/providers/mistral) and [monthly API cost estimator](/tools/api-cost-estimator). For a second perspective on the billing decision, see the [cheapest model guide](/compare/cheapest-ai-models)."
+    },
+    {
+      "heading": "Flash versus Nano: when twice the rate is justified",
+      "body": "Mistral’s Flash model is described in its documentation as an open-weight mixture-of-experts model designed for coding and agent workloads. The cheaper Nano preview is worth evaluating for bounded, high-volume requests. Use the more expensive model when the cheaper model fails a requirement that matters, rather than routing every request upward by default.\n\nAt equal token counts, Nano costs half as much as Flash. That does not establish equal capabilities. Suppose a Nano request costs $0.00036 (2,000 input and 500 output), while Flash costs $0.00072. If Nano runs first and Flash receives a fresh, equally sized escalation, the average cost is $0.00036 + escalation fraction × $0.00072. It breaks even with Flash-only at a 50% escalation rate. This excludes validation and additional context."
+    },
+    {
+      "heading": "Direct API versus the routed listing",
+      "body": "On December 17, TokenRate displayed Mistral 5 Flash at $0.105 input and $0.30 output per million through its OpenRouter-derived listing. That is different from the direct preview announcement. A million input and one million output tokens would therefore be $0.81 at the announced direct rate versus $0.405 at the displayed routed rate, before any route-specific costs.\n\nThe lower listing does not prove a universal discount or the availability of an identical service tier. Check the endpoint, billing mode, provider, availability and fee before budgeting. The listing did not establish whether that rate was promotional or batch. Do not identify it as a direct Mistral rate."
+    },
+    {
+      "heading": "Cache and batch planning",
+      "body": "At the direct price, a workload with 10 million input tokens of which 8 million are billed at the Flash cache-read rate and 2 million output tokens costs $1.82, versus $3.30 without cache hits. This is a conditional calculation; no hit rate was measured. The preview announcement does not specify a Flash batch price, so a general platform batch discount should not be assumed for this model.\n\nUse reported output usage including any billable reasoning, rather than estimating from the visible answer alone. Check whether each endpoint returns comparable usage fields."
+    },
+    {
+      "heading": "Deployment checklist",
+      "body": "Record the exact API alias and pin a version if feasible. Test schema adherence and failover behavior before introducing a preview model into a production pipeline. Compare the cost of inference against the engineering and operational costs of running downloadable weights yourself; open weights do not make managed inference free. Keep a fallback endpoint and a budget cap in case preview rates or availability change."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "label": "Mistral 5 preview announcement",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "label": "Mistral 5 Flash model documentation",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash"
+    }
+  ],
+  "relatedSlugs": [
+    "ai-model-routing-cost-analysis"
+  ]
+}

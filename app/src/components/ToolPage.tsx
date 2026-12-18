@@ -18,7 +18,7 @@ export default function ToolPage({ title, path, instructions, children, intro, n
   return (
     <>
       {instructions && <>
-        <JsonLd data={webAppSchema()} />
+        <JsonLd data={webAppSchema(SITE_URL + path, title, intro)} />
         <JsonLd data={howToSchema(instructions)} />
       </>}
       <JsonLd data={breadcrumbSchema([

@@ -1,5 +1,6 @@
 import { renderOGCard, OG_SIZE, OG_CONTENT_TYPE } from '@/lib/og'
 import { getComparisonBySlug, getComparisonModels } from '@/lib/comparisons'
+import { getComparisonArticle } from '@/lib/blog'
 
 export const alt = 'AI model comparison — TokenRate'
 export const size = OG_SIZE
@@ -7,6 +8,12 @@ export const contentType = OG_CONTENT_TYPE
 
 export default async function Image({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
+  const article = getComparisonArticle(slug)
+  if (article) return renderOGCard({
+    eyebrow: 'Model comparison',
+    title: article.title,
+    subtitle: article.description,
+  })
   const comp = getComparisonBySlug(slug)
   if (!comp) {
     return renderOGCard({

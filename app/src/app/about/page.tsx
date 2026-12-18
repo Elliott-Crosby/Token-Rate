@@ -19,11 +19,12 @@ export default function AboutPage() {
         </section>
         <section className="site-section">
           <h2>Pricing sources</h2>
-          <p>We source rates from <a href="https://openrouter.ai" target="_blank" rel="noopener noreferrer">OpenRouter</a>. Live lookups may be cached for up to an hour. The catalog snapshot was built on <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time>.</p>
-          <p>Provider bills can differ by route, service tier, and billing category. Check your provider’s documentation for the rate your account pays.</p>
+          <p>We source rates from <a href="https://openrouter.ai" target="_blank" rel="noopener noreferrer">OpenRouter</a>. Calculators share a single daily snapshot. The last successful check was on <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time>.</p>
+          <p>Creator pages group model families. Inference providers run the model. Direct rate estimates come from the community-maintained Models.dev catalog. Bills can differ by route, service tier, and billing category. Check your provider’s documentation for the rate your account pays.</p>
         </section>
         <section className="site-section">
-          <h2>Token estimates</h2>
+          <h2>Scores and token estimates</h2>
+          <p>Quality shows the Artificial Analysis Intelligence Index only when supplied for that exact listing by OpenRouter. Value divides this score by the input rate per million. Tiers group model names such as Mini or Pro and do not measure speed.</p>
           <p>The text converter uses four characters per token as a quick English-language estimate. Exact counts depend on the model tokenizer and the text.</p>
         </section>
         <section className="site-section">

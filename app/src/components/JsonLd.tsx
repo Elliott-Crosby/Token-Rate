@@ -12,19 +12,16 @@ export default function JsonLd({ data }: JsonLdProps) {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replaceAll('<', '\\u003c') }}
     />
   )
 }
 
-export function webAppSchema() {
+export function webAppSchema(url = SITE_URL, name = SITE_NAME, description = 'Convert between money, tokens and characters using OpenRouter base rates.') {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
-    name: SITE_NAME,
-    url: SITE_URL,
-    description:
-      'Free AI token calculator and pricing comparison. Convert between money, tokens, and characters across Claude, GPT-5, Gemini, and more.',
+    name, url, description,
     applicationCategory: 'UtilityApplication',
     operatingSystem: 'All',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -65,14 +62,6 @@ export function websiteSchema() {
     name: SITE_NAME,
     url: SITE_URL,
     publisher: { '@id': `${SITE_URL}/#organization` },
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: `${SITE_URL}/search?q={search_term_string}`,
-      },
-      'query-input': 'required name=search_term_string',
-    },
   }
 }
 
@@ -120,7 +109,7 @@ export function articleSchema({
   dateModified?: string
   imageUrl?: string
 }) {
-  const published = datePublished ?? '2026-01-01'
+  const published = datePublished
   const modified = dateModified ?? published
   return {
     '@context': 'https://schema.org',
@@ -139,75 +128,6 @@ export function articleSchema({
       url: SITE_URL,
       logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon.png` },
     },
-  }
-}
-
-export function productSchema({
-  name,
-  description,
-  url,
-  brand,
-  inputPrice,
-  outputPrice,
-  updatedAt,
-}: {
-  name: string
-  description: string
-  url: string
-  brand: string
-  inputPrice: number
-  outputPrice: number
-  updatedAt?: string
-}) {
-  // Default validity: 30 days from `updatedAt` (or 30 days from now if not provided).
-  // Crawlers use this to gauge whether listed prices are still authoritative.
-  const baseDate = updatedAt ? new Date(updatedAt) : new Date()
-  const validUntil = new Date(baseDate.getTime() + 30 * 24 * 60 * 60 * 1000)
-    .toISOString()
-    .slice(0, 10)
-
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: `${name} API`,
-    description,
-    url,
-    brand: { '@type': 'Brand', name: brand },
-    category: 'AI Language Model API',
-    offers: [
-      {
-        '@type': 'Offer',
-        url,
-        priceCurrency: 'USD',
-        price: inputPrice.toString(),
-        priceValidUntil: validUntil,
-        priceSpecification: {
-          '@type': 'UnitPriceSpecification',
-          price: inputPrice,
-          priceCurrency: 'USD',
-          unitText: 'per 1,000,000 input tokens',
-          referenceQuantity: { '@type': 'QuantitativeValue', value: 1000000, unitText: 'input tokens' },
-          validFrom: updatedAt,
-        },
-        availability: 'https://schema.org/InStock',
-      },
-      {
-        '@type': 'Offer',
-        url,
-        priceCurrency: 'USD',
-        price: outputPrice.toString(),
-        priceValidUntil: validUntil,
-        priceSpecification: {
-          '@type': 'UnitPriceSpecification',
-          price: outputPrice,
-          priceCurrency: 'USD',
-          unitText: 'per 1,000,000 output tokens',
-          referenceQuantity: { '@type': 'QuantitativeValue', value: 1000000, unitText: 'output tokens' },
-          validFrom: updatedAt,
-        },
-        availability: 'https://schema.org/InStock',
-      },
-    ],
   }
 }
 
@@ -250,45 +170,6 @@ export function howToSchema({
       position: i + 1,
       name: s.name,
       text: s.text,
-      url: `${url}#step-${i + 1}`,
     })),
-  }
-}
-
-export function datasetSchema({
-  name,
-  description,
-  url,
-  dateModified,
-  datePublished,
-  keywords,
-}: {
-  name: string
-  description: string
-  url: string
-  dateModified: string
-  datePublished?: string
-  keywords?: string[]
-}) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Dataset',
-    name,
-    description,
-    url,
-    dateModified,
-    datePublished: datePublished ?? dateModified,
-    keywords: keywords?.join(', '),
-    creator: { '@id': `${SITE_URL}/#organization` },
-    publisher: { '@id': `${SITE_URL}/#organization` },
-    isAccessibleForFree: true,
-    license: `${SITE_URL}/terms`,
-    distribution: [
-      {
-        '@type': 'DataDownload',
-        contentUrl: url,
-        encodingFormat: 'text/html',
-      },
-    ],
   }
 }

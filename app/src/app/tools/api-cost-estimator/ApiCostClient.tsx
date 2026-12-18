@@ -5,11 +5,10 @@ import { useState, useMemo, useEffect, useRef } from 'react'
 import { ALL_MODELS } from '@/lib/models'
 import { track } from '@/lib/track'
 
-function fmt(n: number): string {
-  if (n >= 1000) return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
-  if (n >= 0.01) return '$' + n.toFixed(2)
-  return '$' + n.toFixed(4)
-}
+import dynamic from 'next/dynamic'
+import { formatMoney } from '@/lib/conversions'
+import { tokenCost } from '@/lib/token-cost.mjs'
+const CachePanel = dynamic(() => import('./CachePanel'))
 
 function Slider({ label, value, min, max, step, onChange }: {
   label: string
@@ -35,6 +34,7 @@ export default function ApiCostClient() {
   const [outputTokens, setOutputTokens] = useState(300)
   const [requestsPerDay, setRequestsPerDay] = useState(1000)
 
+  const [cacheOpen, setCacheOpen] = useState(false)
   const requestsPerMonth = requestsPerDay * 30
 
   // Only count real slider interactions, not the default estimate on first paint.
@@ -52,9 +52,7 @@ export default function ApiCostClient() {
   const results = useMemo(() =>
     ALL_MODELS
       .map((m) => {
-        const monthly =
-          (requestsPerMonth * inputTokens * m.inputPricePerMillion) / 1_000_000 +
-          (requestsPerMonth * outputTokens * m.outputPricePerMillion) / 1_000_000
+        const monthly = requestsPerMonth * tokenCost(inputTokens, outputTokens, m.input, m.output)
         return { model: m, monthly }
       })
       .sort((a, b) => a.monthly - b.monthly),
@@ -76,18 +74,23 @@ export default function ApiCostClient() {
           <div><dt>Total tokens / month</dt><dd>{((inputTokens + outputTokens) * requestsPerMonth / 1_000_000).toFixed(1)}M</dd></div>
         </dl>
       </div>
+      <details className="site-disclosure" onToggle={e => setCacheOpen(e.currentTarget.open)}>
+        <summary>Prompt caching</summary>
+        {cacheOpen && <CachePanel input={inputTokens} output={outputTokens} volume={requestsPerMonth} />}
+      </details>
       <div>
+        <h2 className="mb-2 font-semibold">Uncached monthly cost · OpenRouter</h2>
         <table className="site-data" aria-label="Estimated monthly costs">
-          <thead><tr><th scope="col">Model</th><th scope="col" className="hidden sm:table-cell">Provider</th><th scope="col" className="site-in text-right">Monthly cost</th></tr></thead>
+          <thead><tr><th scope="col">Model</th><th scope="col" className="hidden sm:table-cell">Creator</th><th scope="col" className="site-in text-right">Monthly cost</th></tr></thead>
           <tbody>{results.map(({ model, monthly }) => (
             <tr key={model.slug}>
               <th scope="row" className="text-left"><Link href={`/models/${model.slug}`} prefetch={false} className="hover:underline">{model.name}</Link></th>
               <td className="hidden sm:table-cell">{model.provider}</td>
-              <td className="site-in whitespace-nowrap text-right">{fmt(monthly)}</td>
+              <td className="site-in whitespace-nowrap text-right">{formatMoney(monthly, 2)}</td>
             </tr>
           ))}</tbody>
         </table>
-        <p className="site-meta">Based on a 30-day month and catalog rates. <Link className="site-action" href="/">Check live rates →</Link></p>
+        <p className="site-meta">Based on a 30-day month and catalog rates. <Link className="site-action" href="/">Compare base rates →</Link></p>
       </div>
     </div>
   )

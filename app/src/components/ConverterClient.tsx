@@ -32,7 +32,7 @@ export default function ConverterClient({ providerGroups, checkedAt }: { provide
   const filterCount = [tierFilter, costPreset, qualityPreset].filter(value => value !== 'all').length
   const amount = (mode === 'money' ? raw.trim().replace(/^\$\s*/, '') : raw.trim())
   const numericValue = Number(amount.replaceAll(',', ''))
-  const amountValid = /^(?:(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d*)?|\.\d+)$/.test(amount) && Number.isFinite(numericValue)
+  const amountValid = /^(?:(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d*)?|\.\d+)$/.test(amount) && (mode === 'money' ? Number.isFinite(numericValue) && numericValue <= Number.MAX_SAFE_INTEGER : Number.isSafeInteger(numericValue))
 
   const filteredSorted = useMemo(() => {
     const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean)
@@ -52,7 +52,7 @@ export default function ConverterClient({ providerGroups, checkedAt }: { provide
     }
 
     // ── Quality filter ─────────────────────────────────────────────────────
-    if (qualityPreset === 'top75')  models = models.filter(m => m.qualityIndex != null && m.qualityIndex >= 75)
+    if (qualityPreset === 'top60')  models = models.filter(m => m.qualityIndex != null && m.qualityIndex >= 60)
     else if (qualityPreset === 'good50') models = models.filter(m => m.qualityIndex != null && m.qualityIndex >= 50)
     else if (qualityPreset === 'rated')  models = models.filter(m => m.qualityIndex != null)
 
@@ -103,7 +103,7 @@ export default function ConverterClient({ providerGroups, checkedAt }: { provide
     cheapest: 'Lowest input',
     expensive: 'Highest input',
     name: 'Model name',
-    provider: 'Provider',
+    provider: 'Creator',
   }
 
   function toggleHighlight(modelId: string, row: HTMLTableRowElement) {
@@ -149,14 +149,14 @@ export default function ConverterClient({ providerGroups, checkedAt }: { provide
         </fieldset>
         <PricingStatus checkedAt={checkedAt} />
       </div>
-      {amount !== '' && !amountValid && <p id="mix-error" role="alert">Enter a valid nonnegative number.</p>}
+      {amount !== '' && !amountValid && <p id="mix-error" role="alert">{mode === 'money' ? 'Enter a valid nonnegative amount.' : 'Enter a nonnegative whole number.'}</p>}
       <div className="tr-search">
         <label>
           <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <circle cx="6.7" cy="6.7" r="4.25" stroke="currentColor" strokeWidth="1.4" />
             <path d="m10 10 3.4 3.4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
           </svg>
-          <input type="search" aria-label="Search models, providers, or tiers" placeholder="Search model, provider, or tier"
+          <input type="search" aria-label="Search models, creators, or tiers" placeholder="Search model, creator, or tier"
             value={query} onChange={event => setQuery(event.target.value)} />
         </label>
         <div className="tr-tools">
@@ -218,7 +218,7 @@ export default function ConverterClient({ providerGroups, checkedAt }: { provide
             const selected = highlighted.has(model.id)
             const score = model.qualityIndex
             const value = score == null ? null : score / (model.inputPricePerToken * 1_000_000)
-            const qualitySource = model.qualitySource === 'arena' ? 'Arena' : model.qualitySource === 'aa' ? 'Artificial Analysis' : 'Benchmark'
+            const qualitySource = 'Artificial Analysis Intelligence Index'
             const input = result.mode === 'money' ? formatNumber(Math.floor(result.inputTokens)) : formatMoney(result.inputCost)
             const output = result.mode === 'money' ? formatNumber(Math.floor(result.outputTokens)) : formatMoney(result.outputCost)
             return (
@@ -244,7 +244,7 @@ export default function ConverterClient({ providerGroups, checkedAt }: { provide
         </tbody>
       </table>
       {results.length === 0 && <p className="tr-empty" role="status">No matching models.</p>}
-      <p className="tr-note">{mode === 'characters' ? 'Estimated at 4 characters per token.' : 'Each result uses the full amount at its own rate.'}</p>
+      <p className="tr-note">{mode === 'characters' ? 'Rough English estimate, four characters per token, rounded up.' : 'Each result uses the full amount at its own rate.'} Base token costs only. Quality uses the Artificial Analysis index. Tiers group names.</p>
     </>
   )
 }

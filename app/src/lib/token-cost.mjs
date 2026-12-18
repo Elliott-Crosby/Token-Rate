@@ -9,3 +9,21 @@ export function parseTokenCount(value) {
 export function tokenCost(inputTokens, outputTokens, inputRate, outputRate) {
   return (inputTokens * inputRate + outputTokens * outputRate) / 1_000_000
 }
+
+// Rates are total USD per million tokens, including the base cost on a write.
+export function cachedCost(input, output, reusable, hit, inputRate, outputRate, read, write) {
+  if (![input, output, reusable].every(n => Number.isSafeInteger(n) && n >= 0) || reusable > input ||
+      !Number.isFinite(hit) || hit < 0 || hit > 1) return null
+  const valid = n => Number.isFinite(n) && n >= 0
+  if (![inputRate, outputRate].every(valid) || (reusable && hit && !valid(read)) ||
+      (reusable && hit < 1 && !valid(write))) return null
+  return tokenCost(input - reusable, output, inputRate, outputRate) +
+    reusable * (hit * (read ?? 0) + (1 - hit) * (write ?? 0)) / 1e6
+}
+
+// Avoid losing a whole token to floating-point division at an exact boundary.
+export function affordableTokens(budget, perToken) {
+  if (!(perToken > 0)) return 0
+  const n = budget / perToken
+  return Math.floor(n + Number.EPSILON * n)
+}

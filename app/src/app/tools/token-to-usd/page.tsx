@@ -15,11 +15,11 @@ export const metadata: Metadata = buildMetadata({
 const HOW_TO_STEPS = [
   {
     name: 'Enter a token count',
-    text: 'Type the number of tokens you want to price. The calculator starts at 1,000,000 tokens so you see live figures instantly.',
+    text: 'Type the number of tokens you want to price. The calculator starts at 1,000,000 tokens so you see estimated costs instantly.',
   },
   {
     name: 'Find your model',
-    text: 'Search by name — like Sonnet, GPT-4o, or Gemini — or tap a provider to narrow the list. Sort by clicking any column header.',
+    text: 'Search by name — like Sonnet, GPT-4o, or Gemini — or tap a creator to narrow the list. Sort by clicking any column header.',
   },
   {
     name: 'Read input and output cost',

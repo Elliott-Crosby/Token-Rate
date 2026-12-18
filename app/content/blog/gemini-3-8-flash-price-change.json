@@ -1,0 +1,53 @@
+{
+  "slug": "gemini-3-8-flash-price-change",
+  "category": "providers",
+  "kind": "guide",
+  "keyword": "Gemini 3.8 Flash pricing",
+  "title": "Gemini 3.8 Flash Pricing: January 2027 Increase and Budget Impact",
+  "seoTitle": "Gemini 3.8 Flash Pricing: January 2027 Increase",
+  "description": "See the confirmed January 1 Gemini 3.8 Flash rate change, cache storage costs and migration break-even calculations.",
+  "tldr": "Gemini 3.8 Flash’s paid standard token rates are scheduled to double on January 1, 2027: input rises from $0.75 to $1.50 and output from $3.75 to $7.50 per million tokens. Cache rates and storage prices also increase. For unchanged token usage under that rate card, budget twice as much for the affected billing categories. Google’s published future rates were checked December 17, 2026.",
+  "readTime": "4 min read",
+  "publishedAt": "2026-12-17",
+  "pricingAsOf": "2026-12-17",
+  "tags": [
+    "Gemini Flash January 2027 price increase",
+    "Gemini API costs"
+  ],
+  "sections": [
+    {
+      "heading": "Direct API rate card",
+      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| Gemini 3.8 Flash | $0.75 | $3.75 | $0.075 | $0.375 / $1.875 |\n| Gemini 3.8 Flash (announced Jan 1 rate) | $1.5 | $7.5 | $0.15 | $0.75 / $3.75 |\n| Gemini 4 Hydrogen | $1.5 | $7.5 | $0.075 | $0.75 / $3.75 |"
+    },
+    {
+      "heading": "Calculated workload costs",
+      "body": "The estimates multiply uncached input and total billable output (including reasoning where the endpoint bills it) by their respective per-million rates, divide by 1,000,000, then multiply by request count. They exclude cache writes/reads unless explicitly included in a scenario, tools, tax, regional premiums, retries and contracted discounts. Equal token counts are controlled assumptions, not benchmark observations. If an output usage total already includes reasoning, do not add reasoning a second time. Use the provider’s actual usage response to establish the billable units.\n\n| Workload per request | Requests | Gemini 3.8 Flash | Gemini 3.8 Flash (announced Jan 1 rate) | Gemini 4 Hydrogen |\n|---|---:|---:|---:|---:|\n| 5,000 input + 1,000 output | 100,000 | $750 | $1500 | $1500 |\n| 20,000 input + 4,000 output | 10,000 | $300 | $600 | $600 |\n| 100,000 input + 10,000 output | 1,000 | $112.5 | $225 | $225 |\n\nFor live route prices and workload planning, consult the [Gemini 3.8 Flash model page](/models/gemini-3-8-flash), [Google model directory](/providers/google) and [monthly API cost estimator](/tools/api-cost-estimator). For a second perspective on the billing decision, see the [prompt caching guide](/blog/cost-optimization/prompt-caching-save-90-percent-on-ai-costs)."
+    },
+    {
+      "heading": "What changes on January 1?",
+      "body": "The new standard Flash rate matches the current standard text rates of Gemini 4 Hydrogen; that does not make them interchangeable. Flash’s batch rates move from $0.375/$1.875 to $0.75/$3.75 per million input/output. Standard cached input moves from $0.075 to $0.15. Explicit cache storage moves from $0.50 to $1 per million cached-token hours. The announcement is about Developer API billing and does not establish pricing for every reseller or cloud contract."
+    },
+    {
+      "heading": "Budget for a full month, not the date of deployment",
+      "body": "Imagine 500,000 document requests per month with 3,000 billable input tokens and 600 billable output tokens each. The December standard cost would be $2,250; the same January volume costs $4,500. If the jobs can run asynchronously at the January batch rate, the cost returns to $2,250 before cache, tools or retries. An application that promises immediate responses cannot simply switch all of its traffic to batch.\n\nFor a cache with one million token-hours, the storage charge alone increases by $0.50, regardless of how often the underlying content is reused. At the new standard rates, 1 million cache-read input tokens cost $0.15 instead of $1.50 uncached, saving $1.35. At a $1 storage charge, that modeled case saves $0.35 before initial input or creation charges. Low-reuse caches deserve scrutiny."
+    },
+    {
+      "heading": "Should you migrate to Hydrogen?",
+      "body": "The equal headline rates beginning January 1 make the decision about other factors: how much thinking each model generates, latency, response quality, available tools and the cache policy. Gemini 4 uses implicit caching at the time of verification, with a separately announced January 12 change to priced writes. Compare fresh and repeated prompts independently.\n\nTest 100 or more representative requests before migrating, including long conversations and cases where retrieved documents change. The same visible response can have different total billed output. Measure the difference, and isolate grounding calls from model tokens in the cost report."
+    },
+    {
+      "heading": "What to do before January",
+      "body": "Build separate December and January budget scenarios in your forecast. Raise alerts before the change, schedule the price record by its effective date and check the first January invoice against usage. If customers are on consumption-based pricing, revise your own unit economics using the new rates rather than passing through the old promotional rate. Keep the dated December rate for historical invoice reconciliation."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "label": "Gemini Developer API pricing",
+      "url": "https://aistudio.google.com/docs/pricing"
+    }
+  ],
+  "relatedSlugs": [
+    "gemini-4-api-pricing-comparison"
+  ]
+}

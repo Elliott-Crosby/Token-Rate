@@ -7,13 +7,13 @@ import { SITE_URL } from '@/lib/seo'
 import './homepage.css'
 
 export const metadata: Metadata = {
-  title: { absolute: 'AI Token Calculator — Free, Live Pricing | TokenRate' },
-  description: `Free AI token calculator with live pricing. Convert tokens to dollars and compare AI cost across Claude, GPT-5, Gemini, and ${ALL_MODELS.length}+ models instantly.`,
+  title: { absolute: 'AI Token Calculator — OpenRouter Pricing | TokenRate' },
+  description: `Free AI token calculator with OpenRouter pricing. Convert tokens to dollars and compare base costs across ${ALL_MODELS.length} model listings.`,
   alternates: { canonical: SITE_URL },
 }
 
-export default async function Home() {
-  const { providerGroups, checkedAt } = await getPricingCatalog()
+export default function Home() {
+  const { providerGroups, checkedAt } = getPricingCatalog()
 
   return (
     <div id="tr-mix">

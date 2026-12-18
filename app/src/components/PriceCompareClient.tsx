@@ -46,14 +46,14 @@ export default function PriceCompareClient({ providerGroups }: { providerGroups:
     <div className="site-stack site-tool">
       <section aria-label="Choose models">
         <div className="flex flex-wrap items-center gap-3">
-          <select className="site-control" aria-label="Choose provider" value={provider} onChange={event => {
+          <select className="site-control" aria-label="Choose creator" value={provider} onChange={event => {
             setProvider(event.target.value)
             setQuery('')
           }}>
-            <option value="">Choose a provider</option>
+            <option value="">Choose a creator</option>
             {groups.map(group => <option key={group.name}>{group.name}</option>)}
           </select>
-          {current && <input className="site-control" type="search" aria-label="Search provider models" placeholder="Find a model"
+          {current && <input className="site-control" type="search" aria-label="Search creator models" placeholder="Find a model"
             value={query} onChange={event => setQuery(event.target.value)} />}
           {selected.length > 0 && <button className="site-action text-sm" type="button" onClick={() => setSelectedIds(new Set())}>Clear all</button>}
         </div>
@@ -80,7 +80,7 @@ export default function PriceCompareClient({ providerGroups }: { providerGroups:
       </section>
       <section aria-label="Selected models">
         <p className="site-meta" role="status">
-          {selected.length ? `${selected.length} ${selected.length === 1 ? 'model' : 'models'} selected` : 'Choose a provider to start comparing models.'}
+          {selected.length ? `${selected.length} ${selected.length === 1 ? 'model' : 'models'} selected` : 'Choose a creator to start comparing models.'}
         </p>
         {selected.length > 0 && (
           <table className="site-data site-compare-table" aria-label="Model price comparison" role="table">
@@ -110,7 +110,7 @@ export default function PriceCompareClient({ providerGroups }: { providerGroups:
                   </td>
                   <td role="cell" className="site-out"><span className="site-mobile-label">Output / 1M</span>{formatTokenRate(model.outputPricePerToken)}</td>
                   <td role="cell"><span className="site-mobile-label">Context</span>{model.contextLength ? formatNumber(model.contextLength) : '—'}</td>
-                  <td role="cell"><span className="site-mobile-label">Quality</span><span title={model.qualitySource === 'arena' ? 'Arena' : model.qualitySource === 'aa' ? 'Artificial Analysis' : undefined}>{score ?? '—'}</span></td>
+                  <td role="cell"><span className="site-mobile-label">Quality</span><span title="Artificial Analysis Intelligence Index">{score ?? '—'}</span></td>
                   <td role="cell"><span className="site-mobile-label">Value</span>{value === null ? '—' : value >= 1000 ? `${(value / 1000).toFixed(1)}k` : value.toFixed(value >= 10 ? 0 : 1)}</td>
                   <td role="cell" className="compare-remove"><button type="button" className="site-action" aria-label={`Remove ${model.name}`} onClick={() => toggle(model.id)}>Remove</button></td>
                 </tr>

@@ -17,7 +17,7 @@ export const pricePerMillion = new Intl.NumberFormat('en-US', {
   style: 'currency',
   currency: 'USD',
   minimumFractionDigits: 2,
-  maximumFractionDigits: 6,
+  maximumFractionDigits: 10,
 })
 const compactTokens = new Intl.NumberFormat('en-US', {
   notation: 'compact',
@@ -31,7 +31,7 @@ export default function ModelTable({ models, markers }: { models: CatalogEntry[]
       <thead role="rowgroup">
         <tr role="row">
           <th scope="col" role="columnheader">Model</th>
-          <th scope="col" role="columnheader">Provider</th>
+          <th scope="col" role="columnheader">Creator</th>
           <th scope="col" role="columnheader">Tier</th>
           <th className={styles.context} scope="col" role="columnheader">Context</th>
           <th className={styles.input} scope="col" role="columnheader">Input / 1M</th>
@@ -53,7 +53,7 @@ export default function ModelTable({ models, markers }: { models: CatalogEntry[]
             </td>
             <td className={styles.context} role="cell">
               <span className={styles.mobileLabel} aria-hidden="true">Context</span>
-              <span title={`${exactTokens.format(model.contextWindow)} tokens`}>{compactTokens.format(model.contextWindow)}</span>
+              {model.contextWindow ? <span title={`${exactTokens.format(model.contextWindow)} tokens`}>{compactTokens.format(model.contextWindow)}</span> : '—'}
             </td>
             <td className={styles.input} role="cell">
               <span className={styles.mobileLabel} aria-hidden="true">Input / 1M</span>

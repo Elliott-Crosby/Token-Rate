@@ -7,7 +7,7 @@
   "tldr": "TokenRate applies catalog text-token rates to the counts you enter. Verify the exact model and rate date, then add cache, batch, tools and other billable categories from your provider's usage report.",
   "readTime": "3 min read",
   "publishedAt": "2026-06-11",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-18",
   "tags": [
     "TokenRate",
     "methodology",
@@ -15,6 +15,14 @@
   ],
   "relatedSlugs": [],
   "sources": [
+    {
+      "label": "OpenRouter listing data",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "label": "Models.dev",
+      "url": "https://models.dev"
+    },
     {
       "label": "OpenAI API pricing",
       "url": "https://developers.openai.com/api/docs/pricing"
@@ -31,11 +39,11 @@
   "sections": [
     {
       "heading": "What the calculator computes",
-      "body": "[Tokens to USD](/tools/token-to-usd) multiplies the input and output counts you provide by the corresponding per-million-token catalog rates. In single-count mode it shows two separate estimates. In input-plus-output mode it adds the two costs. The formula is visible beside the calculator."
+      "body": "[Tokens to USD](/tools/token-to-usd) multiplies the input and output counts you provide by the corresponding per-million-token catalog rates. In single-count mode it shows two separate estimates. In input-plus-output mode it adds the two costs. Each total is the sum of input tokens times the input rate and output tokens times the output rate, divided by a million."
     },
     {
       "heading": "Where rates can differ",
-      "body": "Provider price sheets change. An aggregator route, model snapshot, service tier or long-context request can use another rate from a headline model entry. Always compare the exact model ID and route on your bill to the linked provider price sheet. The displayed catalog update date tells you when the data file changed, not when every provider last verified a particular SKU."
+      "body": "The [model directory](/models) and calculators share an OpenRouter snapshot. Its check time records when TokenRate retrieved the prices. On each model page, compare the listing with individual inference routes. Direct estimates come from Models.dev and may differ from the provider’s current terms. Check the model ID, billing mode and context tier on your invoice."
     },
     {
       "heading": "What a token count cannot reveal",

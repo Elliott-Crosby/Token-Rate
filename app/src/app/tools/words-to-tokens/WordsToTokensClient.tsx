@@ -6,13 +6,13 @@ import { ALL_MODELS } from '@/lib/models'
 import { track } from '@/lib/track'
 
 const MODELS_TO_SHOW = ALL_MODELS.filter(model =>
-  ['claude-sonnet-4', 'claude-haiku-4', 'gpt-4o', 'gpt-4o-mini', 'gemini-2-5-pro', 'gemini-2-0-flash'].includes(model.slug),
+  ['claude-sonnet-5', 'claude-haiku-4-5', 'gpt-4o', 'gpt-4o-mini', 'gemini-3-1-pro', 'gemini-3-5-flash'].includes(model.slug),
 )
 
 export default function WordsToTokensClient() {
   const [text, setText] = useState('')
-  const chars = text.length
-  const tokens = Math.round(chars / CHARS_PER_TOKEN)
+  const chars = Array.from(text).length
+  const tokens = Math.ceil(chars / CHARS_PER_TOKEN)
   const words = text.trim() ? text.trim().split(/\s+/).length : 0
 
   useEffect(() => {
@@ -45,11 +45,11 @@ export default function WordsToTokensClient() {
               <tr key={model.slug}>
                 <th scope="row" className="text-left">{model.name}</th>
                 <td className="site-in text-right">{formatMoney(tokens * model.inputPricePerMillion / 1_000_000, 4)}</td>
-                <td className="site-out text-right">{formatMoney(tokens * 0.5 * model.outputPricePerMillion / 1_000_000, 4)}</td>
+                <td className="site-out text-right">{formatMoney(Math.ceil(tokens * 0.5) * model.outputPricePerMillion / 1_000_000, 4)}</td>
               </tr>
             ))}</tbody>
           </table>
-          <p className="site-meta">Output estimates assume half as many output tokens as input tokens.</p>
+          <p className="site-meta">OpenRouter rates. Output estimates assume half as many output tokens as input tokens, rounded up.</p>
         </section>
       )}
     </div>

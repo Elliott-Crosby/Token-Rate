@@ -1,0 +1,59 @@
+{
+  "slug": "ai-model-routing-cost-analysis",
+  "category": "comparisons",
+  "kind": "guide",
+  "keyword": "AI model routing cost",
+  "title": "AI Model Routing Cost Analysis: When Cheap-First Escalation Pays",
+  "seoTitle": "AI Model Routing Cost: Cheap-First Break-Even",
+  "description": "Original scenario analysis of single-model, pre-routed and cheap-first API costs with escalation and review break-even calculations.",
+  "tldr": "At current OpenAI short standard rates, a GPT-6 Luna request with 3,000 input and 600 billed output tokens costs $0.0006, versus $0.012 on GPT-6.2 Sol and $0.048 on GPT-6.3 Astra. A cheap-first architecture can reduce API spend dramatically, but only when escalation and validation costs do not erase those savings. This analysis models those thresholds; it does not report observed production performance.",
+  "readTime": "5 min read",
+  "publishedAt": "2026-12-17",
+  "pricingAsOf": "2026-12-17",
+  "tags": [
+    "LLM routing cost savings",
+    "cheap first AI model escalation"
+  ],
+  "sections": [
+    {
+      "heading": "Direct API rate card",
+      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| GPT-6 Luna (short) | $0.1 | $0.5 | $0.01 | $0.05 / $0.25 |\n| GPT-6 Luna (> 272,000 input) | $0.2 | $1 | $0.02 | Not shown |\n| GPT-6.2 Sol (short) | $2 | $10 | $0.1 | $1 / $5 |\n| GPT-6.2 Sol (> 272,000 input) | $4 | $20 | $0.2 | Not shown |\n| GPT-6.3 Astra (short) | $8 | $40 | $0.4 | $4 / $20 |\n| GPT-6.3 Astra (> 272,000 input) | $16 | $80 | $0.8 | Not shown |\n| Mistral 5 Flash | $0.21 | $0.6 | $0.025 | Not verified |\n| Mistral 5 Nano | $0.105 | $0.3 | $0.0125 | Not verified |"
+    },
+    {
+      "heading": "Calculated workload costs",
+      "body": "The estimates multiply uncached input and total billable output (including reasoning where the endpoint bills it) by their respective per-million rates, divide by 1,000,000, then multiply by request count. They exclude cache writes/reads unless explicitly included in a scenario, tools, tax, regional premiums, retries and contracted discounts. Equal token counts are controlled assumptions, not benchmark observations. If an output usage total already includes reasoning, do not add reasoning a second time. Use the provider’s actual usage response to establish the billable units.\n\n| Workload per request | Requests | GPT-6 Luna | GPT-6.2 Sol | GPT-6.3 Astra | Mistral 5 Flash | Mistral 5 Nano |\n|---|---:|---:|---:|---:|---:|---:|\n| 3,000 input + 600 output | 100,000 | $60 | $1200 | $4800 | $99 | $49.5 |\n| 10,000 input + 2,000 output | 10,000 | $20 | $400 | $1600 | $33 | $16.5 |\n| 100,000 input + 10,000 output | 1,000 | $15 | $300 | $1200 | $27 | $13.5 |\n\nFor live route prices and workload planning, consult the [cost per successful task guide](/blog/comparisons/compare-ai-models-cost-per-successful-task), [monthly API cost estimator](/tools/api-cost-estimator) and [cheapest model guide](/compare/cheapest-ai-models). For a second perspective on the billing decision, see the [all model prices](/models)."
+    },
+    {
+      "heading": "Model 100,000 tasks with explicit assumptions",
+      "body": "Assume short, text-only requests; each attempt uses 3,000 fresh input and 600 total billed output tokens. No cache, tools, taxes, retries beyond escalation, or human review are included initially. The rate cards are first-party USD list prices checked December 17, 2026. The task mix and escalation percentages are hypothetical.\n\n| Strategy | Assumed routing | Monthly token cost |\n|---|---|---:|\n| Astra only | 100% Astra | $4,800 |\n| Sol only | 100% Sol | $1,200 |\n| Pre-route | 90% Luna, 8% Sol, 2% Astra | $246 |\n| Cheap-first | All Luna; 10% additionally Sol; 2% additionally Astra | $276 |\n\nThe last row counts every paid attempt. The 2% Astra calls may be a subset of the 10% Sol calls; either way, the specified additional calls are charged. Pre-routing does not incur the first cheap-model call on each escalated request and is less expensive under the stated mix, but it needs a reliable classifier. Its classification overhead is excluded."
+    },
+    {
+      "heading": "Escalation sensitivity",
+      "body": "| Share escalated from Luna directly to Sol | Total cost for 100,000 tasks |\n|---:|---:|\n| 0% | $60 |\n| 10% | $180 |\n| 25% | $360 |\n| 50% | $660 |\n| 95% | $1,200 |\n| 100% | $1,260 |\n\nWith equal workload size, the break-even escalation fraction is 1 − cheap attempt cost / expensive attempt cost, here 95%. This does not establish that Luna can perform 95% of the work. Quality may demand escalation more frequently, or there may be a cost to detecting failure. Failed tasks that slip through are not savings."
+    },
+    {
+      "heading": "Human review can dominate the bill",
+      "body": "If an independent validator costs $0.005 per request, validating 100,000 outputs adds $500. If 2% need a $0.20 human review, add $400 more. That would lift the $276 cheap-first scenario to $1,176. A small difference in exception rates can eliminate the modeled API advantage. Include the same categories in the baseline when comparing architectures."
+    },
+    {
+      "heading": "Run an evaluation before deployment",
+      "body": "1. Create a held-out set with routine cases plus expensive edge cases.\n2. Record the target model’s actual prompt and reasoning-inclusive output usage.\n3. Evaluate correctness, schema validity and failure detection independently.\n4. Replay your route policy offline, including failed attempts and validator fees.\n5. Report cost per accepted task, latency and false accept rate. Price changes alter the optimum, so recompute the routing thresholds when a rate changes.\n\nThe conclusions are conditional: route easy cases cheaply only when acceptance criteria and detection are reliable. Use an expensive fallback for errors that can be recognized; tasks requiring expert judgment may need a different workflow."
+    }
+  ],
+  "faq": [],
+  "sources": [
+    {
+      "label": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "label": "Mistral 5 preview announcement",
+      "url": "https://mistral.ai/news/mistral-5/"
+    }
+  ],
+  "relatedSlugs": [
+    "mistral-5-flash-api-cost",
+    "claude-haiku-5-5-vs-gpt-6-luna",
+    "gpt-6-3-astra-api-cost"
+  ]
+}

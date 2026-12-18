@@ -1,3 +1,4 @@
+import { affordableTokens } from './token-cost.mjs'
 import type { InputMode, ModelPricing, CalculationResult } from './types'
 
 export const CHARS_PER_TOKEN = 4
@@ -9,9 +10,9 @@ export function calculate(
 ): CalculationResult {
   if (mode === 'money') {
     const inputTokens =
-      model.inputPricePerToken > 0 ? value / model.inputPricePerToken : 0
+      affordableTokens(value, model.inputPricePerToken)
     const outputTokens =
-      model.outputPricePerToken > 0 ? value / model.outputPricePerToken : 0
+      affordableTokens(value, model.outputPricePerToken)
     return {
       mode,
       model,
@@ -33,7 +34,7 @@ export function calculate(
   }
 
   // characters
-  const tokens = value / CHARS_PER_TOKEN
+  const tokens = Math.ceil(value / CHARS_PER_TOKEN)
   return {
     mode,
     model,
@@ -77,11 +78,5 @@ export function formatMoney(n: number, fixedDecimals?: number): string {
 
 export function formatTokenRate(pricePerToken: number): string {
   const perMillion = pricePerToken * 1_000_000
-  const digits = perMillion >= 1 ? 2 : perMillion >= 0.01 ? 3 : 4
-  return '$' + perMillion.toFixed(digits)
-}
-
-export function formatPricePerMillion(pricePerToken: number): string {
-  const perMillion = pricePerToken * 1_000_000
-  return '$' + perMillion.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+  return '$' + perMillion.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 10 })
 }

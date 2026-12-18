@@ -40,12 +40,20 @@ export function validateBlogPost(filename, data) {
     errors.push(`invalid kind: "${data.kind}" (must be one of: ${KINDS.join(', ')})`)
   }
 
+  if (data.placement !== undefined && (data.placement !== 'comparison' || data.category !== 'comparisons')) {
+    errors.push('placement must be "comparison" and requires the comparisons category')
+  }
+
   if (data.publishedAt && Number.isNaN(Date.parse(data.publishedAt))) {
     errors.push(`publishedAt is not a valid date: "${data.publishedAt}"`)
   }
 
   if (data.updatedAt && Number.isNaN(Date.parse(data.updatedAt))) {
     errors.push(`updatedAt is not a valid date: "${data.updatedAt}"`)
+  }
+
+  if (data.pricingAsOf !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(data.pricingAsOf)) {
+    errors.push('pricingAsOf must be a YYYY-MM-DD date')
   }
 
   if (!Array.isArray(data.sections) || data.sections.length === 0) {
@@ -80,7 +88,7 @@ export function validateBlogPost(filename, data) {
       errors.push('sources must be an array')
     } else {
       data.sources.forEach((s, i) => {
-        if (!s || typeof s.label !== 'string' || typeof s.url !== 'string') {
+        if (!s || typeof s.label !== 'string' || typeof s.url !== 'string' || !/^https:\/\//.test(s.url)) {
           errors.push(`sources[${i}] missing label/url`)
         }
       })

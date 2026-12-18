@@ -7,10 +7,9 @@ export interface ModelPricing {
   inputPricePerToken: number
   outputPricePerToken: number
   contextLength?: number
-  qualityIndex?: number        // 0–100 composite score (AA Intelligence Index or Arena Elo normalised)
-  qualitySource?: 'aa' | 'arena'
+  qualityIndex?: number        // Artificial Analysis, exact listing only
   isVariant?: boolean          // speed/preview tier or dated snapshot — deprioritised in sorts
-  created?: number             // unix seconds — model release date from OpenRouter; drives "newest first"
+  created?: number             // unix seconds — listing date from OpenRouter; drives "newest first"
 }
 
 export interface ProviderGroup {
