@@ -62,6 +62,7 @@ export default async function PostPage({ params }: { params: Promise<{ category:
       <SitePage narrow title={post.title} intro={post.description}
         meta={<p className="site-meta"><Link className="site-action" href={`/blog/${category}`}>{topic}</Link> · {post.updatedAt && post.updatedAt !== post.publishedAt ? 'Updated ' : 'Published '}<time dateTime={date}>{articleDate.format(new Date(date))}</time>{post.readTime && ` · ${post.readTime}`}</p>}>
         <div className="site-stack">
+          {post.pricingAsOf && <p className="site-meta">By <Link className="site-action" href="/about">TokenRate</Link> · Prices as of <time dateTime={post.pricingAsOf}>{articleDate.format(new Date(post.pricingAsOf))}</time></p>}
           {showGuideExtras && post.tldr && <p className="site-note">{post.tldr}</p>}
           {post.comparison && post.comparison.rows.length > 0 && (
             <ArticleTable table={post.comparison} highlightFirstRow />

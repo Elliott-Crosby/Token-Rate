@@ -5,6 +5,7 @@ import { ALL_MODELS, RETIRED, getModelBySlug, getRelatedModels, MODELS_UPDATED_A
 import { buildMetadata, SITE_URL } from '@/lib/seo'
 import SitePage from '@/components/SitePage'
 import { pricePerMillion as usd } from '../ModelTable'
+import { getLinkedAnalysis } from '@/lib/blog'
 import RelatedPages from '@/components/RelatedPages'
 import JsonLd, { breadcrumbSchema } from '@/components/JsonLd'
 import { formatMoney } from '@/lib/conversions'
@@ -70,6 +71,7 @@ export default async function ModelPage({ params }: Props) {
           <p>Input · {model.inputs.join(', ') || 'Unknown'}</p><p>Output · {model.outputs.join(', ') || 'Unknown'}</p>
           {model.quality != null && <p>Artificial Analysis Intelligence Index · {model.quality} via OpenRouter</p>}
         </details>
+        <RelatedPages title="Related pricing analysis" pages={getLinkedAnalysis("/models/" + model.slug)} />
         <RelatedPages title="Related models" pages={getRelatedModels(model).map(m => ({
           href: '/models/' + m.slug, label: m.name, description: `${m.provider} · ${usd.format(m.input)} / 1M input`,
         }))} />

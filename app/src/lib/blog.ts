@@ -6,6 +6,7 @@ export type { BlogPost, BlogSection, BlogFaq, BlogSource } from './blog-types'
 
 export function getAllBlogPosts(): BlogPost[] {
   return ALL_BLOG_POSTS.filter(post => post.placement !== 'comparison')
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
 }
 
 export function getBlogPost(slug: string): BlogPost | null {
@@ -22,6 +23,11 @@ export function getComparisonArticle(slug: string): BlogPost | undefined {
 
 export function articlePath(post: BlogPost): string {
   return post.placement === 'comparison' ? `/compare/${post.slug}` : `/blog/${post.category}/${post.slug}`
+}
+
+export function getLinkedAnalysis(path: string) {
+  return ALL_BLOG_POSTS.filter(post => post.pricingAsOf && post.sections.some(section => section.body.includes('](' + path + ')')))
+    .map(post => ({ href: articlePath(post), label: post.title }))
 }
 
 export function getArticleLinks(post: BlogPost, fallback: BlogPost[] = []) {

@@ -22,8 +22,8 @@ export function ArticleTable({ table, label, highlightFirstRow = false }: {
   highlightFirstRow?: boolean
 }) {
   return (
-    <div className="site-data-scroll" tabIndex={label ? 0 : undefined} role={label ? 'region' : undefined} aria-label={label}>
-      <table className={`site-data${label ? ' min-w-[28rem]' : ''}`}>
+    <div className={label ? "site-data-scroll my-3" : "site-data-scroll"} tabIndex={label ? 0 : undefined} role={label ? 'region' : undefined} aria-label={label}>
+      <table className="site-data" style={label ? { minWidth: Math.max(24, table.columns.length * 6) + "rem" } : undefined}>
         {table.caption && <caption className="site-meta pb-2 text-left">{table.caption}</caption>}
         <thead>
           <tr>{table.columns.map((column, index) => <th key={index} scope="col" className={index ? 'text-right' : undefined}>{column}</th>)}</tr>
@@ -78,7 +78,7 @@ export default function ArticleBody({ post }: { post: BlogPost }) {
           ))}</ul>
           {post.pricingAsOf && <p className="site-meta">
             Pricing snapshot from <time dateTime={post.pricingAsOf}>{articleDate.format(new Date(post.pricingAsOf))}</time>.
-            {' Workload costs use the stated assumptions and token counts.'}
+            {' Workload calculations are TokenRate scenarios. No firsthand performance measurements were used.'}
           </p>}
         </section>
       ) : null}

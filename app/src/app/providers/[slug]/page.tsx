@@ -3,6 +3,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { PROVIDERS, getProviderBySlug, getModelsByProvider } from '@/lib/models'
 import { buildMetadata } from '@/lib/seo'
+import { getLinkedAnalysis } from '@/lib/blog'
+import RelatedPages from '@/components/RelatedPages'
 import SitePage from '@/components/SitePage'
 import ModelDirectory from '../../models/ModelDirectory'
 import { catalogEntry } from '../../models/ModelTable'
@@ -55,6 +57,7 @@ export default async function ProviderPage({ params }: { params: Promise<{ slug:
         {models.length > 0
           ? <ModelDirectory models={models.map(catalogEntry)} singleProvider />
           : <p className="site-note">The catalog has no model rates for {provider.name} yet.</p>}
+        <RelatedPages title="Related pricing analysis" pages={getLinkedAnalysis("/providers/" + slug)} />
       </SitePage>
     </>
   )
