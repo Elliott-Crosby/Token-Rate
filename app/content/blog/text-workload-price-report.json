@@ -4,7 +4,7 @@
   "kind": "guide",
   "publishedAt": "2026-12-18",
   "title": "Text API cost report for extraction and long answers",
-  "description": "Compare base token charges across 244 OpenRouter listings for two workloads with the same request count.",
+  "description": "Compare base token charges across 242 OpenRouter listings for two workloads with the same request count.",
   "readTime": "2 min read",
   "sources": [
     {
@@ -14,7 +14,7 @@
   ],
   "faq": [],
   "comparison": {
-    "caption": "Base USD rates per million tokens and total USD for 10,000 requests, observed 2026-12-18 UTC.",
+    "caption": "Base USD rates per million tokens and total USD for 10,000 requests, observed 2026-12-19 UTC.",
     "columns": [
       "Listing",
       "Input",
@@ -23,6 +23,13 @@
       "1,000 in / 2,000 out"
     ],
     "rows": [
+      [
+        "Nemotron 3.5 Lightning",
+        "$0.02",
+        "$0.096",
+        "$1.792",
+        "$2.12"
+      ],
       [
         "Qwen4 35B A3B",
         "$0.02",
@@ -46,13 +53,6 @@
       ],
       [
         "gpt-oss-20b",
-        "$0.03",
-        "$0.13",
-        "$2.66",
-        "$2.90"
-      ],
-      [
-        "Qwen3.7 Flash",
         "$0.03",
         "$0.13",
         "$2.66",
@@ -84,7 +84,7 @@
   "sections": [
     {
       "heading": "Extract a short answer from a long document",
-      "body": "At 8,000 input and 200 output tokens, [Qwen4 35B A3B](/models/qwen4-35b-a3b) is among the lowest-cost listings at $1.90 for 10,000 requests. Output accounts for about 16% of that amount. Removing 1,000 input tokens from every document saves $0.20 at this rate. Check that trimming preserves the evidence needed to extract the right answer."
+      "body": "At 8,000 input and 200 output tokens, [Nemotron 3.5 Lightning](/models/nemotron-3-5-lightning) is among the lowest-cost listings at $1.792 for 10,000 requests. Output accounts for about 11% of that amount. Removing 1,000 input tokens from every document saves $0.20 at this rate. Check that trimming preserves the evidence needed to extract the right answer."
     },
     {
       "heading": "Generate a longer response",
@@ -96,5 +96,5 @@
     }
   ],
   "generatedReport": true,
-  "updatedAt": "2026-12-18"
+  "updatedAt": "2026-12-19"
 }

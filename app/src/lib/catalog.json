@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T00:07:41.603Z",
+  "checkedAt": "2026-12-19T11:15:42.600Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -10,9 +10,9 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Standard",
       "variant": false,
-      "input": 1,
-      "output": 3,
-      "read": 0.03,
+      "input": 0.78,
+      "output": 2.34,
+      "read": 0.02574,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -20,14 +20,41 @@
       "context": 1048576,
       "maxOutput": 131072,
       "created": 1796147413,
-      "quality": 38,
+      "quality": 35,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "slug": "ergo-1-0-batch",
+      "name": "Amazon Ergo (batch)",
+      "creator": "amazon",
+      "canonical": "amazon/ergo-1.0-20261201",
+      "billing": "Batch",
+      "variant": true,
+      "input": 0.5,
+      "output": 1.5,
+      "read": 0.015,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 131072,
+      "created": 1796147413,
+      "quality": 35,
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -37,9 +64,9 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Standard",
       "variant": true,
-      "input": 0.6375,
-      "output": 1.9875,
-      "read": 0.02135625,
+      "input": 0.85,
+      "output": 2.65,
+      "read": 0.028475,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -47,14 +74,14 @@
       "context": 1048576,
       "maxOutput": 131072,
       "created": 1796147413,
-      "quality": 38,
+      "quality": 35,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -245,7 +272,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1788285838,
-      "quality": 50,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -254,7 +281,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-fable-5.1:batch",
@@ -274,7 +301,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1788285838,
-      "quality": 50,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -283,7 +310,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-fable-5.2",
@@ -303,7 +330,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1794253781,
-      "quality": 65,
+      "quality": 62,
       "inputs": [
         "text",
         "image",
@@ -312,7 +339,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-fable-5.2:batch",
@@ -332,7 +359,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1794253781,
-      "quality": 65,
+      "quality": 62,
       "inputs": [
         "text",
         "image",
@@ -341,7 +368,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-haiku-4.5",
@@ -361,7 +388,7 @@
       "context": 200000,
       "maxOutput": 64000,
       "created": 1760547638,
-      "quality": 7,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -370,7 +397,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-haiku-4.5:batch",
@@ -390,7 +417,7 @@
       "context": 200000,
       "maxOutput": 64000,
       "created": 1760547638,
-      "quality": 7,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -399,7 +426,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-haiku-5.5",
@@ -419,7 +446,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1791397883,
-      "quality": 37,
+      "quality": 34,
       "inputs": [
         "text",
         "image",
@@ -428,7 +455,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-haiku-5.5:batch",
@@ -448,7 +475,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1791397883,
-      "quality": 37,
+      "quality": 34,
       "inputs": [
         "text",
         "image",
@@ -457,7 +484,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-mythos-5",
@@ -854,7 +881,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1784912544,
-      "quality": 44,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -863,7 +890,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-opus-5:batch",
@@ -883,7 +910,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1784912544,
-      "quality": 44,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -892,7 +919,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-opus-5.5",
@@ -912,7 +939,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1790094732,
-      "quality": 59,
+      "quality": 55,
       "inputs": [
         "text",
         "image",
@@ -921,7 +948,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-opus-5.5:batch",
@@ -941,7 +968,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1790094732,
-      "quality": 59,
+      "quality": 55,
       "inputs": [
         "text",
         "image",
@@ -950,7 +977,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-sonnet-4.5",
@@ -1115,7 +1142,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1790618686,
-      "quality": 55,
+      "quality": 52,
       "inputs": [
         "text",
         "image",
@@ -1124,7 +1151,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "anthropic/claude-sonnet-5.5:batch",
@@ -1144,7 +1171,7 @@
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1790618686,
-      "quality": 55,
+      "quality": 52,
       "inputs": [
         "text",
         "image",
@@ -1153,7 +1180,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "baidu/ernie-5.5-flash-preview",
@@ -1173,14 +1200,14 @@
       "context": 1024000,
       "maxOutput": 921600,
       "created": 1794333533,
-      "quality": 31,
+      "quality": 29,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "baidu/ernie-light-dt-1.0-intl",
@@ -1468,15 +1495,15 @@
       "canonical": "deepseek/deepseek-chat-v3",
       "billing": "Standard",
       "variant": false,
-      "input": 0.32,
-      "output": 0.89,
+      "input": 0.2574,
+      "output": 1.0287,
       "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 163840,
-      "maxOutput": 16384,
+      "maxOutput": 16000,
       "created": 1735241320,
       "quality": null,
       "inputs": [
@@ -1485,7 +1512,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "deepseek/deepseek-chat-v3-0324",
@@ -1766,8 +1793,8 @@
       "canonical": "deepseek/deepseek-v4-pro-20260423",
       "billing": "Standard",
       "variant": false,
-      "input": 0.84347,
-      "output": 1.5381,
+      "input": 0.881228,
+      "output": 1.5082,
       "read": 0.2,
       "write": null,
       "write1h": null,
@@ -1776,14 +1803,14 @@
       "context": 1048576,
       "maxOutput": 393216,
       "created": 1777000679,
-      "quality": 21,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -1803,14 +1830,14 @@
       "context": 1048576,
       "maxOutput": 393216,
       "created": 1786549364,
-      "quality": 23,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
@@ -1858,7 +1885,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1792225624,
-      "quality": 32,
+      "quality": 31,
       "inputs": [
         "text",
         "image"
@@ -1866,7 +1893,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -1886,7 +1913,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1792225624,
-      "quality": 32,
+      "quality": 31,
       "inputs": [
         "text",
         "image"
@@ -1894,7 +1921,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
@@ -1914,7 +1941,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1792225624,
-      "quality": 32,
+      "quality": 31,
       "inputs": [
         "text",
         "image"
@@ -1922,7 +1949,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -1932,17 +1959,17 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Standard",
       "variant": true,
-      "input": 0.034,
-      "output": 0.46,
-      "read": 0.009,
+      "input": 0.15,
+      "output": 0.6,
+      "read": 0.003,
       "write": null,
       "write1h": null,
-      "tiered": false,
+      "tiered": true,
       "request": null,
       "context": 1048576,
       "maxOutput": 393216,
       "created": 1797250980,
-      "quality": 41,
+      "quality": 38,
       "inputs": [
         "text",
         "image"
@@ -1950,7 +1977,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1970,7 +1997,7 @@
       "context": 1048576,
       "maxOutput": 384000,
       "created": 1797250980,
-      "quality": 41,
+      "quality": 38,
       "inputs": [
         "text",
         "image"
@@ -1978,7 +2005,35 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "slug": "deepseek-v4-1-flash-1214-tee",
+      "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+      "creator": "deepseek",
+      "canonical": "deepseek/deepseek-v4.1-flash-20261214",
+      "billing": "Standard",
+      "variant": true,
+      "input": 0.55,
+      "output": 1.4,
+      "read": 0.077,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 393216,
+      "created": 1797250980,
+      "quality": 38,
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -2383,7 +2438,7 @@
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1772512673,
-      "quality": 6,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -2394,7 +2449,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-3.1-flash-lite:batch",
@@ -2569,7 +2624,7 @@
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1784646726,
-      "quality": 12,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -2580,7 +2635,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-3.5-flash-lite:batch",
@@ -2600,7 +2655,7 @@
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1784646726,
-      "quality": 12,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -2611,7 +2666,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-3.5-flash:batch",
@@ -2786,7 +2841,7 @@
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1788362056,
-      "quality": 31,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -2797,7 +2852,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-3.8-flash:batch",
@@ -2817,7 +2872,7 @@
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1788362056,
-      "quality": 31,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -2828,7 +2883,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-4-argon",
@@ -2841,14 +2896,14 @@
       "input": 4,
       "output": 20,
       "read": 0.2,
-      "write": 0.375,
+      "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1791907477,
-      "quality": 51,
+      "quality": null,
       "inputs": [
         "audio",
         "file",
@@ -2859,7 +2914,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-4-argon:batch",
@@ -2872,14 +2927,14 @@
       "input": 2,
       "output": 10,
       "read": 0.1,
-      "write": 0.375,
+      "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
       "maxOutput": 32768,
       "created": 1791907477,
-      "quality": 51,
+      "quality": null,
       "inputs": [
         "audio",
         "file",
@@ -2890,7 +2945,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-4-carbon",
@@ -2903,14 +2958,14 @@
       "input": 4,
       "output": 20,
       "read": 0.2,
-      "write": 0.375,
+      "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1794326871,
-      "quality": 60,
+      "quality": 55,
       "inputs": [
         "audio",
         "file",
@@ -2921,7 +2976,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-4-carbon:batch",
@@ -2934,14 +2989,14 @@
       "input": 2,
       "output": 10,
       "read": 0.1,
-      "write": 0.375,
+      "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1794326871,
-      "quality": 60,
+      "quality": 55,
       "inputs": [
         "audio",
         "file",
@@ -2952,7 +3007,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -2965,14 +3020,14 @@
       "input": 1.5,
       "output": 7.5,
       "read": 0.075,
-      "write": 0.0833333333333333,
+      "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1794506460,
-      "quality": 54,
+      "quality": 50,
       "inputs": [
         "audio",
         "file",
@@ -2983,7 +3038,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-4-hydrogen:batch",
@@ -2996,14 +3051,14 @@
       "input": 0.75,
       "output": 3.75,
       "read": 0.0375,
-      "write": 0.0833333333333333,
+      "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1794506460,
-      "quality": 54,
+      "quality": 50,
       "inputs": [
         "audio",
         "file",
@@ -3014,7 +3069,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-4-neon",
@@ -3027,14 +3082,14 @@
       "input": 3,
       "output": 15,
       "read": 0.15,
-      "write": 0.0833333333333333,
+      "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1795006977,
-      "quality": 62,
+      "quality": 59,
       "inputs": [
         "audio",
         "file",
@@ -3045,7 +3100,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-4-neon:batch",
@@ -3058,14 +3113,14 @@
       "input": 1.5,
       "output": 7.5,
       "read": 0.075,
-      "write": 0.0833333333333333,
+      "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1795006977,
-      "quality": 62,
+      "quality": 59,
       "inputs": [
         "audio",
         "file",
@@ -3076,7 +3131,69 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "google/gemini-helium",
+      "slug": "gemini-helium",
+      "name": "Gemini Helium",
+      "creator": "google",
+      "canonical": "google/gemini-helium-20261218",
+      "billing": "Standard",
+      "variant": false,
+      "input": 1.5,
+      "output": 7.5,
+      "read": 0.075,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 65536,
+      "created": 1797612338,
+      "quality": 55,
+      "inputs": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "slug": "gemini-helium-batch",
+      "name": "Gemini Helium (batch)",
+      "creator": "google",
+      "canonical": "google/gemini-helium-20261218",
+      "billing": "Batch",
+      "variant": true,
+      "input": 0.75,
+      "output": 3.75,
+      "read": 0.0375,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 65536,
+      "created": 1797612338,
+      "quality": 55,
+      "inputs": [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-nano-banana-2.1",
@@ -3344,9 +3461,9 @@
       "canonical": "google/gemma-4-26b-a4b-it-20260403",
       "billing": "Standard",
       "variant": false,
-      "input": 0.0765,
-      "output": 0.2295,
-      "read": 0.03825,
+      "input": 0.05625,
+      "output": 0.16875,
+      "read": 0.028125,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3354,7 +3471,7 @@
       "context": 262144,
       "maxOutput": 235929,
       "created": 1775227989,
-      "quality": 4,
+      "quality": null,
       "inputs": [
         "image",
         "text",
@@ -3363,7 +3480,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
@@ -3381,9 +3498,9 @@
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 65536,
+      "maxOutput": 235929,
       "created": 1775227989,
-      "quality": 4,
+      "quality": null,
       "inputs": [
         "image",
         "text",
@@ -3392,7 +3509,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemma-4-31b-it",
@@ -3412,7 +3529,7 @@
       "context": 262144,
       "maxOutput": 16384,
       "created": 1775148486,
-      "quality": 4,
+      "quality": null,
       "inputs": [
         "image",
         "text",
@@ -3421,7 +3538,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -3438,10 +3555,10 @@
       "write1h": null,
       "tiered": false,
       "request": null,
-      "context": 131072,
-      "maxOutput": 65536,
+      "context": 262144,
+      "maxOutput": 235929,
       "created": 1775148486,
-      "quality": 4,
+      "quality": null,
       "inputs": [
         "image",
         "text",
@@ -3450,7 +3567,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -3524,14 +3641,14 @@
       "context": 262144,
       "maxOutput": 8192,
       "created": 1794009477,
-      "quality": 6,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "meta-llama/llama-3.1-70b-instruct",
@@ -3824,7 +3941,7 @@
       "context": 1048576,
       "maxOutput": 512000,
       "created": 1780245374,
-      "quality": 19,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -3833,7 +3950,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "minimax/minimax-m3:batch",
@@ -3853,7 +3970,7 @@
       "context": 524288,
       "maxOutput": 512000,
       "created": 1780245374,
-      "quality": 19,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -3862,7 +3979,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "minimax/minimax-m3.1-flash",
@@ -3872,9 +3989,9 @@
       "canonical": "minimax/minimax-m3.1-flash-20261019",
       "billing": "Standard",
       "variant": false,
-      "input": 0.075,
-      "output": 0.3,
-      "read": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "read": 0.015,
       "write": null,
       "write1h": null,
       "tiered": true,
@@ -3882,7 +3999,7 @@
       "context": 1048576,
       "maxOutput": 524288,
       "created": 1792379569,
-      "quality": 29,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -3891,7 +4008,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "minimax/minimax-m4",
@@ -3911,7 +4028,7 @@
       "context": 1048576,
       "maxOutput": 524288,
       "created": 1796311489,
-      "quality": 47,
+      "quality": 43,
       "inputs": [
         "text",
         "image",
@@ -3920,7 +4037,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "mistralai/codestral-2508",
@@ -4098,9 +4215,9 @@
       "canonical": "mistralai/mistral-5-flash-20261217",
       "billing": "Standard",
       "variant": false,
-      "input": 0.105,
-      "output": 0.3,
-      "read": 0.0125,
+      "input": 0.084,
+      "output": 0.24,
+      "read": 0.01,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -4108,7 +4225,7 @@
       "context": 1048576,
       "maxOutput": 262144,
       "created": 1797522689,
-      "quality": 40,
+      "quality": 37,
       "inputs": [
         "text",
         "image"
@@ -4116,7 +4233,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "mistralai/mistral-5-nano",
@@ -4126,9 +4243,9 @@
       "canonical": "mistralai/mistral-5-nano-20261217",
       "billing": "Standard",
       "variant": false,
-      "input": 0.0525,
-      "output": 0.15,
-      "read": 0.00625,
+      "input": 0.042,
+      "output": 0.12,
+      "read": 0.005,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -4136,7 +4253,7 @@
       "context": 1048576,
       "maxOutput": 262144,
       "created": 1797522689,
-      "quality": 36,
+      "quality": 33,
       "inputs": [
         "text",
         "image"
@@ -4144,7 +4261,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -4222,7 +4339,7 @@
       "context": 1048576,
       "maxOutput": 262144,
       "created": 1791294122,
-      "quality": 26,
+      "quality": 24,
       "inputs": [
         "text",
         "image"
@@ -4230,7 +4347,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "mistralai/mistral-medium-3-5",
@@ -4250,7 +4367,7 @@
       "context": 262144,
       "maxOutput": 209715,
       "created": 1777570439,
-      "quality": 5,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -4259,7 +4376,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "mistralai/mistral-medium-3-5:batch",
@@ -4279,7 +4396,7 @@
       "context": 262144,
       "maxOutput": 209715,
       "created": 1777570439,
-      "quality": 5,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -4288,7 +4405,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "mistralai/mistral-nemo",
@@ -4362,7 +4479,7 @@
       "context": 262144,
       "maxOutput": 209715,
       "created": 1773695685,
-      "quality": 4,
+      "quality": null,
       "inputs": [
         "text",
         "image"
@@ -4370,7 +4487,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "mistralai/mistral-small-2603:batch",
@@ -4390,7 +4507,7 @@
       "context": 262144,
       "maxOutput": 209715,
       "created": 1773695685,
-      "quality": 4,
+      "quality": null,
       "inputs": [
         "text",
         "image"
@@ -4398,7 +4515,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "mistralai/mistral-small-3.1-24b-instruct",
@@ -4615,7 +4732,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1784215858,
-      "quality": 17,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -4624,7 +4741,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "moonshotai/kimi-k3:batch",
@@ -4644,7 +4761,7 @@
       "context": 1048576,
       "maxOutput": 16384,
       "created": 1784215858,
-      "quality": 17,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -4653,7 +4770,36 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "slug": "kimi-k3-tee",
+      "name": "Kimi K3 (TEE)",
+      "creator": "moonshot",
+      "canonical": "moonshotai/kimi-k3-20260715",
+      "billing": "Standard",
+      "variant": true,
+      "input": 1.85,
+      "output": 9.5,
+      "read": 0.140045,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 65535,
+      "created": 1784215858,
+      "quality": null,
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -4673,7 +4819,7 @@
       "context": 1048576,
       "maxOutput": 693000,
       "created": 1792778188,
-      "quality": 47,
+      "quality": 43,
       "inputs": [
         "text",
         "image",
@@ -4682,7 +4828,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -4702,7 +4848,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1792778188,
-      "quality": 47,
+      "quality": 43,
       "inputs": [
         "text",
         "image",
@@ -4711,7 +4857,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "nousresearch/hermes-4-405b",
@@ -4812,14 +4958,14 @@
       "context": 262144,
       "maxOutput": 235929,
       "created": 1780551208,
-      "quality": 12,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "nvidia/nemotron-3.5-lightning",
@@ -4829,24 +4975,24 @@
       "canonical": "nvidia/nemotron-3.5-lightning-20260807",
       "billing": "Standard",
       "variant": false,
-      "input": 0.03,
-      "output": 0.15,
-      "read": 0.006,
+      "input": 0.02,
+      "output": 0.096,
+      "read": 0.01,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
-      "context": 1048576,
-      "maxOutput": 943718,
+      "context": 262144,
+      "maxOutput": 65536,
       "created": 1786452751,
-      "quality": 6,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
@@ -4866,7 +5012,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1792076662,
-      "quality": 14,
+      "quality": 13,
       "inputs": [
         "text",
         "image",
@@ -4875,7 +5021,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-4.1",
@@ -6109,7 +6255,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590864,
-      "quality": 24,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6118,7 +6264,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-5.6-luna-pro",
@@ -6196,7 +6342,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590864,
-      "quality": 24,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6205,7 +6351,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -6341,7 +6487,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590857,
-      "quality": 32,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6350,7 +6496,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-5.6-terra-pro",
@@ -6428,7 +6574,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590857,
-      "quality": 32,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6437,7 +6583,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6-astra",
@@ -6457,7 +6603,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1788552838,
-      "quality": 57,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6466,7 +6612,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6-astra-pro",
@@ -6544,7 +6690,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1788552838,
-      "quality": 57,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6553,7 +6699,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6-luna",
@@ -6573,7 +6719,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100786,
-      "quality": 28,
+      "quality": 24,
       "inputs": [
         "file",
         "image",
@@ -6582,7 +6728,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6-luna-pro",
@@ -6660,7 +6806,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100786,
-      "quality": 28,
+      "quality": 24,
       "inputs": [
         "file",
         "image",
@@ -6669,7 +6815,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6-sol",
@@ -6689,7 +6835,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100775,
-      "quality": 44,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6698,7 +6844,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6-sol-pro",
@@ -6776,7 +6922,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100775,
-      "quality": 44,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6785,7 +6931,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.1-sol",
@@ -6805,7 +6951,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790702882,
-      "quality": 55,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6814,7 +6960,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.1-sol-pro",
@@ -6892,7 +7038,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790702882,
-      "quality": 55,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -6901,7 +7047,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -6921,7 +7067,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1793038409,
-      "quality": 51,
+      "quality": 47,
       "inputs": [
         "file",
         "image",
@@ -6930,7 +7076,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -7008,7 +7154,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1793038409,
-      "quality": 51,
+      "quality": 47,
       "inputs": [
         "file",
         "image",
@@ -7017,7 +7163,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.2-astra",
@@ -7037,7 +7183,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938423,
-      "quality": 62,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -7046,7 +7192,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.2-astra-pro",
@@ -7124,7 +7270,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938423,
-      "quality": 62,
+      "quality": null,
       "inputs": [
         "file",
         "image",
@@ -7133,7 +7279,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -7153,7 +7299,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938371,
-      "quality": 57,
+      "quality": 54,
       "inputs": [
         "file",
         "image",
@@ -7162,7 +7308,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.2-sol-pro",
@@ -7240,7 +7386,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938371,
-      "quality": 57,
+      "quality": 54,
       "inputs": [
         "file",
         "image",
@@ -7249,7 +7395,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -7269,7 +7415,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1796996550,
-      "quality": 64,
+      "quality": 61,
       "inputs": [
         "file",
         "image",
@@ -7279,7 +7425,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-6.3-astra:batch",
@@ -7299,7 +7445,7 @@
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1796996550,
-      "quality": 64,
+      "quality": 61,
       "inputs": [
         "file",
         "image",
@@ -7309,7 +7455,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-audio",
@@ -7406,9 +7552,9 @@
       "canonical": "openai/gpt-oss-120b",
       "billing": "Standard",
       "variant": false,
-      "input": 0.09,
-      "output": 0.36,
-      "read": null,
+      "input": 0.037,
+      "output": 0.17,
+      "read": 0.0185,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -7416,14 +7562,14 @@
       "context": 131072,
       "maxOutput": 117964,
       "created": 1754414231,
-      "quality": 4,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-oss-120b:batch",
@@ -7443,14 +7589,14 @@
       "context": 131072,
       "maxOutput": 117964,
       "created": 1754414231,
-      "quality": 4,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "openai/gpt-oss-20b",
@@ -8067,7 +8213,7 @@
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 32768,
+      "maxOutput": 235929,
       "created": 1758668687,
       "quality": null,
       "inputs": [
@@ -8077,7 +8223,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -8201,9 +8347,9 @@
       "canonical": "qwen/qwen3.5-27b-20260224",
       "billing": "Standard",
       "variant": true,
-      "input": 0.18,
-      "output": 1.5,
-      "read": 0.045,
+      "input": 0.225,
+      "output": 1.88,
+      "read": 0.05625,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -8220,7 +8366,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.5-35b-a3b",
@@ -8288,9 +8434,9 @@
       "canonical": "qwen/qwen3.5-9b-20260310",
       "billing": "Standard",
       "variant": false,
-      "input": 0.076,
-      "output": 0.112,
-      "read": 0.068,
+      "input": 0.085,
+      "output": 0.125,
+      "read": 0.0765,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -8307,7 +8453,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.5-flash-02-23",
@@ -8404,15 +8550,15 @@
       "canonical": "qwen/qwen3.6-27b-20260422",
       "billing": "Standard",
       "variant": false,
-      "input": 0.32,
+      "input": 0.45,
       "output": 3.2,
-      "read": null,
+      "read": 0.1,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 81920,
+      "maxOutput": 32768,
       "created": 1777255064,
       "quality": null,
       "inputs": [
@@ -8423,7 +8569,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.6-27b:tee",
@@ -8433,9 +8579,9 @@
       "canonical": "qwen/qwen3.6-27b-20260422",
       "billing": "Standard",
       "variant": true,
-      "input": 0.249,
-      "output": 2.43,
-      "read": 0.09462,
+      "input": 0.31,
+      "output": 3.04,
+      "read": 0.1178,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -8452,7 +8598,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.6-35b-a3b",
@@ -8688,17 +8834,17 @@
       "canonical": "qwen/qwen3.8-27b-20260814",
       "billing": "Standard",
       "variant": false,
-      "input": 0.45,
-      "output": 3,
-      "read": 0.1,
+      "input": 0.06,
+      "output": 1.96,
+      "read": 0.059,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1024000,
-      "maxOutput": 900000,
+      "maxOutput": 235929,
       "created": 1786722910,
-      "quality": 20,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -8707,7 +8853,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.8-27b:batch",
@@ -8727,7 +8873,7 @@
       "context": 262144,
       "maxOutput": 235929,
       "created": 1786722910,
-      "quality": 20,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -8736,7 +8882,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.8-27b:tee",
@@ -8746,9 +8892,9 @@
       "canonical": "qwen/qwen3.8-27b-20260814",
       "billing": "Standard",
       "variant": true,
-      "input": 0.06,
-      "output": 1.25,
-      "read": 0.01632,
+      "input": 0.075,
+      "output": 1.56,
+      "read": 0.0204,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -8756,7 +8902,7 @@
       "context": 262144,
       "maxOutput": 65536,
       "created": 1786722910,
-      "quality": 20,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -8765,7 +8911,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.8-flash",
@@ -8785,7 +8931,7 @@
       "context": 1000000,
       "maxOutput": 131072,
       "created": 1787773060,
-      "quality": 28,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -8794,7 +8940,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.8-max-0902",
@@ -8814,7 +8960,7 @@
       "context": 1000000,
       "maxOutput": 131072,
       "created": 1788469704,
-      "quality": 34,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -8823,7 +8969,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.8-max-0902:batch",
@@ -8843,7 +8989,7 @@
       "context": 262144,
       "maxOutput": 131072,
       "created": 1788469704,
-      "quality": 34,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -8852,7 +8998,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen3.8-max-prime",
@@ -8931,7 +9077,7 @@
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1796350868,
-      "quality": 25,
+      "quality": 24,
       "inputs": [
         "text",
         "image",
@@ -8940,7 +9086,36 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:batch",
+      "slug": "qwen4-35b-a3b-batch",
+      "name": "Qwen4 35B A3B (batch)",
+      "creator": "qwen",
+      "canonical": "qwen/qwen4-35b-a3b-20261203",
+      "billing": "Batch",
+      "variant": true,
+      "input": 0.03,
+      "output": 0.18,
+      "read": 0.002,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 131072,
+      "created": 1796350868,
+      "quality": 24,
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen4-35b-a3b:tee",
@@ -8958,9 +9133,9 @@
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 65536,
+      "maxOutput": 235929,
       "created": 1796350868,
-      "quality": 25,
+      "quality": 24,
       "inputs": [
         "text",
         "image",
@@ -8969,7 +9144,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "qwen/qwen4-max",
@@ -8989,7 +9164,7 @@
       "context": 1000000,
       "maxOutput": 131072,
       "created": 1794795526,
-      "quality": 43,
+      "quality": 39,
       "inputs": [
         "text",
         "image",
@@ -8998,7 +9173,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "rekaai/reka-edge",
@@ -9155,7 +9330,7 @@
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1793766031,
-      "quality": 35,
+      "quality": 32,
       "inputs": [
         "text",
         "image"
@@ -9163,7 +9338,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "tencent/hy4-flash",
@@ -9183,7 +9358,7 @@
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1794838706,
-      "quality": 24,
+      "quality": 22,
       "inputs": [
         "text",
         "image"
@@ -9191,7 +9366,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -9211,14 +9386,14 @@
       "context": 524288,
       "maxOutput": 131072,
       "created": 1795562304,
-      "quality": 24,
+      "quality": 23,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "upstage/solar-pro-4-contributor",
@@ -9265,14 +9440,14 @@
       "context": 524288,
       "maxOutput": 131072,
       "created": 1786371636,
-      "quality": 14,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "writer/palmyra-x5",
@@ -9464,7 +9639,7 @@
       "context": 500000,
       "maxOutput": 450000,
       "created": 1786548957,
-      "quality": 31,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -9473,7 +9648,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "x-ai/grok-4.6:batch",
@@ -9493,7 +9668,7 @@
       "context": 500000,
       "maxOutput": 450000,
       "created": 1786548957,
-      "quality": 31,
+      "quality": null,
       "inputs": [
         "text",
         "image",
@@ -9502,7 +9677,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "x-ai/grok-4.7",
@@ -9522,7 +9697,7 @@
       "context": 500000,
       "maxOutput": 450000,
       "created": 1790007541,
-      "quality": 35,
+      "quality": 34,
       "inputs": [
         "text",
         "image",
@@ -9531,7 +9706,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "x-ai/grok-4.7:batch",
@@ -9551,7 +9726,7 @@
       "context": 500000,
       "maxOutput": 450000,
       "created": 1790007541,
-      "quality": 35,
+      "quality": 34,
       "inputs": [
         "text",
         "image",
@@ -9560,34 +9735,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
-      "id": "z-ai/glm-4.5",
-      "slug": "glm-4-5",
-      "name": "GLM 4.5",
-      "creator": "zhipu",
-      "canonical": "z-ai/glm-4.5",
-      "billing": "Standard",
-      "variant": false,
-      "input": 0.6,
-      "output": 2.2,
-      "read": 0.11,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 131072,
-      "maxOutput": 98304,
-      "created": 1753471347,
-      "quality": null,
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-4.5-air",
@@ -9610,34 +9758,6 @@
       "quality": null,
       "inputs": [
         "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
-      "id": "z-ai/glm-4.5v",
-      "slug": "glm-4-5v",
-      "name": "GLM 4.5V",
-      "creator": "zhipu",
-      "canonical": "z-ai/glm-4.5v",
-      "billing": "Standard",
-      "variant": false,
-      "input": 0.6,
-      "output": 1.8,
-      "read": 0.11,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 65536,
-      "maxOutput": 16384,
-      "created": 1754922288,
-      "quality": null,
-      "inputs": [
-        "text",
-        "image"
       ],
       "outputs": [
         "text"
@@ -9708,9 +9828,9 @@
       "canonical": "z-ai/glm-4.7-20251222",
       "billing": "Standard",
       "variant": false,
-      "input": 0.6,
-      "output": 2.2,
-      "read": 0.11,
+      "input": 0.4,
+      "output": 1.75,
+      "read": 0.08,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -9725,7 +9845,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-4.7-flash",
@@ -9762,15 +9882,15 @@
       "canonical": "z-ai/glm-5-20260211",
       "billing": "Standard",
       "variant": false,
-      "input": 1,
-      "output": 3.2,
-      "read": 0.2,
+      "input": 0.6,
+      "output": 1.92,
+      "read": 0.12,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 204800,
-      "maxOutput": 131072,
+      "maxOutput": 128000,
       "created": 1770829182,
       "quality": null,
       "inputs": [
@@ -9779,34 +9899,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
-      "id": "z-ai/glm-5-turbo",
-      "slug": "glm-5-turbo",
-      "name": "GLM 5 Turbo",
-      "creator": "zhipu",
-      "canonical": "z-ai/glm-5-turbo-20260315",
-      "billing": "Standard",
-      "variant": false,
-      "input": 1.2,
-      "output": 4,
-      "read": 0.24,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 202752,
-      "maxOutput": 131072,
-      "created": 1773583573,
-      "quality": null,
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-5.1",
@@ -9816,15 +9909,15 @@
       "canonical": "z-ai/glm-5.1-20260406",
       "billing": "Standard",
       "variant": false,
-      "input": 1.4,
-      "output": 4.4,
-      "read": 0.26,
+      "input": 0.94,
+      "output": 2.95,
+      "read": 0.17014,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 204800,
-      "maxOutput": 131072,
+      "maxOutput": 65535,
       "created": 1775578025,
       "quality": null,
       "inputs": [
@@ -9833,7 +9926,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-5.1:tee",
@@ -9907,14 +10000,14 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1787086655,
-      "quality": 32,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-5.3-flash",
@@ -9934,7 +10027,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1787752741,
-      "quality": 28,
+      "quality": 26,
       "inputs": [
         "text",
         "image",
@@ -9943,7 +10036,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-5.3-flash:batch",
@@ -9963,7 +10056,7 @@
       "context": 1048576,
       "maxOutput": 943717,
       "created": 1787752741,
-      "quality": 28,
+      "quality": 26,
       "inputs": [
         "text",
         "image",
@@ -9972,7 +10065,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-5.3-flash:tee",
@@ -9992,7 +10085,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1787752741,
-      "quality": 28,
+      "quality": 26,
       "inputs": [
         "text",
         "image",
@@ -10001,7 +10094,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-5.3-flashx",
@@ -10106,14 +10199,14 @@
       "context": 1048576,
       "maxOutput": 943717,
       "created": 1787086655,
-      "quality": 32,
+      "quality": null,
       "inputs": [
         "text"
       ],
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-5.4",
@@ -10133,7 +10226,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1796186836,
-      "quality": 42,
+      "quality": 37,
       "inputs": [
         "text",
         "image",
@@ -10142,7 +10235,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "z-ai/glm-5v-turbo",
@@ -10259,6 +10352,21 @@
       "id": "google/gemini-2.5-pro",
       "slug": "gemini-2-5-pro",
       "name": "Gemini 2.5 Pro"
+    },
+    {
+      "id": "z-ai/glm-4.5",
+      "slug": "glm-4-5",
+      "name": "GLM 4.5"
+    },
+    {
+      "id": "z-ai/glm-4.5v",
+      "slug": "glm-4-5v",
+      "name": "GLM 4.5V"
+    },
+    {
+      "id": "z-ai/glm-5-turbo",
+      "slug": "glm-5-turbo",
+      "name": "GLM 5 Turbo"
     },
     {
       "id": "openai/gpt-3.5-turbo",
