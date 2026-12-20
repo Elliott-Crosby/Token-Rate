@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T11:15:42.600Z",
+  "checkedAt": "2026-12-20T11:25:15.207Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -10,9 +10,9 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Standard",
       "variant": false,
-      "input": 0.78,
-      "output": 2.34,
-      "read": 0.02574,
+      "input": 1,
+      "output": 3,
+      "read": 0.03,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -27,7 +27,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-20T11:25:15.207Z"
     },
     {
       "id": "amazon/ergo-1.0:batch",
@@ -1875,15 +1875,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261017",
       "billing": "Standard",
       "variant": true,
-      "input": 0.1,
-      "output": 0.4,
-      "read": 0.002,
+      "input": 0.098,
+      "output": 0.294,
+      "read": 0.00294,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 393216,
       "created": 1792225624,
       "quality": 31,
       "inputs": [
@@ -1893,7 +1893,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-20T11:25:15.207Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -1959,15 +1959,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Standard",
       "variant": true,
-      "input": 0.15,
+      "input": 0.034,
       "output": 0.6,
-      "read": 0.003,
+      "read": 0.0165,
       "write": null,
       "write1h": null,
-      "tiered": true,
+      "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 943718,
       "created": 1797250980,
       "quality": 38,
       "inputs": [
@@ -1977,7 +1977,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-20T11:25:15.207Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -3406,14 +3406,14 @@
       "billing": "Standard",
       "variant": false,
       "input": 0.08,
-      "output": 0.16,
-      "read": null,
+      "output": 0.45,
+      "read": 0.04,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "created": 1741756359,
       "quality": null,
       "inputs": [
@@ -3423,7 +3423,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-20T11:25:15.207Z"
     },
     {
       "id": "google/gemma-3-4b-it",
