@@ -1,0 +1,64 @@
+{
+  "slug": "mistral-5-flash-route-costs",
+  "category": "providers",
+  "publishedAt": "2026-12-21",
+  "kind": "guide",
+  "readTime": "2 min read",
+  "title": "Mistral 5 Flash route costs on Mistral via OpenRouter",
+  "description": "Compare the catalog estimate with a specific inference route for the same model.",
+  "comparison": {
+    "caption": "Base USD rates per million tokens and total USD for 10,000 requests, observed 2026-12-21 UTC.",
+    "columns": [
+      "Listing",
+      "Input",
+      "Output",
+      "8,000 in / 200 out",
+      "1,000 in / 2,000 out"
+    ],
+    "rows": [
+      [
+        "OpenRouter listing",
+        "$0.084",
+        "$0.24",
+        "$7.20",
+        "$5.64"
+      ],
+      [
+        "Mistral via OpenRouter",
+        "$0.105",
+        "$0.30",
+        "$9.00",
+        "$7.05"
+      ]
+    ]
+  },
+  "faq": [],
+  "sources": [
+    {
+      "label": "OpenRouter model catalog",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "label": "OpenRouter endpoint pricing",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What the estimate buys",
+      "body": "The [Mistral 5 Flash](/models/mistral-5-flash) catalog quote is a starting point. The mistral/zdr endpoint runs the same listing through OpenRouter. A direct account has its own contract. Check the provider tag on a completed request before attributing the bill to this endpoint."
+    },
+    {
+      "heading": "Document extraction",
+      "body": "With 8,000 input and 200 output tokens per call, 10,000 calls cost $7.20 for OpenRouter listing and $9.00 for Mistral via OpenRouter. OpenRouter listing costs $1.80 less. Extra retries or fees above that amount erase the advantage. Removing 1,000 repeated input tokens per request would save $0.84 for OpenRouter listing. Try removing repeated boilerplate first and compare the extracted fields on the same documents."
+    },
+    {
+      "heading": "Long replies and revisions",
+      "body": "With 1,000 input and 2,000 output tokens per call, 10,000 calls cost $5.64 for OpenRouter listing and $7.05 for Mistral via OpenRouter. OpenRouter listing costs $1.41 less. For a long-answer task, include any extra calls to finish truncated responses. Reducing each response by 500 tokens would save $1.20 for OpenRouter listing. Check that shorter replies still meet the acceptance criteria."
+    },
+    {
+      "heading": "When the result changes",
+      "body": "Changing the input-to-output ratio alone cannot reverse the order at these base prices. Use [the request calculator](/tools/token-to-usd) with observed counts. Include billed reasoning in output and price any cache reads, writes and tools separately. Divide the resulting bill by the number of acceptable responses."
+    }
+  ]
+}
