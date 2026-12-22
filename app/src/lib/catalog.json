@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T13:52:29.815Z",
+  "checkedAt": "2026-12-22T13:13:38.064Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -37,8 +37,8 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Batch",
       "variant": true,
-      "input": 0.5,
-      "output": 1.5,
+      "input": 0.403,
+      "output": 1.225,
       "read": 0.015,
       "write": null,
       "write1h": null,
@@ -54,7 +54,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -980,6 +980,35 @@
       "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
+      "id": "anthropic/claude-opus-5.6",
+      "slug": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "creator": "anthropic",
+      "canonical": "anthropic/claude-opus-5.6-20261221",
+      "billing": "Standard",
+      "variant": false,
+      "input": 4,
+      "output": 20,
+      "read": 0.2,
+      "write": 5,
+      "write1h": 8,
+      "tiered": false,
+      "request": null,
+      "context": 1000000,
+      "maxOutput": 128000,
+      "created": 1797877359,
+      "quality": 65,
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-22T13:13:38.064Z"
+    },
+    {
       "id": "anthropic/claude-sonnet-4.5",
       "slug": "claude-sonnet-4-5",
       "name": "Claude Sonnet 4.5",
@@ -1181,6 +1210,35 @@
         "text"
       ],
       "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "slug": "claude-sonnet-5-6",
+      "name": "Claude Sonnet 5.6",
+      "creator": "anthropic",
+      "canonical": "anthropic/claude-sonnet-5.6-20261221",
+      "billing": "Standard",
+      "variant": false,
+      "input": 2,
+      "output": 10,
+      "read": 0.1,
+      "write": 2.5,
+      "write1h": 4,
+      "tiered": false,
+      "request": null,
+      "context": 1000000,
+      "maxOutput": 128000,
+      "created": 1797877358,
+      "quality": 59,
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "baidu/ernie-5.5-flash-preview",
@@ -1960,8 +2018,8 @@
       "billing": "Standard",
       "variant": true,
       "input": 0.034,
-      "output": 0.6,
-      "read": 0.0165,
+      "output": 0.46,
+      "read": 0.009,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -1977,7 +2035,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-20T11:25:15.207Z"
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -1988,7 +2046,7 @@
       "billing": "Batch",
       "variant": true,
       "input": 0.045,
-      "output": 0.196,
+      "output": 0.194,
       "read": 0.002,
       "write": null,
       "write1h": null,
@@ -2005,7 +2063,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -3433,15 +3491,15 @@
       "canonical": "google/gemma-3-4b-it",
       "billing": "Standard",
       "variant": false,
-      "input": 0.05,
-      "output": 0.1,
-      "read": null,
+      "input": 0.04,
+      "output": 0.05,
+      "read": 0.02,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "created": 1741905510,
       "quality": null,
       "inputs": [
@@ -3451,7 +3509,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -4026,7 +4084,7 @@
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 524288,
+      "maxOutput": 943718,
       "created": 1796311489,
       "quality": 43,
       "inputs": [
@@ -4037,7 +4095,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "mistralai/codestral-2508",
@@ -4858,6 +4916,35 @@
         "text"
       ],
       "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "slug": "kimi-k3-1-pro-tee",
+      "name": "Kimi K3.1 Pro (TEE)",
+      "creator": "moonshot",
+      "canonical": "moonshotai/kimi-k3.1-pro-20261023",
+      "billing": "Standard",
+      "variant": true,
+      "input": 4,
+      "output": 20,
+      "read": 0.4,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 943718,
+      "created": 1792778188,
+      "quality": 43,
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "nousresearch/hermes-4-405b",
@@ -7282,6 +7369,33 @@
       "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
+      "id": "openai/gpt-6.2-cyber",
+      "slug": "gpt-6-2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "creator": "openai",
+      "canonical": "openai/gpt-6.2-cyber-20261221",
+      "billing": "Standard",
+      "variant": false,
+      "input": 40,
+      "output": 200,
+      "read": 2,
+      "write": 50,
+      "write1h": null,
+      "tiered": true,
+      "request": null,
+      "context": 1050000,
+      "maxOutput": 128000,
+      "created": 1797888342,
+      "quality": null,
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-22T13:13:38.064Z"
+    },
+    {
       "id": "openai/gpt-6.2-sol",
       "slug": "gpt-6-2-sol",
       "name": "GPT-6.2 Sol",
@@ -7552,9 +7666,9 @@
       "canonical": "openai/gpt-oss-120b",
       "billing": "Standard",
       "variant": false,
-      "input": 0.037,
-      "output": 0.17,
-      "read": 0.0185,
+      "input": 0.09,
+      "output": 0.36,
+      "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -7569,7 +7683,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "openai/gpt-oss-120b:batch",
@@ -8608,9 +8722,9 @@
       "canonical": "qwen/qwen3.6-35b-a3b-20260415",
       "billing": "Standard",
       "variant": false,
-      "input": 0.117,
-      "output": 0.878,
-      "read": 0.105,
+      "input": 0.12,
+      "output": 0.9,
+      "read": 0.108,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -8627,7 +8741,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "qwen/qwen3.6-flash",
@@ -10017,9 +10131,9 @@
       "canonical": "z-ai/glm-5.3-flash-20260826",
       "billing": "Standard",
       "variant": false,
-      "input": 0.042,
-      "output": 0.184,
-      "read": 0.041,
+      "input": 0.11,
+      "output": 0.6,
+      "read": 0.02,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -10036,7 +10150,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
       "id": "z-ai/glm-5.3-flash:batch",
