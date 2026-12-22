@@ -1,8 +1,11 @@
 import { readFileSync, readdirSync, writeFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import assert from 'node:assert/strict'
+import { writeIndexNowManifest } from './_lib/indexnow-manifest.mjs'
+import catalog from '../src/lib/catalog.json' with { type: 'json' }
 
 const root = 'out'
+writeIndexNowManifest(root, catalog)
 const manifest = JSON.parse(readFileSync('.next/routes-manifest.json', 'utf8'))
 const redirects = new Map()
 for (const rule of manifest.redirects.filter(rule => !rule.internal)) {

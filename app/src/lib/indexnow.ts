@@ -1,71 +1,35 @@
-import { ALL_MODELS, PROVIDERS } from '@/lib/models'
-import { ALL_COMPARISONS } from '@/lib/comparisons'
-import { articlePath, getAllBlogPosts, getComparisonArticles } from '@/lib/blog'
-import { CATEGORIES } from '@/lib/categories'
-
-const BASE = 'https://tokenrate.dev'
-const INDEXNOW_HOST = 'tokenrate.dev'
-const KEY_FILENAME = 'tokenrate-indexnow-key.txt'
-
-function allUrls(): string[] {
-  const staticUrls = [
-    BASE,
-    `${BASE}/models`,
-    `${BASE}/compare`,
-    `${BASE}/providers`,
-    `${BASE}/blog`,
-    `${BASE}/about`,
-    `${BASE}/tools/words-to-tokens`,
-    `${BASE}/tools/token-to-usd`,
-    `${BASE}/tools/api-cost-estimator`,
-    `${BASE}/tools/compare-prices`,
-  ]
-  const modelUrls = ALL_MODELS.map((m) => `${BASE}/models/${m.slug}`)
-  const compareUrls = ALL_COMPARISONS.map((c) => `${BASE}/compare/${c.slug}`)
-  const providerUrls = PROVIDERS.map((p) => `${BASE}/providers/${p.slug}`)
-  const categoryUrls = CATEGORIES.map((c) => `${BASE}/blog/${c.slug}`)
-  const articleUrls = [...getAllBlogPosts(), ...getComparisonArticles()].map(post => BASE + articlePath(post))
-  return [...staticUrls, ...modelUrls, ...compareUrls, ...providerUrls, ...categoryUrls, ...articleUrls]
-}
+import sitemap from '@/app/sitemap'
+import { INDEXNOW_BATCH_LIMIT, INDEXNOW_SITE, sendIndexNow, validateIndexNowUrls } from './indexnow-client.mjs'
 
 export async function submitIndexNow(req: Request, secret?: string, key?: string) {
-  if (!secret) {
-    return Response.json({ error: 'INDEXNOW_PING_SECRET not configured' }, { status: 500 })
-  }
-  const auth = req.headers.get('authorization') ?? ''
-  if (auth !== `Bearer ${secret}`) {
+  if (!secret || !key) return Response.json({ error: 'IndexNow is not configured' }, { status: 500 })
+  if (req.headers.get('authorization') !== `Bearer ${secret}`) {
     return Response.json({ error: 'Unauthorized' }, { status: 401 })
   }
 
-  if (!key) {
-    return Response.json({ error: 'INDEXNOW_KEY not configured' }, { status: 500 })
+  let urls: string[]
+  try {
+    const body = await req.json()
+    urls = validateIndexNowUrls(body?.urls)
+  } catch {
+    return Response.json({ error: `Send JSON { "urls": [...] } with 1–${INDEXNOW_BATCH_LIMIT} changed canonical URLs.` }, { status: 400 })
   }
 
-  const urls = allUrls()
-
-  const body = {
-    host: INDEXNOW_HOST,
-    key,
-    keyLocation: `${BASE}/${KEY_FILENAME}`,
-    urlList: urls,
+  try {
+    const result = await sendIndexNow(key, urls)
+    const headers: Record<string, string> = { 'Cache-Control': 'no-store' }
+    if (result.status === 429) headers['Retry-After'] = String(result.retryAfter ?? 21600)
+    return Response.json(result, { status: result.ok ? 200 : result.status === 429 ? 429 : 502, headers })
+  } catch {
+    return Response.json({ error: 'IndexNow temporarily unavailable', ok: false }, { status: 502 })
   }
-
-  const res = await fetch('https://api.indexnow.org/IndexNow', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify(body),
-  })
-
-  return Response.json(
-    { status: res.status, urlCount: urls.length, ok: res.ok },
-    { status: res.ok ? 200 : 502 }
-  )
 }
 
 export function indexNowInfo() {
   return Response.json({
-    description: 'POST with Authorization: Bearer <INDEXNOW_PING_SECRET> to submit all known URLs to IndexNow.',
-    keyFile: `${BASE}/${KEY_FILENAME}`,
-    urlCount: allUrls().length,
+    description: 'POST JSON { "urls": [...] } with Authorization: Bearer <INDEXNOW_PING_SECRET> to submit changed canonical URLs. Automated indexing runs after successful deployments.',
+    keyFile: `${INDEXNOW_SITE}/tokenrate-indexnow-key.txt`,
+    urlCount: sitemap().length,
+    batchLimit: INDEXNOW_BATCH_LIMIT,
   })
 }

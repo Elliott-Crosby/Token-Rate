@@ -27,6 +27,12 @@ Run these commands from `app` on Node 22. The normal build consumes the checked-
 
 The authoritative DNS is Cloudflare (`grannbo.ns.cloudflare.com`, `troy.ns.cloudflare.com`). The apex is a Worker custom domain and proxied `www` points to the apex. A Cloudflare redirect rule permanently redirects `www` to the HTTPS apex and retains the request path and query. The Search Console TXT record is retained. The original Porkbun DNS records remain available for rollback (apex `216.198.79.1`, `www` CNAME `cname.vercel-dns.com`, and the Google verification TXT). The original nameservers were `curitiba.ns.porkbun.com`, `fortaleza.ns.porkbun.com`, `maceio.ns.porkbun.com`, and `salvador.ns.porkbun.com`.
 
+## IndexNow automation
+
+After each successful Cloudflare deployment, **Notify IndexNow** checks the published sitemap and content manifest, submits at most ten newly added, changed or removed canonical URLs, and checkpoints the queue on the `codex/indexnow-state` branch. Its three-hour schedule retries pending submissions even when there is no new deployment. HTTP 200 and 202 acknowledge the submitted batch. Rate limits reduce batch size, honor `Retry-After`, and preserve all pending URLs for later retries. Routine price observation timestamps and unchanged daily chart samples are excluded from content fingerprints. The public key is served at its standard key-named URL and the existing `/tokenrate-indexnow-key.txt` URL.
+
+The authenticated `/api/indexnow` endpoint accepts POST JSON containing a `urls` array of up to ten changed `https://tokenrate.dev` URLs. It returns the upstream status, including HTTP 429 and `Retry-After`. Use the automated GitHub workflow for routine submissions; manual POSTs should be used for specific changed URLs only. The workflow does not require the Worker bearer secret because the IndexNow ownership key is publicly verified.
+
 ## Publisher review before activation
 
 The prior layout loaded AdSense and Google Analytics on every page. Ads and optional analytics now wait for consent. No ad network is selected by default. Only the guide placement is eligible. The advertising page links to the existing contact address. No rankings, sales, affiliate or sponsorship logic is connected.

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { indexNowKeyUrl } from '../src/lib/indexnow-client.mjs'
 import { readFileSync } from 'node:fs'
 import { setTimeout as delay } from 'node:timers/promises'
 
@@ -65,7 +66,9 @@ await run([...images].map(path => async () => {
   assert.equal(buffer.readUInt32BE(16), 1200, path)
   assert.equal(buffer.readUInt32BE(20), 630, path)
 }))
-for (const file of ['sitemap.xml', 'robots.txt', 'pricing.csv', 'tokenrate-indexnow-key.txt']) {
+const key = readFileSync('out/tokenrate-indexnow-key.txt', 'utf8').trim()
+const keyFile = new URL(indexNowKeyUrl(key)).pathname.slice(1)
+for (const file of ['sitemap.xml', 'robots.txt', 'pricing.csv', 'tokenrate-indexnow-key.txt', keyFile, 'indexnow-manifest.json']) {
   const response = await get('/' + file)
   assert.equal(response.status, 200, file)
   if (file === 'pricing.csv') assert.match(response.headers.get('content-disposition'), /attachment/)

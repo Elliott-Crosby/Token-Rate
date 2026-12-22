@@ -11,7 +11,7 @@ export default function RateHistory({ model }: { model: ModelData }) {
   const start = Date.parse(points[0]?.at)
   const span = Date.parse(points.at(-1)?.at ?? '') - start
   const max = Math.max(...points.flatMap(p => [p.input, p.output]))
-  return <section className="site-section">
+  return <section className="site-section" data-indexnow-observation="true">
     <div className="site-heading"><h2>Price history</h2><Link className="site-action text-sm" href="/changes">All price changes →</Link></div>
     <p className="site-meta">OpenRouter · USD per million tokens · UTC · <span className="site-in">● Input</span> · <span className="site-out">■ Output</span></p>
     {points.length < 2 ? <p className="history-empty">{points.length ? 'Waiting for a second observation' : 'Waiting for a first observation'}</p> : <>
