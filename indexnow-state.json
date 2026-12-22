@@ -276,14 +276,14 @@
     "https://tokenrate.dev/blog/fundamentals/what-are-ai-tokens": "2f256ac2d318bb9c61f1d3471fc66f426fd6d6c700ddfc121b2011d49fae343e",
     "https://tokenrate.dev/blog/fundamentals/how-many-tokens-in-1000-words": "c4538a7d2415f5a35bad7aa042f1d9ca5f20f040058bfe3c5e607a3313a34d10",
     "https://tokenrate.dev/blog/fundamentals/how-ai-api-pricing-works": "0c38237e6dd3b33650666190f51ba8c31a03eacecb4ece9376436f60b9746ccc",
-    "https://tokenrate.dev/blog/comparisons/text-workload-price-report": "f0ce2228d0dcd22512ad6413a907fdf2fed952823c7a36e7958874a4486c5b33"
+    "https://tokenrate.dev/blog/comparisons/text-workload-price-report": "f0ce2228d0dcd22512ad6413a907fdf2fed952823c7a36e7958874a4486c5b33",
+    "https://tokenrate.dev/": "9a763dac939aafc42b4811df207a5ba78ffa2b637b43c90d337651bf204e591b",
+    "https://tokenrate.dev/blog": "355cdc63227663aaa9f1eb6561822ee61672a1d6325b1b8cc86795fbd8c6f6c8",
+    "https://tokenrate.dev/blog/comparisons": "e7980c91cba5d6369b9fa580509bca745b3be282df821ac985318d761abd7461",
+    "https://tokenrate.dev/changes": "359df5b2aa0284d2fe7ddc4c8f26d0e9d353641799b27f4f7482a0f5484c03da",
+    "https://tokenrate.dev/compare": "2451c3b6faefa247c7fee7be7d1335ca296f2e3efe30e7c33f76540dc050e257"
   },
   "pending": {
-    "https://tokenrate.dev/": {
-      "hash": "9a763dac939aafc42b4811df207a5ba78ffa2b637b43c90d337651bf204e591b",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
     "https://tokenrate.dev/models": {
       "hash": "59b0d71b7e3ff17c39f7ad60524a0fd1f16eeea5a1efc50a4693d81b4bcda977",
       "priority": 0,
@@ -311,21 +311,6 @@
     },
     "https://tokenrate.dev/tools/compare-prices": {
       "hash": "953d54c6c4d67730a3f0ed6532809d845eebae36b2756ad275d6092ce466202d",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/changes": {
-      "hash": "359df5b2aa0284d2fe7ddc4c8f26d0e9d353641799b27f4f7482a0f5484c03da",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/blog": {
-      "hash": "355cdc63227663aaa9f1eb6561822ee61672a1d6325b1b8cc86795fbd8c6f6c8",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/compare": {
-      "hash": "2451c3b6faefa247c7fee7be7d1335ca296f2e3efe30e7c33f76540dc050e257",
       "priority": 0,
       "queuedAt": 1797967206687
     },
@@ -443,20 +428,15 @@
       "hash": "52377f731c2766e86dcfdce25e05025dfc9bb4c3b8dc0e1a4eaecde11a522220",
       "priority": 0,
       "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/blog/comparisons": {
-      "hash": "e7980c91cba5d6369b9fa580509bca745b3be282df821ac985318d761abd7461",
-      "priority": 0,
-      "queuedAt": 1797967206687
     }
   },
-  "batchSize": 5,
+  "batchSize": 6,
   "failures": 0,
-  "nextAttemptAt": 1797988963562,
+  "nextAttemptAt": 1797970965304,
   "lastAttempt": {
-    "at": "2026-12-22T19:20:06.687Z",
+    "at": "2026-12-22T19:22:45.304Z",
     "status": 200,
-    "urlCount": 1,
+    "urlCount": 5,
     "ok": true
   }
 }
