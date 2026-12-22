@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T13:13:38.064Z",
+  "checkedAt": "2026-12-22T19:06:18.875Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -37,8 +37,8 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Batch",
       "variant": true,
-      "input": 0.403,
-      "output": 1.225,
+      "input": 0.47,
+      "output": 1.467,
       "read": 0.015,
       "write": null,
       "write1h": null,
@@ -54,7 +54,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-22T13:13:38.064Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -1009,6 +1009,35 @@
       "updatedAt": "2026-12-22T13:13:38.064Z"
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "slug": "claude-opus-5-6-batch",
+      "name": "Claude Opus 5.6 (batch)",
+      "creator": "anthropic",
+      "canonical": "anthropic/claude-opus-5.6-20261221",
+      "billing": "Batch",
+      "variant": true,
+      "input": 2,
+      "output": 10,
+      "read": 0.1,
+      "write": 2.5,
+      "write1h": 4,
+      "tiered": false,
+      "request": null,
+      "context": 1000000,
+      "maxOutput": 128000,
+      "created": 1797877359,
+      "quality": 65,
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-22T19:06:18.875Z"
+    },
+    {
       "id": "anthropic/claude-sonnet-4.5",
       "slug": "claude-sonnet-4-5",
       "name": "Claude Sonnet 4.5",
@@ -1239,6 +1268,35 @@
         "text"
       ],
       "updatedAt": "2026-12-22T13:13:38.064Z"
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "slug": "claude-sonnet-5-6-batch",
+      "name": "Claude Sonnet 5.6 (batch)",
+      "creator": "anthropic",
+      "canonical": "anthropic/claude-sonnet-5.6-20261221",
+      "billing": "Batch",
+      "variant": true,
+      "input": 1,
+      "output": 5,
+      "read": 0.05,
+      "write": 1.25,
+      "write1h": 2,
+      "tiered": false,
+      "request": null,
+      "context": 1000000,
+      "maxOutput": 128000,
+      "created": 1797877358,
+      "quality": 59,
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "baidu/ernie-5.5-flash-preview",
@@ -1851,8 +1909,8 @@
       "canonical": "deepseek/deepseek-v4-pro-20260423",
       "billing": "Standard",
       "variant": false,
-      "input": 0.888188,
-      "output": 1.5082,
+      "input": 0.7843,
+      "output": 1.5734,
       "read": 0.2,
       "write": null,
       "write1h": null,
@@ -1868,7 +1926,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -2017,15 +2075,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Standard",
       "variant": true,
-      "input": 0.034,
-      "output": 0.46,
-      "read": 0.009,
+      "input": 0.15,
+      "output": 0.6,
+      "read": 0.003,
       "write": null,
       "write1h": null,
-      "tiered": false,
+      "tiered": true,
       "request": null,
       "context": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 393216,
       "created": 1797250980,
       "quality": 38,
       "inputs": [
@@ -2035,7 +2093,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-22T13:13:38.064Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -2046,7 +2104,7 @@
       "billing": "Batch",
       "variant": true,
       "input": 0.045,
-      "output": 0.194,
+      "output": 0.147,
       "read": 0.002,
       "write": null,
       "write1h": null,
@@ -2063,7 +2121,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-22T13:13:38.064Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -3464,14 +3522,14 @@
       "billing": "Standard",
       "variant": false,
       "input": 0.08,
-      "output": 0.16,
-      "read": null,
+      "output": 0.45,
+      "read": 0.04,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "created": 1741756359,
       "quality": null,
       "inputs": [
@@ -3481,7 +3539,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -3519,9 +3577,9 @@
       "canonical": "google/gemma-4-26b-a4b-it-20260403",
       "billing": "Standard",
       "variant": false,
-      "input": 0.075,
-      "output": 0.225,
-      "read": 0.0375,
+      "input": 0.06375,
+      "output": 0.19125,
+      "read": 0.031875,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3538,7 +3596,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
@@ -4047,9 +4105,9 @@
       "canonical": "minimax/minimax-m3.1-flash-20261019",
       "billing": "Standard",
       "variant": false,
-      "input": 0.15,
-      "output": 0.6,
-      "read": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "read": 0.0075,
       "write": null,
       "write1h": null,
       "tiered": true,
@@ -4066,7 +4124,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "minimax/minimax-m4",
@@ -4945,60 +5003,6 @@
         "text"
       ],
       "updatedAt": "2026-12-22T13:13:38.064Z"
-    },
-    {
-      "id": "nousresearch/hermes-4-405b",
-      "slug": "hermes-4-405b",
-      "name": "Hermes 4 405B",
-      "creator": "nous",
-      "canonical": "nousresearch/hermes-4-405b",
-      "billing": "Standard",
-      "variant": false,
-      "input": 1,
-      "output": 3,
-      "read": 0.2,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 131072,
-      "maxOutput": 117964,
-      "created": 1756235463,
-      "quality": null,
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "slug": "nemotron-3-nano-30b-a3b",
-      "name": "Nemotron 3 Nano 30B A3B",
-      "creator": "nvidia",
-      "canonical": "nvidia/nemotron-3-nano-30b-a3b",
-      "billing": "Standard",
-      "variant": false,
-      "input": 0.06,
-      "output": 0.24,
-      "read": 0.012,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 262144,
-      "maxOutput": 235929,
-      "created": 1765731275,
-      "quality": null,
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
@@ -9014,7 +9018,7 @@
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 65536,
+      "maxOutput": 235929,
       "created": 1786722910,
       "quality": null,
       "inputs": [
@@ -9025,7 +9029,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "qwen/qwen3.8-flash",
@@ -10023,15 +10027,15 @@
       "canonical": "z-ai/glm-5.1-20260406",
       "billing": "Standard",
       "variant": false,
-      "input": 0.966,
-      "output": 3.036,
-      "read": 0.1794,
+      "input": 1.25,
+      "output": 4,
+      "read": 0.2,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 204800,
-      "maxOutput": 128000,
+      "maxOutput": 65535,
       "created": 1775578025,
       "quality": null,
       "inputs": [
@@ -10040,7 +10044,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-22T19:06:18.875Z"
     },
     {
       "id": "z-ai/glm-5.1:tee",
@@ -10540,6 +10544,11 @@
       "name": "Grok 3 Mini"
     },
     {
+      "id": "nousresearch/hermes-4-405b",
+      "slug": "hermes-4-405b",
+      "name": "Hermes 4 405B"
+    },
+    {
       "id": "meta-llama/llama-3.1-405b-instruct",
       "slug": "llama-3-1-405b",
       "name": "Llama 3.1 405B"
@@ -10573,6 +10582,11 @@
       "id": "mistralai/mistral-small",
       "slug": "mistral-small",
       "name": "Mistral Small"
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-30b-a3b",
+      "slug": "nemotron-3-nano-30b-a3b",
+      "name": "Nemotron 3 Nano 30B A3B"
     },
     {
       "id": "openai/o1",

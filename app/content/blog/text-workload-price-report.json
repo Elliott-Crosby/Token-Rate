@@ -4,7 +4,7 @@
   "kind": "guide",
   "publishedAt": "2026-12-18",
   "title": "Text API cost report for extraction and long answers",
-  "description": "Compare base token charges across 245 OpenRouter listings for two workloads with the same request count.",
+  "description": "Compare base token charges across 243 OpenRouter listings for two workloads with the same request count.",
   "readTime": "2 min read",
   "sources": [
     {
