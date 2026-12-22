@@ -12,10 +12,10 @@ export default function Privacy() {
         <p>Calculations run in your browser. TokenRate does not send pasted prompt text to a model or analytics service. Your theme preference is saved in local storage. Clear site data to remove it.</p>
       </section>
       <section className="site-section"><h2>Hosting and messages</h2>
-        <p>Our host <a href="https://vercel.com/legal/privacy-policy">Vercel</a> processes requests, including IP addresses and browser information, to deliver and protect the site. When you contact us, your email, subject and message are shared with our form or email service to handle your request. Please keep sensitive information out of messages.</p>
+        <p>Our host <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> processes requests, including IP addresses and browser information, to deliver and protect the site. When you contact us, your email, subject and message are shared with our form or email service to handle your request. Please keep sensitive information out of messages.</p>
       </section>
       <section className="site-section"><h2>Optional analytics and advertising</h2>
-        <p>Optional tracking and ad scripts are off by default. With consent, Vercel Analytics, Google Analytics and PostHog can receive page visits, device information and calculator events including token counts and amounts. Analytics may use cookies or other identifiers.</p>
+        <p>Optional tracking and ad scripts are off by default. With consent, Google Analytics and PostHog can receive page visits, device information and calculator events including token counts and amounts. Analytics may use cookies or other identifiers.</p>
         <p>If enabled after approval and consent, Google AdSense or Carbon Ads may process device information, IP addresses and page context to serve and measure ads. Google and its partners may use cookies for personalized ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>, <a href="https://myadcenter.google.com/">Google ad settings</a> and <a href="https://www.buysellads.com/privacy">BuySellAds privacy</a>.</p>
       </section>
       <section className="site-section"><h2>Your choices</h2>

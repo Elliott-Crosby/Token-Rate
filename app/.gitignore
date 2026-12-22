@@ -16,6 +16,10 @@
 # next.js
 /.next/
 /out/
+/.wrangler/
+/.cloudflare-build.log
+/.cloudflare-deploy.log
+/.dev.vars*
 
 # production
 /build

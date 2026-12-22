@@ -40,3 +40,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...posts.map(p => entry(`/blog/${p.category}/${p.slug}`, p.updatedAt ?? p.publishedAt)),
   ]
 }
+export const dynamic = 'force-static'

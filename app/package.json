@@ -4,18 +4,19 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/build-blog-catalog.mjs && next dev",
-    "build": "node scripts/build-blog-catalog.mjs && next build",
-    "vercel-build": "node scripts/build-blog-catalog.mjs && next build",
+    "build": "node scripts/build-blog-catalog.mjs && next build && node scripts/prepare-cloudflare.mjs",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev",
     "build:models": "node scripts/build-models.mjs",
     "build:blog-catalog": "node scripts/build-blog-catalog.mjs",
-    "start": "next start",
+    "start": "wrangler dev",
     "lint": "eslint",
     "test": "node --test tests/*.test.mjs",
     "check:site": "node scripts/check-site.mjs",
+    "check:cloudflare": "node scripts/check-cloudflare.mjs",
     "approve:draft": "node scripts/approve-draft.mjs"
   },
   "dependencies": {
-    "@vercel/analytics": "^2.0.1",
     "next": "16.2.6",
     "posthog-js": "^1.376.3",
     "react": "19.2.4",
@@ -29,6 +30,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.176.0"
   }
 }

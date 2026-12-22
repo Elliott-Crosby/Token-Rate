@@ -48,3 +48,4 @@ export default function robots(): MetadataRoute.Robots {
     host: 'https://tokenrate.dev',
   }
 }
+export const dynamic = 'force-static'

@@ -2,7 +2,6 @@
 
 import { useEffect, useSyncExternalStore } from 'react'
 import Script from 'next/script'
-import { Analytics } from '@vercel/analytics/next'
 import dynamic from 'next/dynamic'
 const PostHogInit = dynamic(() => import('./PostHogInit'), { ssr: false })
 
@@ -36,7 +35,6 @@ export default function OptionalServices() {
   }, [])
   if (!allowed) return null
   return <>
-    <Analytics />
     <PostHogInit />
     <Script src="https://www.googletagmanager.com/gtag/js?id=G-ZNFQWB6MV1" />
     <Script id="ga-init">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZNFQWB6MV1');`}</Script>

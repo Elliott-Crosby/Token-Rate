@@ -35,6 +35,8 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: __dirname,
   },
+  output: 'export',
+  images: { unoptimized: true },
   // The dynamically-generated OG/Twitter images read bundled Geist fonts and the
   // logo mark from disk at render time (see src/lib/og.tsx). Next's file tracer
   // can't follow reads built from `process.cwd()`, so include them explicitly for

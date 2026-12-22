@@ -1,0 +1,67 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+
+const base = process.argv[2]
+assert.ok(base, 'Usage: node scripts/check-cloudflare.mjs https://<deployment>')
+const canonical = 'https://tokenrate.dev'
+const sitemap = readFileSync('out/sitemap.xml', 'utf8')
+const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(([, url]) => url)
+const checks = []
+const images = new Set()
+
+async function get(path, options) {
+  return fetch(new URL(path, base), { redirect: 'manual', signal: AbortSignal.timeout(30000), ...options })
+}
+
+for (const url of urls) {
+  const path = new URL(url).pathname
+  checks.push(async () => {
+    const response = await get(path)
+    assert.equal(response.status, 200, path)
+    const html = await response.text()
+    assert.ok(html.includes(`rel="canonical" href="${url}"`), `${path} canonical`)
+    assert.ok(html.includes('<title>') && html.includes('name="description"'), `${path} metadata`)
+    for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)) JSON.parse(json)
+    for (const [, image] of html.matchAll(/(?:property="og:image"|name="twitter:image") content="([^"]+)"/g)) {
+      if (image.startsWith(canonical)) images.add(new URL(image).pathname)
+    }
+  })
+}
+
+for (const line of readFileSync('out/_redirects', 'utf8').trim().split('\n')) {
+  const [source, destination] = line.split(' ')
+  if (source.includes('*')) continue
+  checks.push(async () => {
+    const response = await get(source)
+    assert.equal(response.status, 308, source)
+    assert.equal(new URL(response.headers.get('location'), base).pathname, destination, source)
+  })
+}
+
+async function run(tasks) {
+  for (let i = 0; i < tasks.length; i += 12) await Promise.all(tasks.slice(i, i + 12).map(check => check()))
+}
+
+await run(checks)
+assert.ok(images.size > 1, 'Expected per-route social images')
+await run([...images].map(path => async () => {
+  const response = await get(path)
+  assert.equal(response.status, 200, path)
+  assert.equal(response.headers.get('content-type'), 'image/png', path)
+  const buffer = Buffer.from(await response.arrayBuffer())
+  assert.equal(buffer.subarray(0, 8).toString('hex'), '89504e470d0a1a0a', path)
+  assert.equal(buffer.readUInt32BE(16), 1200, path)
+  assert.equal(buffer.readUInt32BE(20), 630, path)
+}))
+for (const file of ['sitemap.xml', 'robots.txt', 'pricing.csv', 'tokenrate-indexnow-key.txt']) {
+  const response = await get('/' + file)
+  assert.equal(response.status, 200, file)
+  if (file === 'pricing.csv') assert.match(response.headers.get('content-disposition'), /attachment/)
+  assert.deepEqual(Buffer.from(await response.arrayBuffer()), readFileSync('out/' + file), file)
+}
+const indexNow = await get('/api/indexnow')
+assert.equal(indexNow.status, 200)
+assert.ok((await indexNow.json()).urlCount >= urls.length)
+assert.equal((await get('/api/indexnow', { method: 'POST' })).status, 401)
+assert.equal((await get('/this-path-does-not-exist')).status, 404)
+console.log(`${urls.length} canonical URLs, ${checks.length - urls.length} redirects, ${images.size} social images, CSV, robots, sitemap, IndexNow and 404 passed`)

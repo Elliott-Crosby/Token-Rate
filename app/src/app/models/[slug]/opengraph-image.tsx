@@ -1,3 +1,5 @@
+export const dynamic = 'force-static'
+export { generateStaticParams } from './page'
 import { renderOGCard, OG_SIZE, OG_CONTENT_TYPE } from '@/lib/og'
 import { getModelBySlug } from '@/lib/models'
 
