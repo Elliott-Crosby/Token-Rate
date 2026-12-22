@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
+import { setTimeout as delay } from 'node:timers/promises'
 
 const base = process.argv[2]
 assert.ok(base, 'Usage: node scripts/check-cloudflare.mjs https://<deployment>')
@@ -12,6 +13,17 @@ const images = new Set()
 async function get(path, options) {
   return fetch(new URL(path, base), { redirect: 'manual', signal: AbortSignal.timeout(30000), ...options })
 }
+
+// The deployment API can finish before the asset version reaches this edge.
+// Wait for the exact sitemap produced by this build before auditing its URLs.
+let publishedSitemap
+for (let attempt = 0; attempt < 20; attempt++) {
+  const response = await get('/sitemap.xml', { cache: 'no-store' })
+  publishedSitemap = response.ok ? await response.text() : ''
+  if (publishedSitemap === sitemap) break
+  await delay(3000)
+}
+assert.equal(publishedSitemap, sitemap, 'The deployed sitemap has not reached the edge')
 
 for (const url of urls) {
   const path = new URL(url).pathname
@@ -64,4 +76,15 @@ assert.equal(indexNow.status, 200)
 assert.ok((await indexNow.json()).urlCount >= urls.length)
 assert.equal((await get('/api/indexnow', { method: 'POST' })).status, 401)
 assert.equal((await get('/this-path-does-not-exist')).status, 404)
+const trailing = await get('/tools/')
+assert.equal(trailing.status, 308)
+assert.equal(new URL(trailing.headers.get('location'), base).pathname, '/tools')
+if (new URL(base).origin === canonical) {
+  const www = await get('https://www.tokenrate.dev/tools?ref=check')
+  assert.equal(www.status, 308)
+  assert.equal(www.headers.get('location'), canonical + '/tools?ref=check')
+  const http = await get('http://tokenrate.dev/tools')
+  assert.ok([301, 308].includes(http.status))
+  assert.equal(http.headers.get('location'), canonical + '/tools')
+}
 console.log(`${urls.length} canonical URLs, ${checks.length - urls.length} redirects, ${images.size} social images, CSV, robots, sitemap, IndexNow and 404 passed`)
