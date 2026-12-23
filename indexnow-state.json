@@ -30,16 +30,16 @@
     "https://tokenrate.dev/models/claude-fable-5-1": "288ec6bef486c8b33dfbcc8c1798907e037c7dd30eedf86ced8523a69b63fae2",
     "https://tokenrate.dev/models/claude-fable-5-2": "6b1c7025ab3dd8e93ee8baec1f308b93ae2844d5d3f1113a57396a6fbdbaec98",
     "https://tokenrate.dev/models/claude-haiku-4-5": "0bca3f5ce3569fe4c57a6440da416e0e9d4d33c5a58fb9f41cc2408a524db59c",
-    "https://tokenrate.dev/models/claude-haiku-5-5": "57d122438e9e3c0eb370608dea39e0ec818209cdb6c371bf5d9a4d78a7fa8d0f",
-    "https://tokenrate.dev/models/claude-mythos-5": "63e26b0e8ff6872fde8ba35654fcdcf915d8fdc8060befafef8c4ca38dbf3397",
-    "https://tokenrate.dev/models/claude-mythos-5-1": "c06809135f12fec96a2a637919b1890e09199191851e9f5b79f78253ca7bc484",
-    "https://tokenrate.dev/models/claude-mythos-5-2": "678936ab4313153309e00402800b1b662010f32d2810909d2afe773d880727a0",
-    "https://tokenrate.dev/models/claude-opus-4-1": "8199800185d8f2bb2ac26af6dbe7e783ea92ec70a1917c43fdea18a2a220081c",
-    "https://tokenrate.dev/models/claude-opus-4-5": "b143ed184a818d5cefb463041757ab821cbbe8f4b74f9f6af698eae58e1447ba",
-    "https://tokenrate.dev/models/claude-opus-4-6": "53c9fbd63ba54605ab005f68a1d4cb752b3b558dbdaccba6d481f2d2a1b263c3",
-    "https://tokenrate.dev/models/claude-opus-4-7": "dbde2594efb3d4d6e2027ea6876bf7a741031357bed5bc90350e0471e63ec1d6",
-    "https://tokenrate.dev/models/claude-opus-4-8": "09f294f1097adeb8c2e69f28b391cf149d8f61274ecd2917a43cdd22754cfacb",
-    "https://tokenrate.dev/models/claude-opus-5": "79348e7a34711578e73046dc7925266f0409c1ed221827c308df8b1947c64f69",
+    "https://tokenrate.dev/models/claude-haiku-5-5": "7f55fed1b0ccc8c7e9b585339fca378bbfc25b14526b3e1af9b8cef9cbdca797",
+    "https://tokenrate.dev/models/claude-mythos-5": "fb50d960e4f625f42eb30f4ff935ba285b504c672bbbb2e9643bd3ee308d45e1",
+    "https://tokenrate.dev/models/claude-mythos-5-1": "cf4299d1e321896ad94a9bc5e0348d7895f9c617e064555a37f458edbecd8177",
+    "https://tokenrate.dev/models/claude-mythos-5-2": "f1d7b8014f3750e50830b243d508301a2e2eb400c62598cb6080c8d79a34fa73",
+    "https://tokenrate.dev/models/claude-opus-4-1": "9914ee7078f3b5db9433e7ae559e60104df7b6e9160dfb4efbb80552b34a7c2e",
+    "https://tokenrate.dev/models/claude-opus-4-5": "f209fea8163dee8d6a479f5fb205229888a792261cc6de3456d125aa53f5de3e",
+    "https://tokenrate.dev/models/claude-opus-4-6": "30cb8d13bddd59bb69760245213f5e3cb8ab17417a803dfdbc3de0d6fb99c17e",
+    "https://tokenrate.dev/models/claude-opus-4-7": "0625fd35029a783a1644c42db1a13c39027076f04b27656cdf79298c55a42371",
+    "https://tokenrate.dev/models/claude-opus-4-8": "44cfac316630304e0ea3fe51dbb2b25ebc5d73b32c26a96548686bd543b12e40",
+    "https://tokenrate.dev/models/claude-opus-5": "645bad73a6f1c7d8011cec74f3ff1d2677a4738b3892a3fa1dd191ec97ca6613",
     "https://tokenrate.dev/models/claude-opus-5-5": "5e793784f15e7243d35026c003d0c48877e8eb4e30d0f3b745c196648a68be6f",
     "https://tokenrate.dev/models/claude-sonnet-4-5": "cdc2167c94293a884f30d7e3a57de2541001f90744d11ce8a09896a9bd2d59dd",
     "https://tokenrate.dev/models/claude-sonnet-4-6": "50cb3ebcc2bf51a2c25c492b4f2ea3dda2e40944beb532a54abedd49033e12d0",
@@ -335,56 +335,6 @@
     },
     "https://tokenrate.dev/models/nova-pro": {
       "hash": "f3da8057f5d8c7becad8af0b68a0549254559be823c7c59c44068997b2c862bf",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-haiku-5-5": {
-      "hash": "7f55fed1b0ccc8c7e9b585339fca378bbfc25b14526b3e1af9b8cef9cbdca797",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-mythos-5": {
-      "hash": "fb50d960e4f625f42eb30f4ff935ba285b504c672bbbb2e9643bd3ee308d45e1",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-mythos-5-1": {
-      "hash": "cf4299d1e321896ad94a9bc5e0348d7895f9c617e064555a37f458edbecd8177",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-mythos-5-2": {
-      "hash": "f1d7b8014f3750e50830b243d508301a2e2eb400c62598cb6080c8d79a34fa73",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-opus-4-1": {
-      "hash": "9914ee7078f3b5db9433e7ae559e60104df7b6e9160dfb4efbb80552b34a7c2e",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-opus-4-5": {
-      "hash": "f209fea8163dee8d6a479f5fb205229888a792261cc6de3456d125aa53f5de3e",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-opus-4-6": {
-      "hash": "30cb8d13bddd59bb69760245213f5e3cb8ab17417a803dfdbc3de0d6fb99c17e",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-opus-4-7": {
-      "hash": "0625fd35029a783a1644c42db1a13c39027076f04b27656cdf79298c55a42371",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-opus-4-8": {
-      "hash": "44cfac316630304e0ea3fe51dbb2b25ebc5d73b32c26a96548686bd543b12e40",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-opus-5": {
-      "hash": "645bad73a6f1c7d8011cec74f3ff1d2677a4738b3892a3fa1dd191ec97ca6613",
       "priority": 1,
       "queuedAt": 1798030631801
     },
@@ -1411,9 +1361,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798080590113,
+  "nextAttemptAt": 1798062592162,
   "lastAttempt": {
-    "at": "2026-12-23T17:56:26.012Z",
+    "at": "2026-12-23T20:49:52.162Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
