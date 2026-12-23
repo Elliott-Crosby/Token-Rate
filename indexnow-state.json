@@ -26,10 +26,10 @@
     "https://tokenrate.dev/models/nova-lite": "c14de028c0f3998a272bcc7854733a5f73d00e2722c6fa0027adedc281fe7a3d",
     "https://tokenrate.dev/models/nova-micro": "a5a9c011a9ce95e919ec35e1f9ef067ffa9059816fd365526166335c5da62398",
     "https://tokenrate.dev/models/nova-pro": "0be86a48c6fefd99126216e53c75cdb6a154a4ee38ae75bf4ac5c1deedbd4d6a",
-    "https://tokenrate.dev/models/claude-fable-5": "295d5060198525d5b159e2baf90433aaaf696b361a9c10f094f79b4c3c5f4a53",
-    "https://tokenrate.dev/models/claude-fable-5-1": "d381fd89d45ebef06c9185389db507b57fc4e783859670f3dbda8f817bb2ff09",
-    "https://tokenrate.dev/models/claude-fable-5-2": "0eb6727f1ca1d8f8a4e3dcfeb3f0bde53e91607adb145629a6c332858888a0c9",
-    "https://tokenrate.dev/models/claude-haiku-4-5": "ee44a31c6fd8f1e9929841f2101eb8da41bfbbde0aee39c9d1a460d98d173ce4",
+    "https://tokenrate.dev/models/claude-fable-5": "03f42fcc8c89191a707380258ec738bdcb592fbe4254e6448a0df73379e7b841",
+    "https://tokenrate.dev/models/claude-fable-5-1": "288ec6bef486c8b33dfbcc8c1798907e037c7dd30eedf86ced8523a69b63fae2",
+    "https://tokenrate.dev/models/claude-fable-5-2": "6b1c7025ab3dd8e93ee8baec1f308b93ae2844d5d3f1113a57396a6fbdbaec98",
+    "https://tokenrate.dev/models/claude-haiku-4-5": "0bca3f5ce3569fe4c57a6440da416e0e9d4d33c5a58fb9f41cc2408a524db59c",
     "https://tokenrate.dev/models/claude-haiku-5-5": "57d122438e9e3c0eb370608dea39e0ec818209cdb6c371bf5d9a4d78a7fa8d0f",
     "https://tokenrate.dev/models/claude-mythos-5": "63e26b0e8ff6872fde8ba35654fcdcf915d8fdc8060befafef8c4ca38dbf3397",
     "https://tokenrate.dev/models/claude-mythos-5-1": "c06809135f12fec96a2a637919b1890e09199191851e9f5b79f78253ca7bc484",
@@ -237,9 +237,9 @@
     "https://tokenrate.dev/compare/deepseek-v3-vs-gpt-4o": "5d1a9a3ef22a925454af305d9908dded08fa73232e736d1a2d9a46cfffc331e7",
     "https://tokenrate.dev/compare/open-source-vs-proprietary-llms": "af8ed3c65bbb98182348cb77d1b1f4d78554b43c3e7e5fd68aa0f8017b423355",
     "https://tokenrate.dev/compare/reasoning-models-compared": "de0ec03e055aa3e6e21ede8e84e559eb9b0b4d0a07d7b2fc8be90bd61f032679",
-    "https://tokenrate.dev/compare/long-context-models-compared": "4d01ea89dc7a1604042abcb98af0430addad60421871298e608b012c8f163320",
+    "https://tokenrate.dev/compare/long-context-models-compared": "f7c0b838ff4f11cb9e45929c00768e90ca68f4436b75d5463ea2d9014ec0636d",
     "https://tokenrate.dev/compare/claude-opus-5-vs-fable-5": "68e02b769cf475d6ccf227b939f8e578bf39196ae3234a8ffc7c549863dec54d",
-    "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": "ef827cb31e436e1f5c9f3db2ffb7bd3d411bad684fb2c541a5bdd06af77094b7",
+    "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": "31a37472b74179d0702ec0e5f46cc522fcfab55c20c4872144714ec37d2ff900",
     "https://tokenrate.dev/compare/claude-opus-5-vs-kimi-k3": "1c75860679a4f72c44480519576fa0176764b9200e1d7a3e21ce657a0df90698",
     "https://tokenrate.dev/compare/claude-opus-5-vs-gemini-3-1-pro": "462d849a6175a54bc3597c621772badfbb768ff51855b3d42a12eaae2ca76726",
     "https://tokenrate.dev/compare/claude-opus-5-vs-opus-4-8": "1602f8d786df1cc113f9f5205e77d21ef3a577a8b517dcb319f679d25db7ad34",
@@ -276,14 +276,14 @@
     "https://tokenrate.dev/blog/fundamentals/what-are-ai-tokens": "2f256ac2d318bb9c61f1d3471fc66f426fd6d6c700ddfc121b2011d49fae343e",
     "https://tokenrate.dev/blog/fundamentals/how-many-tokens-in-1000-words": "c4538a7d2415f5a35bad7aa042f1d9ca5f20f040058bfe3c5e607a3313a34d10",
     "https://tokenrate.dev/blog/fundamentals/how-ai-api-pricing-works": "0c38237e6dd3b33650666190f51ba8c31a03eacecb4ece9376436f60b9746ccc",
-    "https://tokenrate.dev/blog/comparisons/text-workload-price-report": "f0ce2228d0dcd22512ad6413a907fdf2fed952823c7a36e7958874a4486c5b33",
+    "https://tokenrate.dev/blog/comparisons/text-workload-price-report": "8571730a1688bdf968e8ad85a142319aa7b2a1d4d3259cdb3adf007c7b53493d",
     "https://tokenrate.dev/": "d5212e6928192345c890b270a27b2d7347dcf2e2f9f5bd685ff9671bb2b0ff5e",
     "https://tokenrate.dev/blog": "355cdc63227663aaa9f1eb6561822ee61672a1d6325b1b8cc86795fbd8c6f6c8",
     "https://tokenrate.dev/blog/comparisons": "e7980c91cba5d6369b9fa580509bca745b3be282df821ac985318d761abd7461",
-    "https://tokenrate.dev/changes": "359df5b2aa0284d2fe7ddc4c8f26d0e9d353641799b27f4f7482a0f5484c03da",
+    "https://tokenrate.dev/changes": "0c2e083a9d241ca87f761d0c37235a84ad28ece2410a6ca86ef6b078edc8ba89",
     "https://tokenrate.dev/compare": "2451c3b6faefa247c7fee7be7d1335ca296f2e3efe30e7c33f76540dc050e257",
-    "https://tokenrate.dev/compare/cheapest-ai-models": "52377f731c2766e86dcfdce25e05025dfc9bb4c3b8dc0e1a4eaecde11a522220",
-    "https://tokenrate.dev/models": "59b0d71b7e3ff17c39f7ad60524a0fd1f16eeea5a1efc50a4693d81b4bcda977",
+    "https://tokenrate.dev/compare/cheapest-ai-models": "33a0561724777c09d758e4a87669ff7ae8985a333d4d47f9113262bfd58a4eb7",
+    "https://tokenrate.dev/models": "c7c6b2a1662c765ffdeab824f17e521a74a542af943d2df6f66cdd19dfbe4dbc",
     "https://tokenrate.dev/models/claude-opus-5-6": "b157eca08b757dd43bbff20e00c2db78135fee22b71b3d4d02b6e2ea967cb395",
     "https://tokenrate.dev/models/claude-sonnet-5-6": "3833a5ae6964e134442cc3b47af01ff042b80d1e919a4ccb78579b391d079904",
     "https://tokenrate.dev/models/deepseek-v4-pro": "c0526e46c6d10871d2eaf903adc122410f24e6226db186531f68756c7e5c4493",
@@ -335,26 +335,6 @@
     },
     "https://tokenrate.dev/models/nova-pro": {
       "hash": "f3da8057f5d8c7becad8af0b68a0549254559be823c7c59c44068997b2c862bf",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-fable-5": {
-      "hash": "03f42fcc8c89191a707380258ec738bdcb592fbe4254e6448a0df73379e7b841",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-fable-5-1": {
-      "hash": "288ec6bef486c8b33dfbcc8c1798907e037c7dd30eedf86ced8523a69b63fae2",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-fable-5-2": {
-      "hash": "6b1c7025ab3dd8e93ee8baec1f308b93ae2844d5d3f1113a57396a6fbdbaec98",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/claude-haiku-4-5": {
-      "hash": "0bca3f5ce3569fe4c57a6440da416e0e9d4d33c5a58fb9f41cc2408a524db59c",
       "priority": 1,
       "queuedAt": 1798030631801
     },
@@ -1363,36 +1343,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/compare/long-context-models-compared": {
-      "hash": "f7c0b838ff4f11cb9e45929c00768e90ca68f4436b75d5463ea2d9014ec0636d",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": {
-      "hash": "31a37472b74179d0702ec0e5f46cc522fcfab55c20c4872144714ec37d2ff900",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/blog/comparisons/text-workload-price-report": {
-      "hash": "8571730a1688bdf968e8ad85a142319aa7b2a1d4d3259cdb3adf007c7b53493d",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/changes": {
-      "hash": "0c2e083a9d241ca87f761d0c37235a84ad28ece2410a6ca86ef6b078edc8ba89",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/compare/cheapest-ai-models": {
-      "hash": "33a0561724777c09d758e4a87669ff7ae8985a333d4d47f9113262bfd58a4eb7",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models": {
-      "hash": "c7c6b2a1662c765ffdeab824f17e521a74a542af943d2df6f66cdd19dfbe4dbc",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/claude-opus-5-6": {
       "hash": "27aa45d372398f4b9a7d213e4eb5965e179a41556b9b03f6a8b7928c447cae28",
       "priority": 1,
@@ -1461,11 +1411,11 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798070184033,
+  "nextAttemptAt": 1798052186012,
   "lastAttempt": {
-    "at": "2026-12-23T14:38:51.432Z",
+    "at": "2026-12-23T17:56:26.012Z",
     "status": 200,
-    "urlCount": 9,
+    "urlCount": 10,
     "ok": true
   }
 }
