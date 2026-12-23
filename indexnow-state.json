@@ -294,7 +294,15 @@
     "https://tokenrate.dev/models/glm-5-3-flash": "c914385b5efc7c81f508a2cd98578b1c3691f529b690e1c4dd54a3525ed4e5ec",
     "https://tokenrate.dev/models/gpt-6-2-cyber": "368d53c3ba6ecb1f6e5e8cc8ba6588fb7a9840fb5610180ae3d53450a193efb4",
     "https://tokenrate.dev/models/gpt-oss-120b": "50b2df2656955d73b613cf86f460b4ab278062d38021347942c6d369b73c4387",
-    "https://tokenrate.dev/models/minimax-m3-1-flash": "4d1e24017c9b669500db53c6cd1f8827f3ae7c30f1489d510a8d979516bbf112"
+    "https://tokenrate.dev/models/minimax-m3-1-flash": "4d1e24017c9b669500db53c6cd1f8827f3ae7c30f1489d510a8d979516bbf112",
+    "https://tokenrate.dev/models/minimax-m4": "f9bd1cbeb09a76bd986f7d1654b3e90466d6264af88c63371ae753373f2b1b05",
+    "https://tokenrate.dev/models/qwen3-6-35b-a3b": "bf02c82b45c32417a4662bb8cbe0aea8e99729532dda5d12fa19ab830f08e100",
+    "https://tokenrate.dev/providers": "b9bbb3de0418bef72d545f3df760a72cfcc6dc70537219f526a88a2254005fd3",
+    "https://tokenrate.dev/providers/amazon": "71d63c22ad1edf64d480b64ee7f515aa1548132d62673a4ec7aadb214c0273f9",
+    "https://tokenrate.dev/providers/anthropic": "f4424a1a0e6ce6911d7fe6b10d465bfdeef209efb89dfe9903aa92937f6e7fb3",
+    "https://tokenrate.dev/providers/deepseek": "d805b5250d232cb3d6aa9557e9395d971003038e9bc0864d66d0a7ef5e0c9eea",
+    "https://tokenrate.dev/providers/google": "dba09551239442bcec5ad24672dc27081839d16be705d8ae83090acfea29ab08",
+    "https://tokenrate.dev/providers/minimax": "ee261eff744c423479bfd3a97c9dcf688fece23533c1e222a04225a782a0add8"
   },
   "pending": {
     "https://tokenrate.dev/models/ergo-1-0": {
@@ -1437,11 +1445,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/providers": {
-      "hash": "b9bbb3de0418bef72d545f3df760a72cfcc6dc70537219f526a88a2254005fd3",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
     "https://tokenrate.dev/tools/words-to-tokens": {
       "hash": "a3ff7c8f908ae569204bfa783fc15f68c8b856e6bb70c9daf4c1365cbfd4fd1e",
       "priority": 0,
@@ -1462,33 +1465,13 @@
       "priority": 0,
       "queuedAt": 1797967206687
     },
-    "https://tokenrate.dev/providers/anthropic": {
-      "hash": "f4424a1a0e6ce6911d7fe6b10d465bfdeef209efb89dfe9903aa92937f6e7fb3",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
     "https://tokenrate.dev/providers/openai": {
       "hash": "4680a31999abd5e822449c6154222bb6e73748a2907911e3a0d40a86e8161bcb",
       "priority": 0,
       "queuedAt": 1797967206687
     },
-    "https://tokenrate.dev/providers/google": {
-      "hash": "dba09551239442bcec5ad24672dc27081839d16be705d8ae83090acfea29ab08",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/providers/deepseek": {
-      "hash": "d805b5250d232cb3d6aa9557e9395d971003038e9bc0864d66d0a7ef5e0c9eea",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
     "https://tokenrate.dev/providers/qwen": {
       "hash": "af466d1af59a9af150a130afa07a9e97b1f72a7ce8d7603d89f849a05374a2c0",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/providers/amazon": {
-      "hash": "71d63c22ad1edf64d480b64ee7f515aa1548132d62673a4ec7aadb214c0273f9",
       "priority": 0,
       "queuedAt": 1797967206687
     },
@@ -1501,30 +1484,15 @@
       "hash": "0a4d35ac2999965ee97f486c6112a67e5970f0f61e392734fd1b029804038cf6",
       "priority": 0,
       "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/providers/minimax": {
-      "hash": "ee261eff744c423479bfd3a97c9dcf688fece23533c1e222a04225a782a0add8",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/models/minimax-m4": {
-      "hash": "f9bd1cbeb09a76bd986f7d1654b3e90466d6264af88c63371ae753373f2b1b05",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/models/qwen3-6-35b-a3b": {
-      "hash": "bf02c82b45c32417a4662bb8cbe0aea8e99729532dda5d12fa19ab830f08e100",
-      "priority": 0,
-      "queuedAt": 1797967206687
     }
   },
-  "batchSize": 8,
+  "batchSize": 9,
   "failures": 0,
-  "nextAttemptAt": 1798052231801,
+  "nextAttemptAt": 1798034233743,
   "lastAttempt": {
-    "at": "2026-12-23T10:25:58.082Z",
+    "at": "2026-12-23T12:57:13.743Z",
     "status": 200,
-    "urlCount": 7,
+    "urlCount": 8,
     "ok": true
   }
 }
