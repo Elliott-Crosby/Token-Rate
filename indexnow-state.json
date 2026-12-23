@@ -277,7 +277,7 @@
     "https://tokenrate.dev/blog/fundamentals/how-many-tokens-in-1000-words": "c4538a7d2415f5a35bad7aa042f1d9ca5f20f040058bfe3c5e607a3313a34d10",
     "https://tokenrate.dev/blog/fundamentals/how-ai-api-pricing-works": "0c38237e6dd3b33650666190f51ba8c31a03eacecb4ece9376436f60b9746ccc",
     "https://tokenrate.dev/blog/comparisons/text-workload-price-report": "f0ce2228d0dcd22512ad6413a907fdf2fed952823c7a36e7958874a4486c5b33",
-    "https://tokenrate.dev/": "9a763dac939aafc42b4811df207a5ba78ffa2b637b43c90d337651bf204e591b",
+    "https://tokenrate.dev/": "d5212e6928192345c890b270a27b2d7347dcf2e2f9f5bd685ff9671bb2b0ff5e",
     "https://tokenrate.dev/blog": "355cdc63227663aaa9f1eb6561822ee61672a1d6325b1b8cc86795fbd8c6f6c8",
     "https://tokenrate.dev/blog/comparisons": "e7980c91cba5d6369b9fa580509bca745b3be282df821ac985318d761abd7461",
     "https://tokenrate.dev/changes": "359df5b2aa0284d2fe7ddc4c8f26d0e9d353641799b27f4f7482a0f5484c03da",
@@ -302,7 +302,15 @@
     "https://tokenrate.dev/providers/anthropic": "f4424a1a0e6ce6911d7fe6b10d465bfdeef209efb89dfe9903aa92937f6e7fb3",
     "https://tokenrate.dev/providers/deepseek": "d805b5250d232cb3d6aa9557e9395d971003038e9bc0864d66d0a7ef5e0c9eea",
     "https://tokenrate.dev/providers/google": "dba09551239442bcec5ad24672dc27081839d16be705d8ae83090acfea29ab08",
-    "https://tokenrate.dev/providers/minimax": "ee261eff744c423479bfd3a97c9dcf688fece23533c1e222a04225a782a0add8"
+    "https://tokenrate.dev/providers/minimax": "ee261eff744c423479bfd3a97c9dcf688fece23533c1e222a04225a782a0add8",
+    "https://tokenrate.dev/providers/moonshot": "0a4d35ac2999965ee97f486c6112a67e5970f0f61e392734fd1b029804038cf6",
+    "https://tokenrate.dev/providers/openai": "4680a31999abd5e822449c6154222bb6e73748a2907911e3a0d40a86e8161bcb",
+    "https://tokenrate.dev/providers/qwen": "af466d1af59a9af150a130afa07a9e97b1f72a7ce8d7603d89f849a05374a2c0",
+    "https://tokenrate.dev/providers/zhipu": "20dc0cf302bc0d57284375f4e70b20bf6264e015165a1857cf091e7bb373963b",
+    "https://tokenrate.dev/tools/api-cost-estimator": "8d0c1cdb76261b01ddf2a4563bd7ac9e10a40e9ef936ef8c675ce2bd32f391c1",
+    "https://tokenrate.dev/tools/compare-prices": "953d54c6c4d67730a3f0ed6532809d845eebae36b2756ad275d6092ce466202d",
+    "https://tokenrate.dev/tools/token-to-usd": "77a2de5fd837af895b461578e303f84abab581b5818c2652afad9951acd6d4f6",
+    "https://tokenrate.dev/tools/words-to-tokens": "a3ff7c8f908ae569204bfa783fc15f68c8b856e6bb70c9daf4c1365cbfd4fd1e"
   },
   "pending": {
     "https://tokenrate.dev/models/ergo-1-0": {
@@ -1370,11 +1378,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/": {
-      "hash": "d5212e6928192345c890b270a27b2d7347dcf2e2f9f5bd685ff9671bb2b0ff5e",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/changes": {
       "hash": "0c2e083a9d241ca87f761d0c37235a84ad28ece2410a6ca86ef6b078edc8ba89",
       "priority": 1,
@@ -1444,55 +1447,15 @@
       "hash": "2e4c89c628a811097488f6f4e0a86e1845a998b63af2aff6d69ae9aaa74c8b1e",
       "priority": 1,
       "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/tools/words-to-tokens": {
-      "hash": "a3ff7c8f908ae569204bfa783fc15f68c8b856e6bb70c9daf4c1365cbfd4fd1e",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/tools/token-to-usd": {
-      "hash": "77a2de5fd837af895b461578e303f84abab581b5818c2652afad9951acd6d4f6",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/tools/api-cost-estimator": {
-      "hash": "8d0c1cdb76261b01ddf2a4563bd7ac9e10a40e9ef936ef8c675ce2bd32f391c1",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/tools/compare-prices": {
-      "hash": "953d54c6c4d67730a3f0ed6532809d845eebae36b2756ad275d6092ce466202d",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/providers/openai": {
-      "hash": "4680a31999abd5e822449c6154222bb6e73748a2907911e3a0d40a86e8161bcb",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/providers/qwen": {
-      "hash": "af466d1af59a9af150a130afa07a9e97b1f72a7ce8d7603d89f849a05374a2c0",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/providers/zhipu": {
-      "hash": "20dc0cf302bc0d57284375f4e70b20bf6264e015165a1857cf091e7bb373963b",
-      "priority": 0,
-      "queuedAt": 1797967206687
-    },
-    "https://tokenrate.dev/providers/moonshot": {
-      "hash": "0a4d35ac2999965ee97f486c6112a67e5970f0f61e392734fd1b029804038cf6",
-      "priority": 0,
-      "queuedAt": 1797967206687
     }
   },
-  "batchSize": 9,
+  "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798058329153,
+  "nextAttemptAt": 1798040331432,
   "lastAttempt": {
-    "at": "2026-12-23T12:57:13.743Z",
+    "at": "2026-12-23T14:38:51.432Z",
     "status": 200,
-    "urlCount": 8,
+    "urlCount": 9,
     "ok": true
   }
 }
