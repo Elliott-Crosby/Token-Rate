@@ -33,7 +33,7 @@ export default function ModelsIndex() {
             <Link className={styles.compare} href="/tools/compare-prices">Compare prices <span aria-hidden="true">→</span></Link>
           </div>
         </div>
-        <p className="site-meta">OpenRouter base rates · {MODELS_UPDATED_AT} UTC · USD per million tokens · <Link className="site-action" href="/changes">Price changes</Link> · <a className="site-action" href="/pricing.csv" download>Direct rates CSV (Models.dev)</a></p>
+        <p className="site-meta">OpenRouter base rates · <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time> UTC · USD per million tokens · <Link className="site-action" href="/changes">Price changes</Link> · <a className="site-action" href="/pricing.csv" download>Direct rates CSV (Models.dev)</a></p>
         <ModelDirectory models={models} />
       </div>
     </>

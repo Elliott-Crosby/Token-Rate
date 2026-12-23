@@ -45,7 +45,7 @@ test('429 retains pending URLs and respects Retry-After, adaptive batch and late
 })
 
 test('observation-only timestamps and charts do not trigger duplicate indexing', () => {
-  const html = (rate, time) => `<title>Pricing</title><main><p>${rate}</p><time>${time}</time><section data-indexnow-observation="true"><p>observed ${time}</p></section></main>`
+  const html = (rate, time) => `<title>Pricing</title><main><p>${rate}</p><p>Checked <time dateTime="${time}">${time}</time> UTC</p><section data-indexnow-observation="true"><p>observed ${time}</p></section></main>`
   assert.equal(pageFingerprint(html('$1', 'yesterday')), pageFingerprint(html('$1', 'today')))
   assert.notEqual(pageFingerprint(html('$1', 'today')), pageFingerprint(html('$2', 'today')))
 })

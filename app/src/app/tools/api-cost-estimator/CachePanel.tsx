@@ -64,7 +64,7 @@ export default function CachePanel({ input, output, volume }: { input: number; o
       </dl>
       {delta != null ? <p>{formatMoney(Math.abs(delta))} {delta < 0 ? 'extra' : 'saved'} per month compared with uncached input on this route.</p>
         : write == null && <p>Confirm how misses are billed to estimate the total.</p>}
-      <p className="site-meta"><a className="site-action" href={r.source}>{r.channel === 'Direct' ? 'Models.dev estimate' : 'OpenRouter endpoint'}</a> · {r.checkedAt.slice(0,10)} UTC. Assumes an eligible prefix. Base token charges only, excluding storage, long-context adjustments and tools.</p>
+      <p className="site-meta"><a className="site-action" href={r.source}>{r.channel === 'Direct' ? 'Models.dev estimate' : 'OpenRouter endpoint'}</a> · <time dateTime={r.checkedAt}>{r.checkedAt.slice(0,10)}</time> UTC. Assumes an eligible prefix. Base token charges only, excluding storage, long-context adjustments and tools.</p>
     </>}
   </div>
 }

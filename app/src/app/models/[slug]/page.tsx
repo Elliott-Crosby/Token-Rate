@@ -48,7 +48,7 @@ export default async function ModelPage({ params }: Props) {
     ])} />
     <SitePage title={model.name + ' pricing'}
       action={<Link className="site-action" href="/tools/token-to-usd">Price a request →</Link>}
-      meta={<p className="site-meta">Created by <Link className="site-action" href={`/providers/${model.providerSlug}`}>{model.provider}</Link> · <a className="site-action" href={`https://openrouter.ai/${model.id}`}>OpenRouter</a> · {model.billing} · Checked {MODELS_UPDATED_AT} UTC</p>}>
+      meta={<p className="site-meta">Created by <Link className="site-action" href={`/providers/${model.providerSlug}`}>{model.provider}</Link> · <a className="site-action" href={`https://openrouter.ai/${model.id}`}>OpenRouter</a> · {model.billing} · Checked <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time> UTC</p>}>
       <div className="site-stack">
         <dl className="site-facts">
           <div><dt>Input / 1M tokens</dt><dd className="site-in">{usd.format(model.input)}</dd></div>
