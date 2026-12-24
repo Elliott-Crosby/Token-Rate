@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T12:54:31.794Z",
+  "checkedAt": "2026-12-24T12:58:58.099Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -37,8 +37,8 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Batch",
       "variant": true,
-      "input": 0.448,
-      "output": 1.357,
+      "input": 0.485,
+      "output": 1.466,
       "read": 0.015,
       "write": null,
       "write1h": null,
@@ -54,7 +54,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -1883,7 +1883,7 @@
       "variant": true,
       "input": 0.2156,
       "output": 0.6468,
-      "read": 0.00686,
+      "read": 0.0069,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -1899,7 +1899,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "deepseek/deepseek-v4-pro",
@@ -1909,8 +1909,8 @@
       "canonical": "deepseek/deepseek-v4-pro-20260423",
       "billing": "Standard",
       "variant": false,
-      "input": 0.888188,
-      "output": 1.5082,
+      "input": 0.89,
+      "output": 1.5016,
       "read": 0.2,
       "write": null,
       "write1h": null,
@@ -1926,7 +1926,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -1993,7 +1993,7 @@
       "variant": true,
       "input": 0.098,
       "output": 0.294,
-      "read": 0.00294,
+      "read": 0.0029,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -2009,7 +2009,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-20T11:25:15.207Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -2047,15 +2047,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261017",
       "billing": "Standard",
       "variant": true,
-      "input": 0.3,
-      "output": 1.2,
-      "read": 0.006,
+      "input": 0.21,
+      "output": 1.1,
+      "read": 0.0021,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 65536,
       "created": 1792225624,
       "quality": 31,
       "inputs": [
@@ -2065,7 +2065,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -2075,17 +2075,17 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Standard",
       "variant": true,
-      "input": 0.019,
-      "output": 0.13,
-      "read": 0.0006,
+      "input": 0.02,
+      "output": 0.1,
+      "read": 0.018,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 4096,
+      "maxOutput": 943718,
       "created": 1797250980,
-      "quality": 38,
+      "quality": 40,
       "inputs": [
         "text",
         "image"
@@ -2093,7 +2093,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -2103,8 +2103,8 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Batch",
       "variant": true,
-      "input": 0.025,
-      "output": 0.095,
+      "input": 0.032,
+      "output": 0.123,
       "read": 0.001,
       "write": null,
       "write1h": null,
@@ -2113,7 +2113,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1797250980,
-      "quality": 38,
+      "quality": 40,
       "inputs": [
         "text",
         "image"
@@ -2121,7 +2121,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -2131,17 +2131,17 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Standard",
       "variant": true,
-      "input": 0.55,
-      "output": 1.4,
-      "read": 0.077,
+      "input": 0.21,
+      "output": 1.1,
+      "read": 0.0021,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 65536,
       "created": 1797250980,
-      "quality": 38,
+      "quality": 40,
       "inputs": [
         "text",
         "image"
@@ -2149,7 +2149,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash:batch",
@@ -3143,7 +3143,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1794506460,
-      "quality": 50,
+      "quality": 51,
       "inputs": [
         "audio",
         "file",
@@ -3154,7 +3154,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "google/gemini-4-hydrogen:batch",
@@ -3174,7 +3174,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1794506460,
-      "quality": 50,
+      "quality": 51,
       "inputs": [
         "audio",
         "file",
@@ -3185,7 +3185,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "google/gemini-4-neon",
@@ -3830,15 +3830,15 @@
       "canonical": "meta-llama/llama-3.1-8b-instruct",
       "billing": "Standard",
       "variant": false,
-      "input": 0.05,
-      "output": 0.08,
-      "read": 0.025,
+      "input": 0.02,
+      "output": 0.04,
+      "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 131072,
-      "maxOutput": 117964,
+      "maxOutput": 16384,
       "created": 1721692800,
       "quality": null,
       "inputs": [
@@ -3847,7 +3847,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "meta-llama/llama-3.2-3b-instruct",
@@ -4398,7 +4398,7 @@
       "context": 1048576,
       "maxOutput": 262144,
       "created": 1797522689,
-      "quality": 33,
+      "quality": 34,
       "inputs": [
         "text",
         "image"
@@ -4406,7 +4406,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -8523,7 +8523,7 @@
       "canonical": "qwen/qwen3.5-35b-a3b-20260224",
       "billing": "Standard",
       "variant": false,
-      "input": 0.15,
+      "input": 0.14,
       "output": 1,
       "read": 0.05,
       "write": null,
@@ -8531,7 +8531,7 @@
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 81920,
       "created": 1772053822,
       "quality": null,
       "inputs": [
@@ -8542,7 +8542,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -9495,15 +9495,15 @@
       "canonical": "tencent/hy4-flash-20261116",
       "billing": "Standard",
       "variant": false,
-      "input": 0.07,
-      "output": 0.281,
-      "read": 0.003,
+      "input": 0.035,
+      "output": 0.1405,
+      "read": 0.0015,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 65536,
+      "maxOutput": 471859,
       "created": 1794838706,
       "quality": 22,
       "inputs": [
@@ -9513,7 +9513,35 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-24T12:58:58.099Z"
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "slug": "hy4-1-flash",
+      "name": "Hy4.1 flash",
+      "creator": "tencent",
+      "canonical": "tencent/hy4.1-flash-20261224",
+      "billing": "Standard",
+      "variant": false,
+      "input": 0.035,
+      "output": 0.1405,
+      "read": 0.0015,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 65536,
+      "created": 1798084902,
+      "quality": null,
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-24T12:58:58.099Z"
     },
     {
       "id": "upstage/solar-mini-4-5",
