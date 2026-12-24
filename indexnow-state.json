@@ -21,7 +21,7 @@
     "https://tokenrate.dev/providers/baidu": "1286553c47cedf07d9fafd6972bf2a67d5e26b0c08d6cf23d27da50262c5705d",
     "https://tokenrate.dev/providers/writer": "913775b94a0b716d7576f06b8ea94e05fa33340252d6380f6283b214e65e7227",
     "https://tokenrate.dev/providers/upstage": "50b98c8d7413df8ede9b5a6445da5a43cc012e798ee605113a7679590d699707",
-    "https://tokenrate.dev/models/ergo-1-0": "9fb4a2f453799f1d4f2f135b2479712d75d4e491b2329bdc07dd9ade657eb189",
+    "https://tokenrate.dev/models/ergo-1-0": "9695a2242fdc642c3ade7c7a3740b4392a918c69973c82baabd4098c44de88e1",
     "https://tokenrate.dev/models/nova-2-lite-v1": "42111fbcf02d4ae106af2ba001cdc369165783585208382854e553da712a091f",
     "https://tokenrate.dev/models/nova-lite": "c14de028c0f3998a272bcc7854733a5f73d00e2722c6fa0027adedc281fe7a3d",
     "https://tokenrate.dev/models/nova-micro": "a5a9c011a9ce95e919ec35e1f9ef067ffa9059816fd365526166335c5da62398",
@@ -45,21 +45,21 @@
     "https://tokenrate.dev/models/claude-sonnet-4-6": "d6db0225bede5dd92757156f94df093b8ebd0c1bbf7fe67547a4e0beb8866e1c",
     "https://tokenrate.dev/models/claude-sonnet-5": "c1e0434c6dd7d6afe7c27265cd2b2fee3eba4b125ad840a5e148c23d332a5ba9",
     "https://tokenrate.dev/models/claude-sonnet-5-5": "915f68d062da2f308f4cf2a4d7a817b2b434bd90cb825795794d61341e474f01",
-    "https://tokenrate.dev/models/ernie-light-dt-1-0-intl": "14d4c78df145c5e9638e0806035d2cd3ddda541e26cbc40fa6457a3433b2a966",
+    "https://tokenrate.dev/models/ernie-light-dt-1-0-intl": "acfb05ae4415fd3f7fc14ff28c36549c6634ed33e56c08e1f57df173eb5a6719",
     "https://tokenrate.dev/models/seed-2-1-turbo": "3f1a5219d279e4abf65fe9df1379add0f86c2327945e5442917ea5978ef2b214",
     "https://tokenrate.dev/models/seed-2-0-lite": "e76e240a93a1ff6b5b43aa40220ee9214f025622bb45fd854738c36de5f33561",
     "https://tokenrate.dev/models/seed-2-0-mini": "17463673fd5b7d7befc436ec7e8d60528bf7f9cd4a681d193f05cffe832f242b",
     "https://tokenrate.dev/models/ui-tars-1-5-7b": "39b404b15217c8194c757e9798eabceae38205ab94fcc04e4269472709e4efda",
     "https://tokenrate.dev/models/command-a": "6f4256c26927bca9ca12f4d0c1f6e6f2ab409bb8a517cd1c442ecc87acd3a0bb",
     "https://tokenrate.dev/models/command-a-plus": "32191e717b4a5167955b5902dbed4951f59e04521e0c6942de497a65a3c8e7f7",
-    "https://tokenrate.dev/models/deepseek-v3": "1cb6e18a9b68cedbdb6563aa403816711c034953c6c3ecd551e37d06479341d8",
+    "https://tokenrate.dev/models/deepseek-v3": "1b46e343c55f521411d8d84e75ee164c858b78682349cfc66da514a6fdc3ee64",
     "https://tokenrate.dev/models/deepseek-chat-v3-1": "67e5f5a12b55e088daad3b66ade57a39b8a1cc8b6e6ebdfd2e12ac8f09034803",
-    "https://tokenrate.dev/models/deepseek-v3-1-terminus": "75244d3e5f74d8b1efdbda4c7a5bafbeb5ab7999372b8365ceaff756d693ae00",
-    "https://tokenrate.dev/models/deepseek-v3-2": "e6d6a2eb1c28e010ec9be0ec00ab87e9b7ad1954709d77f74c8142a8b9d2e231",
-    "https://tokenrate.dev/models/deepseek-v4-flash": "08fc4779dec8b65a1450420d2b8d3d5a081d530f6c2f5b245a2d4af68aba8358",
-    "https://tokenrate.dev/models/deepseek-v4-1-flash": "c5ca9f8adcff4360b535091bb4952b80ef511510f552fd935e2eb36f96f0f347",
-    "https://tokenrate.dev/models/gemini-2-5-flash-image": "2264aad43b39f788ca43f4b8adbbd33db2d187de8cc9f35e22cbd142508b4b7f",
-    "https://tokenrate.dev/models/gemini-2-5-flash-lite": "6411d73c271eddd4771aa173e6f837868f2c1d77480ed79675682ffaca085c7c",
+    "https://tokenrate.dev/models/deepseek-v3-1-terminus": "c8e5bc37b1ae00bbdb3cd1ada7bf718c7277bea3c8027c460e1b0b7fce41512b",
+    "https://tokenrate.dev/models/deepseek-v3-2": "4c357b82dfd152da95df470ca5278d534350c44d86c2eae9da104b00d51c71f8",
+    "https://tokenrate.dev/models/deepseek-v4-flash": "92ec94d8edb2db89e744a003d1d24c9e56a338e2da658b387e91904403eaccb1",
+    "https://tokenrate.dev/models/deepseek-v4-1-flash": "138a4a3ca4893a2ef79543b4236eca2ce8c30dcf9f181469e6992ce5165b2edb",
+    "https://tokenrate.dev/models/gemini-2-5-flash-image": "c7db5b685ef358835829ab3cbf1d2fd3fe3502ebacc41b61eb1db93204d9cd8b",
+    "https://tokenrate.dev/models/gemini-2-5-flash-lite": "fd655653da64fe4ae62c20e667695d113fe59e7de1f3d84f0b317b0a1a20926f",
     "https://tokenrate.dev/models/gemini-3-pro-image": "96f81ee88d2bd12098e35abb8816c843724ac617be77a8fa056d0d75554e997c",
     "https://tokenrate.dev/models/gemini-3-1-flash-image": "e81de23c679bd41d7e7bc8b8d799fc8e3383294f48172fd2988c1d03a238c0b6",
     "https://tokenrate.dev/models/gemini-3-1-flash-lite": "06835ee7568d843983a47b38414895befabbbb7ec89a94ba99dca3db400a576a",
@@ -286,7 +286,7 @@
     "https://tokenrate.dev/models": "c7c6b2a1662c765ffdeab824f17e521a74a542af943d2df6f66cdd19dfbe4dbc",
     "https://tokenrate.dev/models/claude-opus-5-6": "27aa45d372398f4b9a7d213e4eb5965e179a41556b9b03f6a8b7928c447cae28",
     "https://tokenrate.dev/models/claude-sonnet-5-6": "d6f790de56f86c2c2f0cac21e7adacd97443ab50c01f74f99922b9844905af34",
-    "https://tokenrate.dev/models/deepseek-v4-pro": "c0526e46c6d10871d2eaf903adc122410f24e6226db186531f68756c7e5c4493",
+    "https://tokenrate.dev/models/deepseek-v4-pro": "75cf70dd07022dc43e05617ba5773651b81bba60863c27e1c9516f0fc2a0b09b",
     "https://tokenrate.dev/models/gemma-3-27b-it": "a729902689200cd41924c7715d236d818d3489f855c0e81d921c52ff214a1279",
     "https://tokenrate.dev/models/gemma-3-4b-it": "1b86067270c5f41c37b9b9815660df243facd94a8178ecaec2a878f9c2204cb4",
     "https://tokenrate.dev/models/gemma-4-26b-a4b-it": "aeef25cc540d420aeaebecfef4c05bcfff3d4268c2cb5827e0035b0f43d26f66",
@@ -313,11 +313,6 @@
     "https://tokenrate.dev/tools/words-to-tokens": "a3ff7c8f908ae569204bfa783fc15f68c8b856e6bb70c9daf4c1365cbfd4fd1e"
   },
   "pending": {
-    "https://tokenrate.dev/models/ergo-1-0": {
-      "hash": "9695a2242fdc642c3ade7c7a3740b4392a918c69973c82baabd4098c44de88e1",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/nova-2-lite-v1": {
       "hash": "06be09a83d8b334b25b3648b3ab9e4f80969d8a50e41154684dc0f72ac4c7b44",
       "priority": 1,
@@ -338,11 +333,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/models/ernie-light-dt-1-0-intl": {
-      "hash": "acfb05ae4415fd3f7fc14ff28c36549c6634ed33e56c08e1f57df173eb5a6719",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/seed-2-1-turbo": {
       "hash": "39397f86a6e505ca8a26fcd2d92582602683af26365192a1b2bdd03b2a7f8a93",
       "priority": 1,
@@ -360,41 +350,6 @@
     },
     "https://tokenrate.dev/models/ui-tars-1-5-7b": {
       "hash": "c7e0137d13ed553aff77701240486c63e30e63e08f9e0fe10d81c8a19d4297b0",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/deepseek-v3": {
-      "hash": "1b46e343c55f521411d8d84e75ee164c858b78682349cfc66da514a6fdc3ee64",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/deepseek-v3-1-terminus": {
-      "hash": "c8e5bc37b1ae00bbdb3cd1ada7bf718c7277bea3c8027c460e1b0b7fce41512b",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/deepseek-v3-2": {
-      "hash": "4c357b82dfd152da95df470ca5278d534350c44d86c2eae9da104b00d51c71f8",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/deepseek-v4-flash": {
-      "hash": "92ec94d8edb2db89e744a003d1d24c9e56a338e2da658b387e91904403eaccb1",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/deepseek-v4-1-flash": {
-      "hash": "138a4a3ca4893a2ef79543b4236eca2ce8c30dcf9f181469e6992ce5165b2edb",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gemini-2-5-flash-image": {
-      "hash": "c7db5b685ef358835829ab3cbf1d2fd3fe3502ebacc41b61eb1db93204d9cd8b",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gemini-2-5-flash-lite": {
-      "hash": "fd655653da64fe4ae62c20e667695d113fe59e7de1f3d84f0b317b0a1a20926f",
       "priority": 1,
       "queuedAt": 1798030631801
     },
@@ -1253,11 +1208,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/models/deepseek-v4-pro": {
-      "hash": "75cf70dd07022dc43e05617ba5773651b81bba60863c27e1c9516f0fc2a0b09b",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/gemma-3-27b-it": {
       "hash": "19bac3336cafb9f1f921b55e95d7d5727edc84d899f80706b5ca5651a6f4104d",
       "priority": 1,
@@ -1311,9 +1261,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798124698298,
+  "nextAttemptAt": 1798106700107,
   "lastAttempt": {
-    "at": "2026-12-24T01:38:40.918Z",
+    "at": "2026-12-24T09:05:00.107Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
