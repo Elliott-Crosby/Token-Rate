@@ -81,7 +81,7 @@
     "https://tokenrate.dev/models/gemma-2-27b-it": "0ab471ff8729edb70127a29a4957ddee2ff30c6f32c57beec00f35513781f5df",
     "https://tokenrate.dev/models/gemma-3-12b-it": "594bd3c36991c7977460c4b4fbf12d065c1e175ac794de5d6a5d8e023db8883d",
     "https://tokenrate.dev/models/gemma-4-31b-it": "c2fc2a8f1d58cfb70906dbe76c5440b1ab63d78ebbce3ca5fd2701abb01d263b",
-    "https://tokenrate.dev/models/granite-4-2-8b": "1d112d68e8433606cce91dab8a04556c4a9cf44047553ffcc4fe9c75e074178c",
+    "https://tokenrate.dev/models/granite-4-2-8b": "6b0aaa2dc389215e58aa37567bc2fcff7861d353b22f13940477e12811b7baa3",
     "https://tokenrate.dev/models/lfm-2-5-24b-a2b": "4f654c2ad58545f96944518f49acafabdf27274649301d0642d4361dc5224414",
     "https://tokenrate.dev/models/lfm-3-1-7b": "ae3e08977e2a70c6f2e02b0552c3516a65f4b17950989e11180b8a9120458921",
     "https://tokenrate.dev/models/llama-3-1-70b": "74619ad455f49f04312a5c86462ad81d0ed657f24fbf5687eaaeb1833ec3a8af",
@@ -159,8 +159,8 @@
     "https://tokenrate.dev/models/gpt-6-3-astra": "51caa367e02f6e56e376a18de1c5119d0dbd9af5ba3084df4bdc1a205342a43c",
     "https://tokenrate.dev/models/gpt-audio": "e613371587f37529292c2bdfebe475bbaa26afc3b892995b518669168c14e766",
     "https://tokenrate.dev/models/gpt-audio-mini": "b2e3a4c192bcdf30160bab09d877ef5815d1d974fdb11f3a706e5f9f03e11644",
-    "https://tokenrate.dev/models/gpt-oss-20b": "7ba7552e6dd245480fdbbc37babe4a785b7131d9581255195bc0e1cde3e6002e",
-    "https://tokenrate.dev/models/gpt-oss-safeguard-20b": "468aba1a6634ff78b7a264be726cddfda5cab58a355eb96983eed5762841f556",
+    "https://tokenrate.dev/models/gpt-oss-20b": "ed190e4cec26d073745978fa949132317c3b5a00c4dc86fe2dc6bd496920b6ee",
+    "https://tokenrate.dev/models/gpt-oss-safeguard-20b": "1f4dc2e39ea438ce93f7b27ba45c6b910311f59998337e36f152a3455a93aba5",
     "https://tokenrate.dev/models/sonar": "9a93bb34fbf81a06ecd04d713e74653d0698cb54e5b1d96a5ddee23920a9cfa4",
     "https://tokenrate.dev/models/sonar-deep-research": "65d234e9b6e87834f05a3d96f7b674b0c2592981765b24ee48fe49505aea6fa2",
     "https://tokenrate.dev/models/sonar-pro": "e416d4c6f3be0d76426d36ce61a5aa1952cea23b4df65c46989faa506eef4799",
@@ -212,12 +212,12 @@
     "https://tokenrate.dev/models/solar-pro-4-contributor": "7e54380348408e711a56aad0be3a99457722b66dfddf7d9b6e7ed9725014178c",
     "https://tokenrate.dev/models/solar-pro4": "82ac7369d292c6e175a148ea038f205ffd66cac5ac2dc04a032d90aec5a0e4ed",
     "https://tokenrate.dev/models/palmyra-x5": "4e8b8d581512f3027a8ebbf274acee54cca8e111cf47c176006c97a19bd16739",
-    "https://tokenrate.dev/models/grok-4-20": "5d913974d349d966b8d6c580b371003902921e90e87e5231ffaac7dce783d814",
-    "https://tokenrate.dev/models/grok-4-20-multi-agent": "29bde3e5d3724a8fb77c79cb8c667651f4b310bcd5616f1cefe952ec8cd658a9",
-    "https://tokenrate.dev/models/grok-4-3": "0e5dfa6204af6f42d83b60c190a3d00a156567d6d65f19b88be5915927636e1e",
-    "https://tokenrate.dev/models/grok-4-5": "df5669890cd44b500771a510861f510ced6e8739892963c56cdc5653641f770a",
-    "https://tokenrate.dev/models/grok-4-6": "a769b1c719039943925f322bc97737d99b02cbb7e8b9b49f0fb89586a8cbbc15",
-    "https://tokenrate.dev/models/grok-4-7": "db04a2c387f1f738f10be2772ebbe1e264b8bbba67b9450c25b5772c51da1e26",
+    "https://tokenrate.dev/models/grok-4-20": "94f262831b5945d96ea7b8a5c1434687ad1ff7912a18670a09543202e9f25098",
+    "https://tokenrate.dev/models/grok-4-20-multi-agent": "a701fd3b752fbf8030022749cd0f2b289b0d468e02c7cae7ffad31ba675e5df4",
+    "https://tokenrate.dev/models/grok-4-3": "9698b7c9d53996cd6c28e2df9e6ffa77115bc300c0b306a9d55254d5fe36682a",
+    "https://tokenrate.dev/models/grok-4-5": "5bf4334c8f46a59bb33401af24be561276dde965225f94d5f579c7b9bd4c6728",
+    "https://tokenrate.dev/models/grok-4-6": "8f8428ce5e343bc6fe4071021ee0cd7a4409ef7c57ee67af5b65ac10a1960740",
+    "https://tokenrate.dev/models/grok-4-7": "c8a497ca37b0abda69ab2fff7efff8cf2be3f8557aa954630328377d03d6b45b",
     "https://tokenrate.dev/models/glm-4-5-air": "93070d9b573c45697bf3098b1c7b94136ebef6cda07d2b940de6868caeaae375",
     "https://tokenrate.dev/models/glm-4-6": "ddc103ee24e59dd5145bb1f64db2ec1480c26a9d644ccb688be17cf8b3145f86",
     "https://tokenrate.dev/models/glm-4-6v": "89c90478cd4317924e070f42645097aadcd2e9800fd9a59f74354d123f53c6e1",
@@ -311,7 +311,8 @@
     "https://tokenrate.dev/tools/compare-prices": "953d54c6c4d67730a3f0ed6532809d845eebae36b2756ad275d6092ce466202d",
     "https://tokenrate.dev/tools/token-to-usd": "77a2de5fd837af895b461578e303f84abab581b5818c2652afad9951acd6d4f6",
     "https://tokenrate.dev/tools/words-to-tokens": "a3ff7c8f908ae569204bfa783fc15f68c8b856e6bb70c9daf4c1365cbfd4fd1e",
-    "https://tokenrate.dev/models/hy4-1-flash": "0636ce23bf27c6b13d206078fd6b7f18ca21ed27dec5e3c4ec86609124f13867"
+    "https://tokenrate.dev/models/hy4-1-flash": "0636ce23bf27c6b13d206078fd6b7f18ca21ed27dec5e3c4ec86609124f13867",
+    "https://tokenrate.dev/models/kimi-k3-2-flash": "0b31fc885c36a9cede149fc5112318d1faf60909513b3ba4182878969a9ad2c6"
   },
   "pending": {
     "https://tokenrate.dev/providers/meta": {
@@ -398,11 +399,6 @@
       "hash": "c416fc6d4e48db08811b07f98a7d2768f454af7eec2dfd2c5923f6583d8a1d8c",
       "priority": 1,
       "queuedAt": 1798203253783
-    },
-    "https://tokenrate.dev/models/granite-4-2-8b": {
-      "hash": "6b0aaa2dc389215e58aa37567bc2fcff7861d353b22f13940477e12811b7baa3",
-      "priority": 1,
-      "queuedAt": 1798030631801
     },
     "https://tokenrate.dev/models/lfm-2-5-24b-a2b": {
       "hash": "8b4c8ff227e18b444498f45b70b885767f0280641184c1c5674b3963b4403859",
@@ -546,16 +542,6 @@
     },
     "https://tokenrate.dev/models/nemotron-3-5-super-vl": {
       "hash": "3d725b79650c14dc2904159f8ad6a9a5cfe969b4dc3dcd4e4b5c206bbe8f0f4a",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-oss-20b": {
-      "hash": "ed190e4cec26d073745978fa949132317c3b5a00c4dc86fe2dc6bd496920b6ee",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-oss-safeguard-20b": {
-      "hash": "1f4dc2e39ea438ce93f7b27ba45c6b910311f59998337e36f152a3455a93aba5",
       "priority": 1,
       "queuedAt": 1798030631801
     },
@@ -814,36 +800,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/models/grok-4-20": {
-      "hash": "94f262831b5945d96ea7b8a5c1434687ad1ff7912a18670a09543202e9f25098",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/grok-4-20-multi-agent": {
-      "hash": "a701fd3b752fbf8030022749cd0f2b289b0d468e02c7cae7ffad31ba675e5df4",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/grok-4-3": {
-      "hash": "9698b7c9d53996cd6c28e2df9e6ffa77115bc300c0b306a9d55254d5fe36682a",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/grok-4-5": {
-      "hash": "5bf4334c8f46a59bb33401af24be561276dde965225f94d5f579c7b9bd4c6728",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/grok-4-6": {
-      "hash": "8f8428ce5e343bc6fe4071021ee0cd7a4409ef7c57ee67af5b65ac10a1960740",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/grok-4-7": {
-      "hash": "c8a497ca37b0abda69ab2fff7efff8cf2be3f8557aa954630328377d03d6b45b",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/glm-4-6": {
       "hash": "709d2a0344e6e612949ccb7b41daa86a35132ad9bf590d1bd4838012215af214",
       "priority": 1,
@@ -1008,18 +964,13 @@
       "hash": "3a66471ac58df2b78d77e6085695261915e5a431b65911eb05c74d05047afe14",
       "priority": 1,
       "queuedAt": 1798287152474
-    },
-    "https://tokenrate.dev/models/kimi-k3-2-flash": {
-      "hash": "0b31fc885c36a9cede149fc5112318d1faf60909513b3ba4182878969a9ad2c6",
-      "priority": 0,
-      "queuedAt": 1798287152474
     }
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798308752474,
+  "nextAttemptAt": 1798290754182,
   "lastAttempt": {
-    "at": "2026-12-26T10:25:55.942Z",
+    "at": "2026-12-26T12:12:34.182Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
