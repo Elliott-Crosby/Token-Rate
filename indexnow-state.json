@@ -102,11 +102,11 @@
     "https://tokenrate.dev/models/mistral-nemo": "900e97792c2a417c6a1b7840bfa25416dbc1188b90dcb369e9055c6134270042",
     "https://tokenrate.dev/models/mistral-small-3-1-24b-instruct": "a5e674a3f7998429f1444b0002fe3891f225dbe55757c5fef271d87a2fe82c48",
     "https://tokenrate.dev/models/mistral-small-3-2-24b-instruct": "99517007843867e01f6fc9a9897dcc4f286459acd94633936062dd8b114f87b0",
-    "https://tokenrate.dev/models/kimi-k2-5": "b49ec59e8082bb9b901a4b73560db052ba4582bf60e8bdb19b0cc205f6423510",
-    "https://tokenrate.dev/models/kimi-k2-6": "c8b798ed260b3a1e0c6548f610108ac83da4364d8fee796f688f4062470b7e73",
-    "https://tokenrate.dev/models/kimi-k2-7-code": "db41093868535697e34f94eea171373a88b9c7f7a874b83b9e4c452a6d45494f",
-    "https://tokenrate.dev/models/kimi-k3": "4d168fa415975271b15db9eff66200c9cd3322ce164189c6b22dbdc0330367d2",
-    "https://tokenrate.dev/models/kimi-k3-1-pro": "aa195630d5b9f00b63ef9a1b7ea396854a11edfff5917ded80a118f03396fbd9",
+    "https://tokenrate.dev/models/kimi-k2-5": "60e9bf220e52fb8dbf3be882bc160eb9fe4de5246b01d6504020adbd80ea6e90",
+    "https://tokenrate.dev/models/kimi-k2-6": "6f165c8fb8d900c3b7b149e46eb1d594b6506ca8da7fbd181e9ce413bd1a6173",
+    "https://tokenrate.dev/models/kimi-k2-7-code": "7ff37457cc0ee49f1f15775747c60f1d39449b022a47bea483b5bc03aa078d2e",
+    "https://tokenrate.dev/models/kimi-k3": "c08257cab433c0e176997b053028c1d30a0bc337896893f95cfbc73394aaa599",
+    "https://tokenrate.dev/models/kimi-k3-1-pro": "2eac5520730502534a30e7532b2d7d4c4445c8aa3b6dabd40e744e8e4356d49e",
     "https://tokenrate.dev/models/nemotron-3-super-120b-a12b": "83f3d3e1141a3251cecac09f68962a32a2cc8eaa7d4a24c765fd1c1afe27a290",
     "https://tokenrate.dev/models/nemotron-3-ultra-550b-a55b": "60c26e71972ba15c19d4bff2a2d5446fb547659878e9a2ee514dcc87100aa9fb",
     "https://tokenrate.dev/models/nemotron-3-5-lightning": "10baec24121352e74f9384ede9fe7baaaa76047732da9775e97187fe27e7088b",
@@ -203,11 +203,11 @@
     "https://tokenrate.dev/models/qwen4-max": "683af658fc0ff60ab04984374c1881d4d5c90e01d7704f5a51524852d88a43f4",
     "https://tokenrate.dev/models/reka-edge": "825798a7f27b3afda7d222e085801f9265fe79eab7fbdf7de66aec0ff2368ff2",
     "https://tokenrate.dev/models/reka-flash-3": "4027aa36568358aacd44b7e9f41311f977879b913ead0be41a7a5c23a26ea439",
-    "https://tokenrate.dev/models/hy-mt2-1-8b": "4884a59667d11fc755dd23e0901442bef69461a888dcef9580cb97dbc2e429cf",
-    "https://tokenrate.dev/models/hy-mt2-30b-a3b": "27feb9587528095c3eb37b3b9efdee99b68eb43ff53f95cba8828f1a5f448bbd",
-    "https://tokenrate.dev/models/hy-mt2-7b": "b65098d4854f292e428956706ad7283dd43a4a7d2113f00230da6729b3fdac40",
-    "https://tokenrate.dev/models/hy4": "94289ab13cd9c037bdd7cd24d6ac95618c98e0178166dd9aebacc1b99b6475f2",
-    "https://tokenrate.dev/models/hy4-flash": "9a8c40caf55883c4354483c69d6676d976a9ea099be932ad95b7b94a46e6cb11",
+    "https://tokenrate.dev/models/hy-mt2-1-8b": "2196111d871f7760dc4b2c2e916d0f857ff0e3596e4d77b008bceddfe731baf5",
+    "https://tokenrate.dev/models/hy-mt2-30b-a3b": "3e678b0b6bbc447b8492ed0a43be40371c939dded8464c4dc27565c6ba62a8da",
+    "https://tokenrate.dev/models/hy-mt2-7b": "0ce1675abd056592e90fcc10cfcfb1c3f9c5a8b6b3046f4d4c29cda2245dfb4d",
+    "https://tokenrate.dev/models/hy4": "f69f6dba882050599b1ccedd824e55c41c5c94622596b30c63eef07030917ab5",
+    "https://tokenrate.dev/models/hy4-flash": "49be95338c2deacf0c2b9686928444d46364a6d3fcd1919497af70734053c566",
     "https://tokenrate.dev/models/solar-mini-4-5": "e7bf9644cd5aaa6a6d46f5f046763683c02e83e0c83f2052153b262b36c60a1c",
     "https://tokenrate.dev/models/solar-pro-4-contributor": "7e54380348408e711a56aad0be3a99457722b66dfddf7d9b6e7ed9725014178c",
     "https://tokenrate.dev/models/solar-pro4": "82ac7369d292c6e175a148ea038f205ffd66cac5ac2dc04a032d90aec5a0e4ed",
@@ -500,31 +500,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/models/kimi-k2-5": {
-      "hash": "60e9bf220e52fb8dbf3be882bc160eb9fe4de5246b01d6504020adbd80ea6e90",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/kimi-k2-6": {
-      "hash": "6f165c8fb8d900c3b7b149e46eb1d594b6506ca8da7fbd181e9ce413bd1a6173",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/kimi-k2-7-code": {
-      "hash": "7ff37457cc0ee49f1f15775747c60f1d39449b022a47bea483b5bc03aa078d2e",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/kimi-k3": {
-      "hash": "c08257cab433c0e176997b053028c1d30a0bc337896893f95cfbc73394aaa599",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/kimi-k3-1-pro": {
-      "hash": "2eac5520730502534a30e7532b2d7d4c4445c8aa3b6dabd40e744e8e4356d49e",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/nemotron-3-super-120b-a12b": {
       "hash": "a6695106b9ed6c9a6dba2099c36d1dea58371c9565d65f07cada319b35adcc66",
       "priority": 1,
@@ -755,31 +730,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/models/hy-mt2-1-8b": {
-      "hash": "2196111d871f7760dc4b2c2e916d0f857ff0e3596e4d77b008bceddfe731baf5",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/hy-mt2-30b-a3b": {
-      "hash": "3e678b0b6bbc447b8492ed0a43be40371c939dded8464c4dc27565c6ba62a8da",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/hy-mt2-7b": {
-      "hash": "0ce1675abd056592e90fcc10cfcfb1c3f9c5a8b6b3046f4d4c29cda2245dfb4d",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/hy4": {
-      "hash": "f69f6dba882050599b1ccedd824e55c41c5c94622596b30c63eef07030917ab5",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/hy4-flash": {
-      "hash": "49be95338c2deacf0c2b9686928444d46364a6d3fcd1919497af70734053c566",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/solar-mini-4-5": {
       "hash": "110f67283a07b394cb7b87712b9d624834fbd1920240759efbe158371d5368a6",
       "priority": 1,
@@ -968,9 +918,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798325761680,
+  "nextAttemptAt": 1798307763826,
   "lastAttempt": {
-    "at": "2026-12-26T12:12:34.182Z",
+    "at": "2026-12-26T16:56:03.826Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
