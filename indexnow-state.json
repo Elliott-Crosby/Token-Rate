@@ -118,7 +118,7 @@
     "https://tokenrate.dev/models/gpt-4o-mini": "a54428fe505be90589d04786b8c5320e945e727c95b06d8b19444a649a7b8fe6",
     "https://tokenrate.dev/models/gpt-5": "9573f97115c3fe923cc88c359bfdaa0026bbb3f67ce86471c91c64edc9cdc211",
     "https://tokenrate.dev/models/gpt-5-mini": "ba916a291e333333c233701c877317d972b1a25ceead1d12d01112c664dfe2f8",
-    "https://tokenrate.dev/models/gpt-5-nano": "a0dec299ca50f41692fd0446e281fbccfcc74be152f3054cdc43b45cb6c674df",
+    "https://tokenrate.dev/models/gpt-5-nano": "ab226310a68266294c66c24830cca53c65f96bff73fe2238536722dcef0abe66",
     "https://tokenrate.dev/models/gpt-5-1": "2565c89f5136e383ecf45c9336dff78dcd34db09643999fc4e87458c1a315d84",
     "https://tokenrate.dev/models/gpt-5-1-codex": "39cc95075b029723f645e2fd2a97f7562fe4ae8f8b44f963227e7568725fa626",
     "https://tokenrate.dev/models/gpt-5-1-codex-max": "558341d775b3ce5af166e6826168fc158b1f75e281651827f98031151e6d30b5",
@@ -148,14 +148,14 @@
     "https://tokenrate.dev/models/gpt-6-luna-pro": "182c11bfbc5a2f7a45fe2dce43f66c2b942038fbe38c262a075d7d86333a6d59",
     "https://tokenrate.dev/models/gpt-6-sol": "8c432449351cad0f03b452d078bb529a13a2615f6b9420fe5e0253939e9f2d93",
     "https://tokenrate.dev/models/gpt-6-sol-pro": "c4cfa0b0780c6ee83d0ed3d66067698f89f06f9e634edf0be99bd1b2e7d5465d",
-    "https://tokenrate.dev/models/gpt-6-1-sol": "c08b01cadcbdf204b286d1e554f9cd573bd02d6bce1d59a51c6dde5debb3191b",
-    "https://tokenrate.dev/models/gpt-6-1-sol-pro": "7516af443cc84adf3af0bed541383a17513db8fe92d0ff4cd8b03893fc49d605",
-    "https://tokenrate.dev/models/gpt-6-1-terra": "f53c9dbca1d74e138fafcc9a76c06eecd3a06a2604fa701bba87e81ec114faf0",
-    "https://tokenrate.dev/models/gpt-6-1-terra-pro": "0ab8c0b4fc3c23b94d6e12bd112cded677d2330b427fe9e9d56fd50be94b29ff",
-    "https://tokenrate.dev/models/gpt-6-2-astra": "378a9d07d7429e29af4189855de5ea0879e4363b294a2f067063b72267008903",
-    "https://tokenrate.dev/models/gpt-6-2-astra-pro": "b1a8b623e143ce00a044861978c5842f63a7079a5139b4c172a5ba76f4aa0089",
-    "https://tokenrate.dev/models/gpt-6-2-sol": "7130c3ae18c280b7760ffe9a92129052969ac6eb263092c995a1bfbfa4200c15",
-    "https://tokenrate.dev/models/gpt-6-2-sol-pro": "17bfa2695d2f36bd8eca9e1e131aad8bc633256476d4b715124758bdb95310e2",
+    "https://tokenrate.dev/models/gpt-6-1-sol": "06a566ba0205e64bd19b1dc9c36cc63de3ccb4e75b9942e94a6f1c17b038206b",
+    "https://tokenrate.dev/models/gpt-6-1-sol-pro": "14511a086a0fcb45f4c5237a37e086478115ce70541d838016ba43fc135b6198",
+    "https://tokenrate.dev/models/gpt-6-1-terra": "25b672eb3d8beb0b0ba22cb40d2dcbd708ed5c4a54950f16e1a81124c0bf1a79",
+    "https://tokenrate.dev/models/gpt-6-1-terra-pro": "23ffe9aae7e0ccdcc03d8103141f3cb4425219e4eef6cb735c91106beb6aa1fe",
+    "https://tokenrate.dev/models/gpt-6-2-astra": "32fa3730b63e58a8bce53b926b8614d11a327f4c7a0c28fddfbb599aff32e234",
+    "https://tokenrate.dev/models/gpt-6-2-astra-pro": "0d54f4cdb12e4db2e870430180fc0c482869878eb2b30c74b33ec1c49a517228",
+    "https://tokenrate.dev/models/gpt-6-2-sol": "9189a1fa50a3a8f9eac1a4cb49bd5e60daca03475de2ca5029b23ceed1496cbf",
+    "https://tokenrate.dev/models/gpt-6-2-sol-pro": "85cc38c192c6961caf93a413d477913e490c12fc144ae1f24aa7473eae438156",
     "https://tokenrate.dev/models/gpt-6-3-astra": "de58cb9de0daa808b067d035e18389be4bd1ef97fac2878230e81d4790e3e108",
     "https://tokenrate.dev/models/gpt-audio": "ce632b7a6d3fa0c2ec6ab7a485acd9187c56fabc074f1dfc657aa5ef6d83d4e4",
     "https://tokenrate.dev/models/gpt-audio-mini": "2195fe751eb92a839bc0dfc2a0c8148cc3f63f21842fc251bb2088c157d3f2bd",
@@ -292,7 +292,7 @@
     "https://tokenrate.dev/models/gemma-4-26b-a4b-it": "ca47d9b9dcc79e9d484dc5a7c8409385be781e8c68b9abf2eeae272874bdd16c",
     "https://tokenrate.dev/models/glm-5-1": "195cdbd71b97aaef9813d902e09d165e0b38dc76b2f76ed933df79c655c755ec",
     "https://tokenrate.dev/models/glm-5-3-flash": "ea6e64bd1405ebb41c2b21ad819b992eea74a9f9b1ec0947e93106929a83ed0d",
-    "https://tokenrate.dev/models/gpt-6-2-cyber": "368d53c3ba6ecb1f6e5e8cc8ba6588fb7a9840fb5610180ae3d53450a193efb4",
+    "https://tokenrate.dev/models/gpt-6-2-cyber": "305a6076d5d83d9b84f67e9122784e7ba99e99a6bf236e1cd52bc8d077526ebf",
     "https://tokenrate.dev/models/gpt-oss-120b": "50b2df2656955d73b613cf86f460b4ab278062d38021347942c6d369b73c4387",
     "https://tokenrate.dev/models/minimax-m3-1-flash": "4d1e24017c9b669500db53c6cd1f8827f3ae7c30f1489d510a8d979516bbf112",
     "https://tokenrate.dev/models/minimax-m4": "f9bd1cbeb09a76bd986f7d1654b3e90466d6264af88c63371ae753373f2b1b05",
@@ -549,11 +549,6 @@
       "priority": 1,
       "queuedAt": 1798030631801
     },
-    "https://tokenrate.dev/models/gpt-5-nano": {
-      "hash": "ab226310a68266294c66c24830cca53c65f96bff73fe2238536722dcef0abe66",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/gpt-6-astra": {
       "hash": "d918f25a8bedac3373545f00547a6d093df0df22ebdb4a23e1d5666dfa590c16",
       "priority": 1,
@@ -581,46 +576,6 @@
     },
     "https://tokenrate.dev/models/gpt-6-sol-pro": {
       "hash": "de06eb8b0f4dbf00638b8293cb81ac4c7bad41e8dac650d3773ab11e13a054cf",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-6-1-sol": {
-      "hash": "06a566ba0205e64bd19b1dc9c36cc63de3ccb4e75b9942e94a6f1c17b038206b",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-6-1-sol-pro": {
-      "hash": "14511a086a0fcb45f4c5237a37e086478115ce70541d838016ba43fc135b6198",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-6-1-terra": {
-      "hash": "25b672eb3d8beb0b0ba22cb40d2dcbd708ed5c4a54950f16e1a81124c0bf1a79",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-6-1-terra-pro": {
-      "hash": "23ffe9aae7e0ccdcc03d8103141f3cb4425219e4eef6cb735c91106beb6aa1fe",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-6-2-astra": {
-      "hash": "32fa3730b63e58a8bce53b926b8614d11a327f4c7a0c28fddfbb599aff32e234",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-6-2-astra-pro": {
-      "hash": "0d54f4cdb12e4db2e870430180fc0c482869878eb2b30c74b33ec1c49a517228",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-6-2-sol": {
-      "hash": "9189a1fa50a3a8f9eac1a4cb49bd5e60daca03475de2ca5029b23ceed1496cbf",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/gpt-6-2-sol-pro": {
-      "hash": "85cc38c192c6961caf93a413d477913e490c12fc144ae1f24aa7473eae438156",
       "priority": 1,
       "queuedAt": 1798030631801
     },
@@ -1029,11 +984,6 @@
       "priority": 1,
       "queuedAt": 1798203253783
     },
-    "https://tokenrate.dev/models/gpt-6-2-cyber": {
-      "hash": "305a6076d5d83d9b84f67e9122784e7ba99e99a6bf236e1cd52bc8d077526ebf",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/gpt-oss-120b": {
       "hash": "e53bd57ea3e21a56fea0b848d9933e105711c4596355225c00f5fc62697a910e",
       "priority": 1,
@@ -1102,9 +1052,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798276382683,
+  "nextAttemptAt": 1798258384949,
   "lastAttempt": {
-    "at": "2026-12-25T23:06:21.222Z",
+    "at": "2026-12-26T03:13:04.949Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
