@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T12:51:56.968Z",
+  "checkedAt": "2026-12-26T12:09:42.422Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -1963,9 +1963,9 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20260910",
       "billing": "Standard",
       "variant": false,
-      "input": 0.13,
-      "output": 0.59,
-      "read": 0.002,
+      "input": 0.05,
+      "output": 0.24,
+      "read": 0.018,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -1981,7 +1981,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1991,15 +1991,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261017",
       "billing": "Standard",
       "variant": true,
-      "input": 0.098,
-      "output": 0.294,
-      "read": 0.0029,
+      "input": 0.045,
+      "output": 0.25,
+      "read": 0.0025,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 943718,
       "created": 1792225624,
       "quality": 31,
       "inputs": [
@@ -2009,7 +2009,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-24T12:58:58.099Z"
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -2075,15 +2075,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Standard",
       "variant": true,
-      "input": 0.013,
-      "output": 0.21,
-      "read": 0.006,
+      "input": 0.02,
+      "output": 0.1,
+      "read": 0.018,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 262144,
+      "maxOutput": 943718,
       "created": 1797250980,
       "quality": 40,
       "inputs": [
@@ -2093,7 +2093,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -2103,8 +2103,8 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Batch",
       "variant": true,
-      "input": 0.025,
-      "output": 0.15,
+      "input": 0.026,
+      "output": 0.151,
       "read": 0.001,
       "write": null,
       "write1h": null,
@@ -2121,7 +2121,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -3606,9 +3606,9 @@
       "canonical": "google/gemma-4-26b-a4b-it-20260403",
       "billing": "Standard",
       "variant": false,
-      "input": 0.075,
-      "output": 0.225,
-      "read": 0.0375,
+      "input": 0.05625,
+      "output": 0.16875,
+      "read": 0.028125,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3625,7 +3625,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
@@ -3665,7 +3665,7 @@
       "billing": "Standard",
       "variant": false,
       "input": 0.069,
-      "output": 0.115,
+      "output": 0.116,
       "read": 0.034,
       "write": null,
       "write1h": null,
@@ -3683,7 +3683,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -5032,6 +5032,35 @@
         "text"
       ],
       "updatedAt": "2026-12-22T13:13:38.064Z"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "slug": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "creator": "moonshot",
+      "canonical": "moonshotai/kimi-k3.2-flash-20261221",
+      "billing": "Standard",
+      "variant": false,
+      "input": 0.3,
+      "output": 1.2,
+      "read": 0.006,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 943718,
+      "created": 1798207066,
+      "quality": 44,
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
@@ -8163,9 +8192,9 @@
       "canonical": "qwen/qwen3-30b-a3b-instruct-2507",
       "billing": "Standard",
       "variant": true,
-      "input": 0.1,
+      "input": 0.09,
       "output": 0.3,
-      "read": 0.1,
+      "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -8180,7 +8209,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "qwen/qwen3-32b",
@@ -8552,15 +8581,15 @@
       "canonical": "qwen/qwen3.5-397b-a17b-20260216",
       "billing": "Standard",
       "variant": false,
-      "input": 0.45,
-      "output": 3,
-      "read": 0.22,
+      "input": 0.5,
+      "output": 3.6,
+      "read": 0.3,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 81920,
+      "maxOutput": 235929,
       "created": 1771223018,
       "quality": null,
       "inputs": [
@@ -8571,7 +8600,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "qwen/qwen3.5-9b",
@@ -9542,6 +9571,34 @@
         "text"
       ],
       "updatedAt": "2026-12-24T12:58:58.099Z"
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "slug": "hy4-1-flash-tee",
+      "name": "Hy4.1 flash (TEE)",
+      "creator": "tencent",
+      "canonical": "tencent/hy4.1-flash-20261224",
+      "billing": "Standard",
+      "variant": true,
+      "input": 0.15,
+      "output": 0.6,
+      "read": 0.015,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 1048576,
+      "maxOutput": 65536,
+      "created": 1798084902,
+      "quality": null,
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
       "id": "upstage/solar-mini-4-5",
