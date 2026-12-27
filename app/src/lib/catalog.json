@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T12:09:42.422Z",
+  "checkedAt": "2026-12-27T12:24:07.585Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -64,9 +64,9 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Standard",
       "variant": true,
-      "input": 0.85,
-      "output": 2.65,
-      "read": 0.028475,
+      "input": 1.6,
+      "output": 5.05,
+      "read": 0.0544,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -81,7 +81,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -1793,6 +1793,33 @@
       "updatedAt": "2026-12-18T00:06:49.802Z"
     },
     {
+      "id": "deepseek/deepseek-v3.2:tee",
+      "slug": "deepseek-v3-2-tee",
+      "name": "DeepSeek V3.2 (TEE)",
+      "creator": "deepseek",
+      "canonical": "deepseek/deepseek-v3.2-20251201",
+      "billing": "Standard",
+      "variant": true,
+      "input": 1.42,
+      "output": 4.7,
+      "read": 0.2982,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 163840,
+      "maxOutput": 65536,
+      "created": 1764594642,
+      "quality": null,
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-27T12:24:07.585Z"
+    },
+    {
       "id": "deepseek/deepseek-v4-flash",
       "slug": "deepseek-v4-flash",
       "name": "DeepSeek V4 Flash 0423",
@@ -1991,9 +2018,9 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261017",
       "billing": "Standard",
       "variant": true,
-      "input": 0.045,
-      "output": 0.25,
-      "read": 0.0025,
+      "input": 0.04,
+      "output": 0.3,
+      "read": 0.0111,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -2009,7 +2036,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-26T12:09:42.422Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -2047,15 +2074,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261017",
       "billing": "Standard",
       "variant": true,
-      "input": 0.21,
-      "output": 1.1,
-      "read": 0.0021,
+      "input": 0.3,
+      "output": 1.2,
+      "read": 0.006,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 65536,
+      "maxOutput": 943718,
       "created": 1792225624,
       "quality": 31,
       "inputs": [
@@ -2065,7 +2092,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-24T12:58:58.099Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -2103,8 +2130,8 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Batch",
       "variant": true,
-      "input": 0.026,
-      "output": 0.151,
+      "input": 0.02,
+      "output": 0.115,
       "read": 0.001,
       "write": null,
       "write1h": null,
@@ -2121,7 +2148,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-26T12:09:42.422Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -3551,14 +3578,14 @@
       "billing": "Standard",
       "variant": false,
       "input": 0.08,
-      "output": 0.16,
-      "read": null,
+      "output": 0.45,
+      "read": 0.04,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "created": 1741756359,
       "quality": null,
       "inputs": [
@@ -3568,7 +3595,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -3693,15 +3720,15 @@
       "canonical": "google/gemma-4-31b-it-20260402",
       "billing": "Standard",
       "variant": true,
-      "input": 0.096,
-      "output": 0.296,
-      "read": 0.05664,
+      "input": 0.095,
+      "output": 0.29,
+      "read": 0.05605,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 65536,
       "created": 1775148486,
       "quality": null,
       "inputs": [
@@ -3712,7 +3739,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -4418,7 +4445,7 @@
       "variant": true,
       "input": 0.5,
       "output": 1.5,
-      "read": 0.05,
+      "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -4435,7 +4462,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "mistralai/mistral-large-2512:batch",
@@ -4578,6 +4605,33 @@
         "text"
       ],
       "updatedAt": "2026-12-18T00:06:49.802Z"
+    },
+    {
+      "id": "mistralai/mistral-nemo:tee",
+      "slug": "mistral-nemo-tee",
+      "name": "Mistral Nemo (TEE)",
+      "creator": "mistral",
+      "canonical": "mistralai/mistral-nemo",
+      "billing": "Standard",
+      "variant": true,
+      "input": 0.03,
+      "output": 0.03,
+      "read": 0.015,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 131072,
+      "maxOutput": 65536,
+      "created": 1721347200,
+      "quality": null,
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -4918,35 +4972,6 @@
       "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
-      "id": "moonshotai/kimi-k3:tee",
-      "slug": "kimi-k3-tee",
-      "name": "Kimi K3 (TEE)",
-      "creator": "moonshot",
-      "canonical": "moonshotai/kimi-k3-20260715",
-      "billing": "Standard",
-      "variant": true,
-      "input": 2.3,
-      "output": 12,
-      "read": 0.17411,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 1048576,
-      "maxOutput": 65535,
-      "created": 1784215858,
-      "quality": null,
-      "inputs": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro",
       "slug": "kimi-k3-1-pro",
       "name": "Kimi K3.1 Pro",
@@ -5012,15 +5037,15 @@
       "canonical": "moonshotai/kimi-k3.1-pro-20261023",
       "billing": "Standard",
       "variant": true,
-      "input": 4,
-      "output": 20,
-      "read": 0.4,
+      "input": 2.7,
+      "output": 13.5,
+      "read": 0.27,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 65535,
       "created": 1792778188,
       "quality": 43,
       "inputs": [
@@ -5031,7 +5056,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-22T13:13:38.064Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -7775,6 +7800,33 @@
       "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
+      "id": "openai/gpt-oss-120b:tee",
+      "slug": "gpt-oss-120b-tee",
+      "name": "gpt-oss-120b (TEE)",
+      "creator": "openai",
+      "canonical": "openai/gpt-oss-120b",
+      "billing": "Standard",
+      "variant": true,
+      "input": 0.12,
+      "output": 0.5,
+      "read": 0.042,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 131072,
+      "maxOutput": 65536,
+      "created": 1754414231,
+      "quality": null,
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-27T12:24:07.585Z"
+    },
+    {
       "id": "openai/gpt-oss-20b",
       "slug": "gpt-oss-20b",
       "name": "gpt-oss-20b",
@@ -8212,6 +8264,33 @@
       "updatedAt": "2026-12-26T12:09:42.422Z"
     },
     {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "slug": "qwen3-30b-a3b-instruct-2507-tee",
+      "name": "Qwen3 30B A3B Instruct 2507 (TEE)",
+      "creator": "qwen",
+      "canonical": "qwen/qwen3-30b-a3b-instruct-2507",
+      "billing": "Standard",
+      "variant": true,
+      "input": 0.1,
+      "output": 0.32,
+      "read": 0.05,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 262144,
+      "maxOutput": 65536,
+      "created": 1753806965,
+      "quality": null,
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-27T12:24:07.585Z"
+    },
+    {
       "id": "qwen/qwen3-32b",
       "slug": "qwen3-32b",
       "name": "Qwen3 32B",
@@ -8347,6 +8426,33 @@
       "updatedAt": "2026-12-18T00:06:49.802Z"
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "slug": "qwen3-coder-next-tee",
+      "name": "Qwen3 Coder Next (TEE)",
+      "creator": "qwen",
+      "canonical": "qwen/qwen3-coder-next-2025-02-03",
+      "billing": "Standard",
+      "variant": true,
+      "input": 0.11,
+      "output": 0.8,
+      "read": 0.0495,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 262144,
+      "maxOutput": 65536,
+      "created": 1770164101,
+      "quality": null,
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-27T12:24:07.585Z"
+    },
+    {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
       "slug": "qwen3-next-80b-a3b-instruct",
       "name": "Qwen3 Next 80B A3B Instruct",
@@ -8428,6 +8534,34 @@
         "text"
       ],
       "updatedAt": "2026-12-18T00:06:49.802Z"
+    },
+    {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "slug": "qwen3-vl-30b-a3b-instruct-tee",
+      "name": "Qwen3 VL 30B A3B Instruct (TEE)",
+      "creator": "qwen",
+      "canonical": "qwen/qwen3-vl-30b-a3b-instruct",
+      "billing": "Standard",
+      "variant": true,
+      "input": 0.17,
+      "output": 0.65,
+      "read": 0.085,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 262144,
+      "maxOutput": 16384,
+      "created": 1759794476,
+      "quality": null,
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "qwen/qwen3-vl-8b-instruct",
@@ -9010,9 +9144,9 @@
       "canonical": "qwen/qwen3.8-27b-20260814",
       "billing": "Standard",
       "variant": false,
-      "input": 0.06,
-      "output": 1.96,
-      "read": 0.059,
+      "input": 0.04,
+      "output": 2.3,
+      "read": 0.02,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -9029,7 +9163,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "qwen/qwen3.8-27b:batch",
@@ -9580,9 +9714,9 @@
       "canonical": "tencent/hy4.1-flash-20261224",
       "billing": "Standard",
       "variant": true,
-      "input": 0.15,
-      "output": 0.6,
-      "read": 0.015,
+      "input": 0.6,
+      "output": 2.4,
+      "read": 0.06,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -9598,7 +9732,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-26T12:09:42.422Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -10141,15 +10275,15 @@
       "canonical": "z-ai/glm-5.1-20260406",
       "billing": "Standard",
       "variant": false,
-      "input": 0.966,
-      "output": 3.036,
-      "read": 0.1794,
+      "input": 1.95,
+      "output": 6.2,
+      "read": 0.312,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 204800,
-      "maxOutput": 128000,
+      "maxOutput": 65535,
       "created": 1775578025,
       "quality": null,
       "inputs": [
@@ -10158,7 +10292,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "z-ai/glm-5.1:tee",
@@ -10168,9 +10302,9 @@
       "canonical": "z-ai/glm-5.1-20260406",
       "billing": "Standard",
       "variant": true,
-      "input": 1.25,
-      "output": 4,
-      "read": 0.2,
+      "input": 1.95,
+      "output": 6.2,
+      "read": 0.312,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -10185,7 +10319,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-27T12:24:07.585Z"
     },
     {
       "id": "z-ai/glm-5.2",
@@ -10661,6 +10795,11 @@
       "id": "nousresearch/hermes-4-405b",
       "slug": "hermes-4-405b",
       "name": "Hermes 4 405B"
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "slug": "kimi-k3-tee",
+      "name": "Kimi K3 (TEE)"
     },
     {
       "id": "meta-llama/llama-3.1-405b-instruct",
