@@ -93,15 +93,15 @@
     "https://tokenrate.dev/models/llama-guard-4-12b": "3c911e57aeaef838769dd43ff53d13a433face3af4ec72e45a314a4897a17ff7",
     "https://tokenrate.dev/models/phi-4": "940a31aea317159bd198d2375c720ae7cf4c327bffedd3862115fea651703dbf",
     "https://tokenrate.dev/models/minimax-m2-5": "5780de538de5e30aba410baf7ac0978398df95611fda88ca70fa5f5ad52a484a",
-    "https://tokenrate.dev/models/minimax-m2-7": "225412603a92aaa705cfb257fab27b41b51d4483600d3e0c53cfe3c81fe6a1d4",
-    "https://tokenrate.dev/models/minimax-m3": "254e7dca1f09ba5e099c1074271d845da77641cfebe545a674af5e0581139675",
-    "https://tokenrate.dev/models/mistral-5-flash": "d6e362490dfb7d52d8ba34a072905a2bf8be5ea3e546ef5e9c62eae4dfc6a718",
-    "https://tokenrate.dev/models/mistral-5-nano": "9487c70ee5401050044e54548180e542e37cef61734f3f421bb3a1e685f3bdcc",
-    "https://tokenrate.dev/models/mistral-large-4-0": "8122325d180736248091621cb0b3305fd8f509efbf20c843cd999f7fecf02e55",
-    "https://tokenrate.dev/models/mistral-medium-3-5": "9a5987356a92a106e6a2b480fe14e0fe87f30109253312e44053da9648908d62",
-    "https://tokenrate.dev/models/mistral-nemo": "900e97792c2a417c6a1b7840bfa25416dbc1188b90dcb369e9055c6134270042",
-    "https://tokenrate.dev/models/mistral-small-3-1-24b-instruct": "a5e674a3f7998429f1444b0002fe3891f225dbe55757c5fef271d87a2fe82c48",
-    "https://tokenrate.dev/models/mistral-small-3-2-24b-instruct": "99517007843867e01f6fc9a9897dcc4f286459acd94633936062dd8b114f87b0",
+    "https://tokenrate.dev/models/minimax-m2-7": "9ac28417bed9e20f605831177ff78439d0b2c438136f1414c26eedb42ebc523d",
+    "https://tokenrate.dev/models/minimax-m3": "982b69c55c69831dd25c0e42ff4e7abbe4588efdf50bffcf0da539ec02a1ab33",
+    "https://tokenrate.dev/models/mistral-5-flash": "dfd9376c2b68174ca71d08ee278f235d12e6127853e92b1be2806de4b08dcc0d",
+    "https://tokenrate.dev/models/mistral-5-nano": "8fc9b32be047ce5673b3b4d44baf9f86d594148c8564e9ae99ac128ef7caad2b",
+    "https://tokenrate.dev/models/mistral-large-4-0": "b929494dff58959ebfa64e0655eee3f49a6ec9c5fc84cd5aa138f0d5db8b8c96",
+    "https://tokenrate.dev/models/mistral-medium-3-5": "bfc779f1e92ee57dbb0fbd4a508ae3c85c72e6648c741398b8152f2ebd51fd74",
+    "https://tokenrate.dev/models/mistral-nemo": "2fc3792be91f43e6510789ed1af2d259c10537d7849b9bd2a8bc3ba436022406",
+    "https://tokenrate.dev/models/mistral-small-3-1-24b-instruct": "40573e6b46c91e8ad2ee203c4eadc3532e4fe89ff13b8eec29422a8c147ad60f",
+    "https://tokenrate.dev/models/mistral-small-3-2-24b-instruct": "2f446fbc620b100647f77094fe93f8ced78c33e88c69a7891c01f752e2b20cb9",
     "https://tokenrate.dev/models/kimi-k2-5": "60e9bf220e52fb8dbf3be882bc160eb9fe4de5246b01d6504020adbd80ea6e90",
     "https://tokenrate.dev/models/kimi-k2-6": "6f165c8fb8d900c3b7b149e46eb1d594b6506ca8da7fbd181e9ce413bd1a6173",
     "https://tokenrate.dev/models/kimi-k2-7-code": "7ff37457cc0ee49f1f15775747c60f1d39449b022a47bea483b5bc03aa078d2e",
@@ -294,7 +294,7 @@
     "https://tokenrate.dev/models/glm-5-3-flash": "ea6e64bd1405ebb41c2b21ad819b992eea74a9f9b1ec0947e93106929a83ed0d",
     "https://tokenrate.dev/models/gpt-6-2-cyber": "305a6076d5d83d9b84f67e9122784e7ba99e99a6bf236e1cd52bc8d077526ebf",
     "https://tokenrate.dev/models/gpt-oss-120b": "e53bd57ea3e21a56fea0b848d9933e105711c4596355225c00f5fc62697a910e",
-    "https://tokenrate.dev/models/minimax-m3-1-flash": "4d1e24017c9b669500db53c6cd1f8827f3ae7c30f1489d510a8d979516bbf112",
+    "https://tokenrate.dev/models/minimax-m3-1-flash": "d91cc9b1cc4a3b767d2e5f4424325b71ca5efd672e96664232562e3be1b2ff9c",
     "https://tokenrate.dev/models/minimax-m4": "f9bd1cbeb09a76bd986f7d1654b3e90466d6264af88c63371ae753373f2b1b05",
     "https://tokenrate.dev/models/qwen3-6-35b-a3b": "bf02c82b45c32417a4662bb8cbe0aea8e99729532dda5d12fa19ab830f08e100",
     "https://tokenrate.dev/providers": "b9bbb3de0418bef72d545f3df760a72cfcc6dc70537219f526a88a2254005fd3",
@@ -402,51 +402,6 @@
     },
     "https://tokenrate.dev/models/phi-4": {
       "hash": "efda0474caa7ea12a4da303c003593444d14c48da8924544356f3d687125d674",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/minimax-m2-7": {
-      "hash": "9ac28417bed9e20f605831177ff78439d0b2c438136f1414c26eedb42ebc523d",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/minimax-m3": {
-      "hash": "982b69c55c69831dd25c0e42ff4e7abbe4588efdf50bffcf0da539ec02a1ab33",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/mistral-5-flash": {
-      "hash": "dfd9376c2b68174ca71d08ee278f235d12e6127853e92b1be2806de4b08dcc0d",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/mistral-5-nano": {
-      "hash": "8fc9b32be047ce5673b3b4d44baf9f86d594148c8564e9ae99ac128ef7caad2b",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/mistral-large-4-0": {
-      "hash": "b929494dff58959ebfa64e0655eee3f49a6ec9c5fc84cd5aa138f0d5db8b8c96",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/mistral-medium-3-5": {
-      "hash": "bfc779f1e92ee57dbb0fbd4a508ae3c85c72e6648c741398b8152f2ebd51fd74",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/mistral-nemo": {
-      "hash": "2fc3792be91f43e6510789ed1af2d259c10537d7849b9bd2a8bc3ba436022406",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/mistral-small-3-1-24b-instruct": {
-      "hash": "40573e6b46c91e8ad2ee203c4eadc3532e4fe89ff13b8eec29422a8c147ad60f",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
-    "https://tokenrate.dev/models/mistral-small-3-2-24b-instruct": {
-      "hash": "2f446fbc620b100647f77094fe93f8ced78c33e88c69a7891c01f752e2b20cb9",
       "priority": 1,
       "queuedAt": 1798030631801
     },
@@ -800,11 +755,6 @@
       "priority": 1,
       "queuedAt": 1798287152474
     },
-    "https://tokenrate.dev/models/minimax-m3-1-flash": {
-      "hash": "d91cc9b1cc4a3b767d2e5f4424325b71ca5efd672e96664232562e3be1b2ff9c",
-      "priority": 1,
-      "queuedAt": 1798030631801
-    },
     "https://tokenrate.dev/models/minimax-m4": {
       "hash": "92d96a4683d9f6548406c1cff20632e8074632b018f911b012fd25f3d680703f",
       "priority": 1,
@@ -868,9 +818,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798354699532,
+  "nextAttemptAt": 1798336701566,
   "lastAttempt": {
-    "at": "2026-12-26T21:00:36.400Z",
+    "at": "2026-12-27T00:58:21.566Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
