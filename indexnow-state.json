@@ -603,7 +603,7 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798455790346,
+  "nextAttemptAt": 1798492446886,
   "lastAttempt": {
     "at": "2026-12-28T10:03:10.346Z",
     "status": 200,
