@@ -17,10 +17,8 @@ interface ToolPageProps {
 export default function ToolPage({ title, path, instructions, children, intro, narrow }: ToolPageProps) {
   return (
     <>
-      {instructions && <>
-        <JsonLd data={webAppSchema(SITE_URL + path, title, intro)} />
-        <JsonLd data={howToSchema(instructions)} />
-      </>}
+      <JsonLd data={webAppSchema(SITE_URL + path, title, intro)} />
+      {instructions && <JsonLd data={howToSchema(instructions)} />}
       <JsonLd data={breadcrumbSchema([
         { name: 'TokenRate', url: SITE_URL },
         { name: 'Tools', url: SITE_URL + '/tools' },

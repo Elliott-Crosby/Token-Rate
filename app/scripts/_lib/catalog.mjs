@@ -66,7 +66,15 @@ export function normalize(data, checkedAt, previous) {
     const record = {
       id: m.id, slug, name: suffix && !name.toLowerCase().includes(suffix) ? `${name} (${suffix})` : name,
       creator: creator.slug, canonical: m.canonical_slug || m.id, billing, variant,
-      ...price, context: limit(m.context_length), maxOutput: limit(m.top_provider?.max_completion_tokens),
+      ...price,
+      ...(m.pricing.overrides?.length ? {
+        bands: m.pricing.overrides.flatMap(o => {
+          const band = rates(o)
+          return band && limit(o.min_prompt_tokens) ? [{ threshold: o.min_prompt_tokens,
+            input: band.input, output: band.output, read: band.read, write: band.write }] : []
+        }).sort((a,b) => a.threshold - b.threshold),
+      } : {}),
+      context: limit(m.context_length), maxOutput: limit(m.top_provider?.max_completion_tokens),
       created: limit(m.created), quality: Number.isFinite(score) && score >= 0 ? score : null,
       inputs: m.architecture?.input_modalities ?? [], outputs: m.architecture?.output_modalities ?? [],
     }

@@ -1,0 +1,48 @@
+{
+  "slug": "workload-cost-benchmarks",
+  "category": "comparisons",
+  "title": "AI API costs for five workloads, from classification to coding",
+  "description": "At 10,000 calls, DeepSeek Flash 1214 costs $1.20 for modeled extraction versus $1.68 for Llama 3.1 8B. For coding the order reverses. See the break-even mix.",
+  "kind": "guide",
+  "pricingAsOf": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "readTime": "3 min read",
+  "sections": [
+    {
+      "heading": "Modeled cost per 10,000 calls",
+      "body": "We held input and billed output tokens constant across three OpenRouter listings for each job. These are price scenarios. We did not run the models or measure accuracy, retries or speed. The table includes no cache discounts, fees or extra attempts."
+    },
+    {
+      "heading": "Where the cheaper model changes",
+      "body": "[DeepSeek V4.1 Flash 1214](/models/deepseek-v4-1-flash-1214) cost $0.012 per million input and $0.12 per million output tokens. [Llama 3.1 8B Instruct](/models/llama-3-1-8b) cost $0.02 and $0.04. Flash saves $0.008 per million input but adds $0.08 per million output. The two prices meet at one output token for every ten input tokens.\n\nWith a 6,000-token prompt, the tie is at 600 billed output tokens. A 1,200-token patch favors Llama. A 200-token field extraction favors Flash. [Compare the coding preset](/tools/compare-prices?workload=coding&requests=10000&models=llama-3-1-8b,deepseek-v4-1-flash-1214) against current quotes."
+    },
+    {
+      "heading": "What would erase the savings?",
+      "body": "For extraction, Flash costs $1.20 against $1.68 for Llama. If every Llama call succeeds and 40% of Flash jobs need one equally priced retry before all succeed, both routes cost $1.68. Any final failures reduce the number of accepted tasks. The [cost per success worksheet](/blog/comparisons/compare-ai-models-cost-per-successful-task) lets you vary both assumptions."
+    },
+    {
+      "heading": "Reproduce the estimates",
+      "body": "[Claude Haiku 5.5](/models/claude-haiku-5-5) adds a third price structure at $0.10 input and $0.50 output per million. Multiply each token count by its corresponding rate, sum and divide by 100 for 10,000 calls. The CSV preserves listing IDs, revisions and the UTC observation. Actual token counts can differ for [identical text](/blog/fundamentals/tokenizer-comparison)."
+    },
+    {
+      "heading": "A separate test for accepted work",
+      "body": "The optional runner defines five small checks before execution. It compares extracted invoice fields, a classification label, a constrained incident summary, a single-line JavaScript repair and an ordered JSON object against expected answers. It never executes returned code. These checks test exact constraints and reject some valid alternatives. They are separate from the illustrative token budgets above.\n\nFor each selected model the runner sends identical prompts at temperature zero with a 512-token output cap and allows one repeat after a failed check. It records provider, returned model, usage, reported cost, latency and acceptance per attempt. Each task has one fixture per repetition. Divide the full reported spend, including failed attempts, by accepted tasks. Missing billing data prevents a cost claim."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenRouter usage accounting",
+      "url": "https://openrouter.ai/docs/cookbook/administration/usage-accounting"
+    },
+    {
+      "label": "OpenRouter model catalog",
+      "url": "https://openrouter.ai/api/v1/models"
+    }
+  ],
+  "relatedSlugs": [
+    "ai-price-report-2026-12",
+    "ai-model-routing-cost-analysis",
+    "compare-ai-models-cost-per-successful-task"
+  ],
+  "faq": []
+}

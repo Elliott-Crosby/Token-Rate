@@ -1,0 +1,44 @@
+[
+  {
+    "day": "2027-01-01",
+    "kind": "Price increase",
+    "text": "Google lists Gemini 3.8 Flash Standard at $1.50 input and $7.50 output per million, double its December rates.",
+    "source": "https://aistudio.google.com/docs/pricing",
+    "verified": "2026-12-24"
+  },
+  {
+    "day": "2027-01-12",
+    "kind": "Cache pricing",
+    "text": "Google schedules Gemini 4 cache writes at 1.25× the tier’s input rate.",
+    "source": "https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes",
+    "verified": "2026-12-24"
+  },
+  {
+    "day": "2026-12-11",
+    "kind": "Launch",
+    "text": "OpenAI introduced GPT-6.3 Astra.",
+    "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "verified": "2026-12-24"
+  },
+  {
+    "day": "2026-12-21",
+    "kind": "Launch",
+    "text": "Anthropic released Claude Sonnet 5.6 and Opus 5.6.",
+    "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "verified": "2026-12-24"
+  },
+  {
+    "day": "2027-01-14",
+    "kind": "Retirement",
+    "text": "OpenAI lists January 14 for the direct GPT-4o mini shutdown. Check routed availability separately.",
+    "source": "https://developers.openai.com/api/docs/deprecations",
+    "verified": "2026-12-24"
+  },
+  {
+    "day": "2027-03-01",
+    "kind": "Price increase",
+    "text": "GPT-6.2 Sol and Astra Ultrafast pricing moves from 3× to 6× Standard on March 1 Pacific time. Standard traffic is unaffected.",
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "verified": "2026-12-24"
+  }
+]

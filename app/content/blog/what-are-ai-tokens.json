@@ -7,7 +7,7 @@
   "tldr": "A token is a chunk of text processed by a model, not necessarily a word. Tokenization varies by model and language. For billing, use the provider's measured input and output counts whenever possible.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-10",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "tokens",
     "tokenization",
@@ -35,7 +35,7 @@
     },
     {
       "heading": "Why estimates differ",
-      "body": "A words-to-tokens estimate is useful before a request, but it is never a substitute for measured usage. Providers use their own tokenizers and may account for message structure, system instructions, images or tool definitions differently. A one-thousand-word English draft is often several hundred more tokens than its word count, but the exact number depends on content and model."
+      "body": "A words-to-tokens estimate is useful before a request, but it is never a substitute for measured usage. Providers use their own tokenizers and may account for message structure, system instructions, images or tool definitions differently. A one-thousand-word English draft is often several hundred more tokens than its word count, but the exact number depends on content and model.\n\nIn our [tokenizer comparison](/blog/fundamentals/tokenizer-comparison), all three tokenizers agreed on a 53-token English passage. They differed by 55 tokens on four lines of numeric data."
     },
     {
       "heading": "Input and output have separate roles",

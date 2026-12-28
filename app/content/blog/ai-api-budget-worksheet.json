@@ -30,7 +30,7 @@
     },
     {
       "heading": "Add a realistic range",
-      "body": "Create low, expected and high cases. In the high case, use a longer conversation or document, more active users and a measured retry allowance. If 10% of calls repeat at the same average cost, the $240 base case becomes roughly $264. A small number of long-context requests may require a separate line rather than one broad multiplier."
+      "body": "Create low, expected and high cases. In the high case, use a longer conversation or document, more active users and a measured retry allowance. If 10% of calls repeat at the same average cost, the $240 base case becomes roughly $264. A small number of long-context requests may require a separate line rather than one broad multiplier.\n\nFor a longer prompt, start with the [retrieval workload](/tools/api-cost-estimator?workload=rag) and vary the number of passages."
     },
     {
       "heading": "Include everything else",
@@ -55,5 +55,6 @@
       "answer": "Base the buffer on observed variation in token length, traffic and retries. There is no universal percentage that fits every product."
     }
   ],
-  "ctaText": "Use the TokenRate calculator alongside your provider's usage export to make the calculation reproducible."
+  "ctaText": "Use the TokenRate calculator alongside your provider's usage export to make the calculation reproducible.",
+  "updatedAt": "2026-12-24"
 }

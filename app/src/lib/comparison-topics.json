@@ -1,5 +1,35 @@
 [
   {
+    "slug": "claude-sonnet-5-6-vs-claude-opus-5-6",
+    "title": "Claude Sonnet 5.6 vs Claude Opus 5.6",
+    "modelSlugs": ["claude-sonnet-5-6", "claude-opus-5-6"]
+  },
+  {
+    "slug": "gpt-6-3-astra-vs-claude-opus-5-6",
+    "title": "GPT-6.3 Astra vs Claude Opus 5.6",
+    "modelSlugs": ["gpt-6-3-astra", "claude-opus-5-6"]
+  },
+  {
+    "slug": "claude-haiku-5-5-vs-deepseek-v4-1-flash",
+    "title": "Claude Haiku 5.5 vs DeepSeek V4.1 Flash",
+    "modelSlugs": ["claude-haiku-5-5", "deepseek-v4-1-flash"]
+  },
+  {
+    "slug": "gemini-4-hydrogen-vs-gemini-4-carbon",
+    "title": "Gemini 4 Hydrogen vs Gemini 4 Carbon",
+    "modelSlugs": ["gemini-4-hydrogen", "gemini-4-carbon"]
+  },
+  {
+    "slug": "gpt-6-3-astra-vs-gpt-6-2-sol",
+    "title": "GPT-6.3 Astra vs GPT-6.2 Sol",
+    "modelSlugs": ["gpt-6-3-astra", "gpt-6-2-sol"]
+  },
+  {
+    "slug": "gemini-3-5-flash-vs-gemini-3-5-flash-lite",
+    "title": "Gemini 3.5 Flash vs Flash Lite",
+    "modelSlugs": ["gemini-3-5-flash", "gemini-3-5-flash-lite"]
+  },
+  {
     "slug": "claude-sonnet-5-vs-opus-4-8",
     "title": "Claude Sonnet 5 vs Claude Opus 4.8",
     "modelSlugs": [
@@ -25,7 +55,7 @@
   },
   {
     "slug": "cheapest-ai-models",
-    "title": "Lowest base token costs for a sample request",
+    "title": "Cheapest LLM APIs for a sample request",
     "modelSlugs": [
       "llama-3-1-8b",
       "gemini-1-5-flash",

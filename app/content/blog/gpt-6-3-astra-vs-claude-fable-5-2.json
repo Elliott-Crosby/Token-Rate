@@ -65,5 +65,6 @@
     "gpt-6-3-astra-vs-gemini-4-carbon",
     "gpt-6-2-sol-vs-claude-sonnet-5-5",
     "openai-vs-anthropic-api-pricing"
-  ]
+  ],
+  "updatedAt": "2026-12-24"
 }

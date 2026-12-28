@@ -4,11 +4,12 @@ import { buildMetadata, SITE_URL } from '@/lib/seo'
 import ToolPage from '@/components/ToolPage'
 import RelatedPages from '@/components/RelatedPages'
 import TokenToUsdClient from './TokenToUsdClient'
+import { calculatorRates, MODELS_UPDATED_AT } from '@/lib/models'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Token to USD Calculator — Convert AI Tokens to Dollars',
+  title: 'Token to USD Calculator — AI Tokens to Dollars',
   description:
-    'Convert tokens to USD across AI models. Compare a single token count or enter input and output usage separately to estimate your total API cost.',
+    'Convert AI tokens to USD from 1K to 1 billion tokens and beyond. Compare GPT, Claude and Gemini rates or enter input and output counts for a request.',
   path: '/tools/token-to-usd',
 })
 
@@ -30,10 +31,15 @@ const HOW_TO_STEPS = [
 export default function TokenToUsdPage() {
   return (
     <ToolPage title="Token to USD calculator" path="/tools/token-to-usd"
-      intro="Price a request from its input and output token counts."
+      intro="See what one million tokens cost at each model’s input or output rate. Choose Input + output to price both parts of a request."
       instructions={{ name: "Token to USD calculator", description: "Estimate the USD cost of input and output tokens across AI models.",
         url: SITE_URL + '/tools/token-to-usd', totalTime: 'PT30S', steps: HOW_TO_STEPS }}>
-      <TokenToUsdClient />
+      <TokenToUsdClient models={calculatorRates} checkedAt={MODELS_UPDATED_AT} />
+      <section className="site-section">
+        <h2>How much do 1 billion tokens cost?</h2>
+        <p>At an example price of $2 per million input tokens, a billion input tokens cost $2,000. If 800 million are input and 200 million are output at $10 per million, the total is $1,600 + $2,000 = $3,600.</p>
+        <p className="site-meta">These are aggregate volumes across requests. Select 1B above for separate input and output estimates at each model’s base rates.</p>
+      </section>
       <details className="site-disclosure">
         <summary>How the estimate works</summary>
         <p>Multiply input and output tokens by their respective rates per million, add the two amounts, then divide by one million.</p>

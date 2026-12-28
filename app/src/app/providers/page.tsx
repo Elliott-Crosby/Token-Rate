@@ -6,17 +6,17 @@ import RelatedPages from '@/components/RelatedPages'
 import SitePage from '@/components/SitePage'
 
 export const metadata = buildMetadata({
-  title: 'Model Creators — OpenRouter Rates',
-  description: 'Find model lineups and OpenRouter prices by creator.',
+  title: 'LLM API Pricing by Model Creator',
+  description: 'Browse OpenRouter token prices by creator, including OpenAI, Anthropic, Google and DeepSeek. Compare model families and sample request costs.',
   path: '/providers',
 })
 
 export default function ProvidersIndex() {
   const counts = new Map<string, number>()
   for (const model of ALL_MODELS) counts.set(model.providerSlug, (counts.get(model.providerSlug) ?? 0) + 1)
-  const pages = PROVIDERS.map(provider => {
+  const pages = PROVIDERS.filter(provider => counts.has(provider.slug)).map(provider => {
     const count = counts.get(provider.slug) ?? 0
-    const description = count ? `${count} ${count === 1 ? 'model' : 'models'}` : 'No current listings'
+    const description = `${count} ${count === 1 ? 'model' : 'models'}`
     return { href: `/providers/${provider.slug}`, label: provider.name, description }
   })
   return (

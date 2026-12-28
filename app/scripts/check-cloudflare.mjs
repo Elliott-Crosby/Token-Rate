@@ -31,6 +31,7 @@ for (const url of urls) {
   checks.push(async () => {
     const response = await get(path)
     assert.equal(response.status, 200, path)
+    assert.doesNotMatch(response.headers.get('x-robots-tag') ?? '', /noindex/i, path)
     const html = await response.text()
     assert.ok(html.includes(`rel="canonical" href="${url}"`), `${path} canonical`)
     assert.ok(html.includes('<title>') && html.includes('name="description"'), `${path} metadata`)
@@ -56,6 +57,12 @@ async function run(tasks) {
 }
 
 await run(checks)
+for (const path of ['/index.txt', '/models.txt', '/tools/token-to-usd.txt', '/indexnow-manifest.json']) {
+  const response = await get(path)
+  assert.equal(response.status, 200, path)
+  assert.match(response.headers.get('x-robots-tag') ?? '', /noindex/i, path)
+  await response.body.cancel()
+}
 assert.ok(images.size > 1, 'Expected per-route social images')
 await run([...images].map(path => async () => {
   const response = await get(path)
@@ -68,10 +75,11 @@ await run([...images].map(path => async () => {
 }))
 const key = readFileSync('out/tokenrate-indexnow-key.txt', 'utf8').trim()
 const keyFile = new URL(indexNowKeyUrl(key)).pathname.slice(1)
-for (const file of ['sitemap.xml', 'robots.txt', 'pricing.csv', 'tokenrate-indexnow-key.txt', keyFile, 'indexnow-manifest.json']) {
+for (const file of ['sitemap.xml', 'robots.txt', 'pricing.csv', 'price-index.csv', 'research/tokenizers/counts.csv', 'research/tokenizers/samples.json',
+  'research/tokenizers/measure.py', 'research/workloads-2026-12.csv', 'research/benchmark.mjs', 'tokenrate-indexnow-key.txt', keyFile, 'indexnow-manifest.json']) {
   const response = await get('/' + file)
   assert.equal(response.status, 200, file)
-  if (file === 'pricing.csv') assert.match(response.headers.get('content-disposition'), /attachment/)
+  if (file.endsWith('.csv') || file.startsWith('research/')) assert.match(response.headers.get('content-disposition'), /attachment/)
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), readFileSync('out/' + file), file)
 }
 const indexNow = await get('/api/indexnow')

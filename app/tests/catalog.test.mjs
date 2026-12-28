@@ -84,7 +84,7 @@ test('CSV includes only cleared direct prices, escapes formulas and quotes, pres
   assert.ok(csv.includes(direct.checkedAt))
   assert.throws(()=>pricingCsv([direct,direct]))
   assert.throws(()=>pricingCsv([{...direct,output:NaN}]))
-  assert.equal(pricingCsv(routes).split('\r\n').length,routes.filter(r=>r.channel==='Direct').length+2)
+  assert.equal(pricingCsv(routes).split('\r\n').length,routes.filter(r=>r.channel==='Direct' && r.source==='https://models.dev/api.json').length+2)
 })
 
 test('a budget equal to the price per million buys a million whole tokens', () => {

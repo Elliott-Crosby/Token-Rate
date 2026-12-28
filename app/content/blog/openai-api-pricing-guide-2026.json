@@ -3,11 +3,11 @@
   "category": "providers",
   "kind": "guide",
   "title": "OpenAI API Pricing: Estimate a Real Request",
-  "description": "Read OpenAI's model price sheet and calculate text usage while accounting for caching, batch and reasoning.",
+  "description": "Compare GPT token prices on OpenRouter and calculate the cost of a 2,000-token prompt and 500-token reply. Check caching, batch and reasoning charges.",
   "tldr": "OpenAI quotes separate model-specific input and output rates. Use the exact API model ID and measured usage; cached input, batch processing and reasoning can change the amount billed.",
   "readTime": "3 min read",
   "publishedAt": "2026-06-11",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "OpenAI",
     "API pricing",
@@ -39,7 +39,7 @@
     },
     {
       "heading": "Read the remaining line items",
-      "body": "Cached input can have a separate price. Batch jobs may qualify for reduced rates. Reasoning models may use billable reasoning tokens in output usage, and tools or multimodal input can have their own charges. Compare the API usage record with the full price sheet, not only the two headline token rates."
+      "body": "Cached input can have a separate price. Batch jobs may qualify for reduced rates. Reasoning models may use billable reasoning tokens in output usage, and tools or multimodal input can have their own charges. Compare the API usage record with the full price sheet, not only the two headline token rates.\n\nTest the [Astra price step](/blog/providers/gpt-6-3-astra-api-cost) and compare the [Sol and Luna routing example](/blog/comparisons/ai-model-routing-cost-analysis)."
     },
     {
       "heading": "Turn usage into a forecast",

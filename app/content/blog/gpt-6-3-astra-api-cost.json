@@ -6,7 +6,7 @@
   "title": "GPT-6.3 Astra API Pricing: Long Context, Batch and Reasoning Costs",
   "seoTitle": "GPT-6.3 Astra API Pricing: Reasoning & Batch Costs",
   "description": "Estimate the direct cost of GPT-6.3 Astra including long prompts, cache writes, batch and background processing.",
-  "tldr": "GPT-6.3 Astra’s OpenAI API standard pricing is $8 per million input tokens, $40 per million billable output tokens and $0.40 per million cached input tokens for requests at or below 272,000 input tokens. Above that threshold, OpenAI’s current official rate card lists $16 input and $80 output per million for Standard Long. Batch starts at $4/$20 for the short tier.",
+  "tldr": "GPT-6.3 Astra’s OpenAI API standard pricing is $8 per million input tokens, $40 per million billable output tokens and $0.40 per million cached input tokens for requests at or below 272,000 input tokens. Above that threshold, the December 17 table used $16 input and $80 output per million. The December 24 check puts Standard Long at $16 and $60. At 300,000 input and 10,000 output tokens that gives $5.40 per call. Batch starts at $4/$20 for the short tier.",
   "readTime": "4 min read",
   "publishedAt": "2026-12-17",
   "pricingAsOf": "2026-12-17",
@@ -54,5 +54,6 @@
   "relatedSlugs": [
     "gpt-6-3-astra-vs-claude-fable-5-2",
     "ai-model-routing-cost-analysis"
-  ]
+  ],
+  "updatedAt": "2026-12-24"
 }

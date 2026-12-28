@@ -1,0 +1,16 @@
+observed_utc,workload,model,revision,input,output,requests,modeled_usd
+2026-12-24T18:37:30.725Z,extraction,deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4.1-flash-20261214,8000,200,10000,1.200000
+2026-12-24T18:37:30.725Z,extraction,meta-llama/llama-3.1-8b-instruct,meta-llama/llama-3.1-8b-instruct,8000,200,10000,1.680000
+2026-12-24T18:37:30.725Z,extraction,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5-20261007,8000,200,10000,9.000000
+2026-12-24T18:37:30.725Z,classification,deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4.1-flash-20261214,400,10,10000,0.060000
+2026-12-24T18:37:30.725Z,classification,meta-llama/llama-3.1-8b-instruct,meta-llama/llama-3.1-8b-instruct,400,10,10000,0.084000
+2026-12-24T18:37:30.725Z,classification,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5-20261007,400,10,10000,0.450000
+2026-12-24T18:37:30.725Z,summary,deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4.1-flash-20261214,24000,800,10000,3.840000
+2026-12-24T18:37:30.725Z,summary,meta-llama/llama-3.1-8b-instruct,meta-llama/llama-3.1-8b-instruct,24000,800,10000,5.120000
+2026-12-24T18:37:30.725Z,summary,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5-20261007,24000,800,10000,28.000000
+2026-12-24T18:37:30.725Z,coding,deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4.1-flash-20261214,6000,1200,10000,2.160000
+2026-12-24T18:37:30.725Z,coding,meta-llama/llama-3.1-8b-instruct,meta-llama/llama-3.1-8b-instruct,6000,1200,10000,1.680000
+2026-12-24T18:37:30.725Z,coding,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5-20261007,6000,1200,10000,12.000000
+2026-12-24T18:37:30.725Z,json,deepseek/deepseek-v4.1-flash-1214,deepseek/deepseek-v4.1-flash-20261214,800,1000,10000,1.296000
+2026-12-24T18:37:30.725Z,json,meta-llama/llama-3.1-8b-instruct,meta-llama/llama-3.1-8b-instruct,800,1000,10000,0.560000
+2026-12-24T18:37:30.725Z,json,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5-20261007,800,1000,10000,5.800000

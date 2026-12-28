@@ -1,0 +1,24 @@
+[
+  {
+    "id": "google/gemini-3.8-flash",
+    "source": "https://aistudio.google.com/docs/pricing",
+    "verified": "2026-12-24",
+    "reviewAfter": "2027-01-31",
+    "rates": [
+      {
+        "from": "2026-12-24",
+        "input": 0.75,
+        "output": 3.75,
+        "read": 0.075,
+        "storage": 0.5
+      },
+      {
+        "from": "2027-01-01",
+        "input": 1.5,
+        "output": 7.5,
+        "read": 0.15,
+        "storage": 1
+      }
+    ]
+  }
+]

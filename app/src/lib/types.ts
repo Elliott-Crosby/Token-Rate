@@ -2,10 +2,13 @@ export type InputMode = 'money' | 'tokens' | 'characters'
 
 export interface ModelPricing {
   id: string
+  slug: string
   name: string
   provider: string
   inputPricePerToken: number
   outputPricePerToken: number
+  maxOutput?: number | null
+  bands?: import('./scenario.mjs').Quote['bands']
   contextLength?: number
   qualityIndex?: number        // Artificial Analysis, exact listing only
   isVariant?: boolean          // speed/preview tier or dated snapshot — deprioritised in sorts

@@ -1,21 +1,20 @@
 'use client'
 
 import { useState, useMemo, useEffect, useRef } from 'react'
-import { ALL_MODELS, MODELS_UPDATED_AT } from '@/lib/models'
+import WorkloadPicker, { useSharedScenario } from '@/components/WorkloadPicker'
+import type { CalculatorRates } from '@/lib/models'
 import { formatMoney } from '@/lib/conversions'
 import { track } from '@/lib/track'
 import Link from 'next/link'
 import { parseTokenCount, tokenCost } from '@/lib/token-cost.mjs'
 
-const MODELS = ALL_MODELS
-
-const PROVIDERS = [...new Set(MODELS.map(model => model.provider))].sort()
-
-const PRESETS = [1000, 10000, 100000, 1000000, 10000000]
+const PRESETS = [1_000, 10_000, 100_000, 1_000_000, 10_000_000, 1_000_000_000]
+const compact = new Intl.NumberFormat('en-US', { notation: 'compact' })
 
 type SortKey = 'name' | 'provider' | 'input' | 'output' | 'total'
 
-export default function TokenToUsdClient() {
+export default function TokenToUsdClient({ models, checkedAt }: { models: CalculatorRates; checkedAt: string }) {
+  const providers = useMemo(() => [...new Set(models.map(m => m.provider))].sort(), [models])
   const [tokens, setTokens] = useState('1,000,000')
   const [mode, setMode] = useState<'single' | 'combined'>('single')
   const [inputTokens, setInputTokens] = useState('2,000')
@@ -25,6 +24,12 @@ export default function TokenToUsdClient() {
   const [sortKey, setSortKey] = useState<SortKey>('input')
   const [sortAsc, setSortAsc] = useState(true)
 
+  useSharedScenario(w => {
+    setMode('combined')
+    setInputTokens(String(w.input))
+    setOutputTokens(String(w.output))
+    setSortKey('total')
+  })
   const count = parseTokenCount(tokens)
   const inputCount = mode === 'single' ? count : parseTokenCount(inputTokens)
   const outputCount = mode === 'single' ? count : parseTokenCount(outputTokens)
@@ -44,7 +49,7 @@ export default function TokenToUsdClient() {
 
   const rows = useMemo(() => {
     const q = search.trim().toLowerCase()
-    let list = MODELS
+    let list = models
     if (provider !== 'All') list = list.filter((m) => m.provider === provider)
     if (q) list = list.filter((m) => m.name.toLowerCase().includes(q) || m.provider.toLowerCase().includes(q))
 
@@ -56,14 +61,14 @@ export default function TokenToUsdClient() {
         case 'provider':
           return dir * (a.provider.localeCompare(b.provider) || a.name.localeCompare(b.name))
         case 'input':
-          return dir * (a.inputPricePerMillion - b.inputPricePerMillion)
+          return dir * (a.input - b.input)
         case 'output':
-          return dir * (a.outputPricePerMillion - b.outputPricePerMillion)
+          return dir * (a.output - b.output)
         case 'total':
-          return dir * (tokenCost(inputCount ?? 0, outputCount ?? 0, a.inputPricePerMillion, a.outputPricePerMillion) - tokenCost(inputCount ?? 0, outputCount ?? 0, b.inputPricePerMillion, b.outputPricePerMillion))
+          return dir * (tokenCost(inputCount ?? 0, outputCount ?? 0, a.input, a.output) - tokenCost(inputCount ?? 0, outputCount ?? 0, b.input, b.output))
       }
     })
-  }, [search, provider, sortKey, sortAsc, inputCount, outputCount])
+  }, [models, search, provider, sortKey, sortAsc, inputCount, outputCount])
 
   function toggleSort(key: SortKey) {
     if (sortKey === key) {
@@ -103,6 +108,10 @@ export default function TokenToUsdClient() {
             }}>{option.label}</button>
           ))}
         </div>
+        {mode === 'combined' && <WorkloadPicker embedded apply={w => {
+          setInputTokens(String(w.input))
+          setOutputTokens(String(w.output))
+        }} />}
         <div className="grid gap-3 sm:grid-cols-2">
           {tokenFields.map(field => (
             <label key={field.id} className="grid gap-1 text-sm font-semibold">
@@ -118,49 +127,55 @@ export default function TokenToUsdClient() {
             {PRESETS.map(value => <button type="button" key={value} aria-pressed={count === value} onClick={() => {
               setTokens(value.toLocaleString('en-US'))
               interacted.current = true
-            }}>{value >= 1_000_000 ? `${value / 1_000_000}M` : `${value / 1000}K`}</button>)}
+            }}>{compact.format(value)}</button>)}
           </div>
+        )}
+        {mode === 'single' && count === 1_000_000_000 && (
+          <p className="site-meta">One billion tokens across requests cost 1,000 times the listed price per million. For mixed usage, enter separate totals under Input + output.</p>
         )}
         {!valid && <p id="token-count-help" role="alert" className="text-sm text-red-700 dark:text-red-300">Enter a whole number of tokens, zero or more.</p>}
       </div>
       <div>
+        <p className="site-meta mb-3">Base rates for aggregate totals. <Link className="site-action" href="/blog/fundamentals/tokenizer-comparison">See measured token counts</Link> · <Link className="site-action" href={valid && mode === 'combined' ? '/tools/compare-prices?models=claude-haiku-5-5,gpt-6-luna&input=' + inputCount + '&output=' + outputCount : '/tools/compare-prices'}>Compare models per request</Link> · <Link className="site-action" href="/changes">Price history</Link></p>
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <input type="search" className="site-control" aria-label="Search models" placeholder="Search models"
             value={search} onChange={event => setSearch(event.target.value)} />
           <select className="site-control" aria-label="Filter by creator" value={provider} onChange={event => setProvider(event.target.value)}>
             <option value="All">All creators</option>
-            {PROVIDERS.map(name => <option key={name}>{name}</option>)}
+            {providers.map(name => <option key={name}>{name}</option>)}
           </select>
           <span className="site-meta ml-auto" role="status">{rows.length} models</span>
         </div>
-        <table className="site-data" aria-label="Token costs">
-          <thead><tr>{columns.map(({ key, label, style }) => (
-            <th key={key} scope="col" className={style} aria-sort={sortKey === key ? (sortAsc ? 'ascending' : 'descending') : 'none'}>
-              <button type="button" onClick={() => toggleSort(key)}>
-                {label}{sortKey === key && <span aria-hidden="true"> {sortAsc ? '↑' : '↓'}</span>}
-              </button>
-            </th>
-          ))}</tr></thead>
-          <tbody>{rows.map(model => {
-            const inputCost = tokenCost(inputCount ?? 0, 0, model.inputPricePerMillion, 0)
-            const outputCost = tokenCost(0, outputCount ?? 0, 0, model.outputPricePerMillion)
-            return (
-              <tr key={model.slug}>
-                <th scope="row" className="text-left">
-                  <Link href={`/models/${model.slug}`} className="hover:underline" prefetch={false}>{model.name}</Link>
-                  <small className="block font-normal text-[var(--site-muted)]">${model.inputPricePerMillion}/1M in · ${model.outputPricePerMillion}/1M out</small>
-                </th>
-                <td className="hidden sm:table-cell">{model.provider}</td>
-                <td className="site-in whitespace-nowrap text-right">{valid ? formatMoney(inputCost, 4) : '—'}</td>
-                <td className="site-out whitespace-nowrap text-right">{valid ? formatMoney(outputCost, 4) : '—'}</td>
-                {mode === 'combined' && <td className="whitespace-nowrap text-right font-semibold">{valid ? formatMoney(inputCost + outputCost, 4) : '—'}</td>}
-              </tr>
-            )
-          })}</tbody>
-        </table>
+        <div className="site-data-scroll">
+          <table className="site-data token-costs" aria-label="Token costs">
+            <thead><tr>{columns.map(({ key, label, style }) => (
+              <th key={key} scope="col" className={style} aria-sort={sortKey === key ? (sortAsc ? 'ascending' : 'descending') : 'none'}>
+                <button type="button" onClick={() => toggleSort(key)}>
+                  {label}{sortKey === key && <span aria-hidden="true"> {sortAsc ? '↑' : '↓'}</span>}
+                </button>
+              </th>
+            ))}</tr></thead>
+            <tbody>{rows.map(model => {
+              const inputCost = tokenCost(inputCount ?? 0, 0, model.input, 0)
+              const outputCost = tokenCost(0, outputCount ?? 0, 0, model.output)
+              return (
+                <tr key={model.slug}>
+                  <th scope="row" className="text-left">
+                    <Link href={`/models/${model.slug}`} className="hover:underline" prefetch={false}>{model.name}</Link>
+                    <small className="block font-normal text-[var(--site-muted)]">${model.input}/1M in · ${model.output}/1M out</small>
+                  </th>
+                  <td className="hidden sm:table-cell">{model.provider}</td>
+                  <td className="site-in whitespace-nowrap text-right">{valid ? formatMoney(inputCost, 4) : '—'}</td>
+                  <td className="site-out whitespace-nowrap text-right">{valid ? formatMoney(outputCost, 4) : '—'}</td>
+                  {mode === 'combined' && <td className="whitespace-nowrap text-right font-semibold">{valid ? formatMoney(inputCost + outputCost, 4) : '—'}</td>}
+                </tr>
+              )
+            })}</tbody>
+          </table>
+        </div>
         {!rows.length && <p className="site-meta">No matching models. <button className="site-action" type="button" onClick={() => { setSearch(''); setProvider('All') }}>Clear filters</button></p>}
         <p className="site-meta">
-          {mode === 'single' ? 'Input and output are separate estimates.' : 'Total combines input and output costs.'} OpenRouter base rates checked <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time>.
+          {mode === 'single' ? 'Input and output are separate estimates.' : 'Total combines input and output costs.'} OpenRouter base rates checked <time dateTime={checkedAt}>{checkedAt}</time>.
         </p>
       </div>
     </div>

@@ -226,7 +226,9 @@ export default function ConverterClient({ providerGroups, checkedAt }: { provide
                 onClick={event => toggleHighlight(model.id, event.currentTarget)}>
                 <th className="model" scope="row" role="rowheader">
                   <button type="button" aria-pressed={selected}>{model.name}</button>
-                  <small>{model.provider}</small>
+                  <small>{model.provider} · <a href={`/models/${model.slug}`}
+                    aria-label={`${model.name} pricing and history`} className="site-action"
+                    onClick={event => event.stopPropagation()}>Pricing ↗</a></small>
                 </th>
                 <td className="tier" role="cell"><span className={tier === 'flagship' ? 'frontier' : undefined}>{TIER_LABELS[tier]}</span></td>
                 <td className="quality" role="cell" title={score == null ? undefined : `${qualitySource} quality score`}>

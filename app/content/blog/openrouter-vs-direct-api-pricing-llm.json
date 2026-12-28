@@ -7,7 +7,7 @@
   "tldr": "OpenRouter says it passes through inference pricing without a markup, while charging fees when credits are purchased. Compare the exact route and fees with a direct provider account, then test reliability and feature support.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-28T16:55:00.000Z",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "OpenRouter",
     "API routing",
@@ -35,7 +35,7 @@
     },
     {
       "heading": "Compare the same model and route",
-      "body": "Take a real usage sample with input and output counts. Price it using the exact OpenRouter route and the exact direct provider model. Check whether automatic routing can change provider or model behavior. Do not compare a discounted cached or batch direct rate against a standard routed inference rate without stating the difference."
+      "body": "Take a real usage sample with input and output counts. Price it using the exact OpenRouter route and the exact direct provider model. Check whether automatic routing can change provider or model behavior. Do not compare a discounted cached or batch direct rate against a standard routed inference rate without stating the difference.\n\nUse the [model directory](/models) to match listing IDs. A change in the [OpenRouter index](/changes) can reflect routing even when a direct price stays flat."
     },
     {
       "heading": "Operational differences matter",

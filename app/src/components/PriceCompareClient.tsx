@@ -1,6 +1,8 @@
 'use client'
 
 import { useEffect, useMemo, useState } from 'react'
+import WorkloadCalculator from './WorkloadCalculator'
+import { useSharedScenario } from './WorkloadPicker'
 import type { ProviderGroup } from '@/lib/types'
 import { detectTier, TIER_LABELS } from '@/lib/tier'
 import { formatNumber, formatTokenRate } from '@/lib/conversions'
@@ -16,6 +18,9 @@ export default function PriceCompareClient({ providerGroups }: { providerGroups:
   })), [providerGroups])
   const models = useMemo(() => groups.flatMap(group => group.models), [groups])
   const selected = useMemo(() => models.filter(model => selectedIds.has(model.id)), [models, selectedIds])
+  useSharedScenario(w => {
+    if (w.models.length) setSelectedIds(new Set(models.filter(m => w.models.includes(m.slug)).map(m => m.id)))
+  })
   const current = groups.find(group => group.name === provider)
   const choices = current?.models.filter(model => model.name.toLowerCase().includes(query.trim().toLowerCase()))
   const currentSelected = current?.models.filter(model => selectedIds.has(model.id)) ?? []
@@ -119,6 +124,10 @@ export default function PriceCompareClient({ providerGroups }: { providerGroups:
           </table>
         )}
       </section>
+      {selected.length > 0 && <WorkloadCalculator showLink={false} models={selected.map(m => ({
+        name: m.name, slug: m.slug, input: m.inputPricePerToken * 1e6, output: m.outputPricePerToken * 1e6,
+        context: m.contextLength, maxOutput: m.maxOutput, bands: m.bands,
+      }))} />}
     </div>
   )
 }

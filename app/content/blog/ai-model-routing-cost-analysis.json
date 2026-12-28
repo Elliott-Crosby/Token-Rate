@@ -55,5 +55,6 @@
     "mistral-5-flash-api-cost",
     "claude-haiku-5-5-vs-gpt-6-luna",
     "gpt-6-3-astra-api-cost"
-  ]
+  ],
+  "updatedAt": "2026-12-24"
 }

@@ -8,9 +8,9 @@ import { catalogEntry } from './ModelTable'
 import styles from './directory.module.css'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'AI Model Pricing Comparison — All LLMs Side-by-Side',
+  title: 'LLM API Pricing Comparison per Million Tokens',
   description:
-    'Explore OpenRouter base token rates. Compare input/output token costs, context windows, and capabilities across Claude, GPT, Gemini, Llama, DeepSeek, Mistral, Grok and more.',
+    `Compare input and output prices per million tokens for ${ALL_MODELS.length} OpenRouter listings. Check context limits, price history and direct provider rates.`,
   path: '/models',
 })
 
@@ -27,7 +27,7 @@ export default function ModelsIndex() {
       ])} />
       <div className={styles.directory}>
         <div className={styles.heading}>
-          <h1>Models</h1>
+          <h1>LLM API pricing</h1>
           <div className="flex flex-wrap gap-x-4 gap-y-1">
             <Link className={styles.compare} href="/providers">Creators</Link>
             <Link className={styles.compare} href="/tools/compare-prices">Compare prices <span aria-hidden="true">→</span></Link>

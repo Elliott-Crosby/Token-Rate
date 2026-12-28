@@ -1,3 +1,4 @@
+import schedules from '../../content/scheduled-prices.json' with { type: 'json' }
 import { fetchData, rates, source } from './catalog.mjs'
 
 export const directSource = 'https://models.dev/api.json'
@@ -38,8 +39,19 @@ export function endpoints(m, data, checkedAt) {
   })
 }
 
+// Suppress premature community changes. Official observations keep the actual review day.
+export function applySchedules(rows, checkedAt) {
+  return rows.map(r => {
+    const schedule = schedules.find(s => s.id === r.id && r.channel === 'Direct')
+    const rate = schedule?.rates.findLast(p => p.from <= checkedAt.slice(0,10))
+    if (!rate || checkedAt.slice(0,10) > schedule.reviewAfter || (r.input === rate.input && r.output === rate.output && r.read === rate.read)) return r
+    return { ...r, input:rate.input, output:rate.output, read:rate.read, write:null,
+      checkedAt:schedule.verified, source:schedule.source }
+  })
+}
+
 // Optional lookups never overwrite a failed fetch with zero or a fresh timestamp.
-export async function collectRoutes(models, prior = []) {
+export async function collectRoutes(models, prior = [], checkedAt = new Date().toISOString()) {
   const eligible = models.filter(m => !m.id.includes(':'))
   const active = new Set(eligible.map(m => m.id))
   const fallback = prior.filter(r => active.has(r.id))
@@ -64,5 +76,5 @@ export async function collectRoutes(models, prior = []) {
     }
   }
   console.log(rows.length, 'routes;', failures, 'endpoint requests unavailable')
-  return rows
+  return applySchedules(rows, checkedAt)
 }

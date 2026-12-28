@@ -20,6 +20,10 @@ export const ALL_MODELS = catalog.models.map(m => ({
   qualityIndex: m.quality ?? undefined,
 }))
 export type ModelData = typeof ALL_MODELS[number]
+// Send only the public fields used by the simple calculators to the browser.
+export const calculatorRates = ALL_MODELS.map(({ name, slug, provider, input, output, context, maxOutput, bands }) =>
+  ({ name, slug, provider, input, output, context, maxOutput, bands }))
+export type CalculatorRates = typeof calculatorRates
 export const getModelBySlug = (slug: string) => ALL_MODELS.find(m => m.slug === slug)
 export const getModelsByProvider = (slug: string) => ALL_MODELS.filter(m => m.creator === slug)
 export function getRelatedModels(model: ModelData) {

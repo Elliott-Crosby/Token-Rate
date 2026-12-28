@@ -1,0 +1,11 @@
+{
+  "English": "The morning train stopped just outside the station. A passenger across the aisle folded her newspaper and looked up. When the doors finally opened, she handed me the page with the crossword. Someone had filled in every answer except the name of the river we had just crossed.",
+  "API docs": "POST /v1/orders accepts a JSON object with a nonempty items array. Send an Idempotency-Key header with each request. On HTTP 429, wait for the number of seconds in Retry-After, then retry with the same key. A successful response returns HTTP 201 and an order_id.",
+  "Python": "def totals_by_region(orders):\n    totals = {}\n    for order in orders:\n        if order[\"status\"] != \"paid\":\n            continue\n        region = order.get(\"region\", \"unknown\")\n        totals[region] = totals.get(region, 0) + order[\"cents\"]\n    return totals",
+  "JavaScript": "function totalsByRegion(orders) {\n  const totals = new Map();\n  for (const order of orders) {\n    if (order.status !== \"paid\") continue;\n    const region = order.region ?? \"unknown\";\n    totals.set(region, (totals.get(region) ?? 0) + order.cents);\n  }\n  return totals;\n}",
+  "JSON compact": "{\"invoice\":\"INV-2026-0047\",\"currency\":\"USD\",\"paid\":false,\"items\":[{\"sku\":\"L-17\",\"quantity\":3,\"unit_price\":12.5},{\"sku\":\"B-02\",\"quantity\":2,\"unit_price\":6.75}],\"total\":51}",
+  "JSON indented": "{\n  \"invoice\": \"INV-2026-0047\",\n  \"currency\": \"USD\",\n  \"paid\": false,\n  \"items\": [\n    {\n      \"sku\": \"L-17\",\n      \"quantity\": 3,\n      \"unit_price\": 12.5\n    },\n    {\n      \"sku\": \"B-02\",\n      \"quantity\": 2,\n      \"unit_price\": 6.75\n    }\n  ],\n  \"total\": 51\n}",
+  "Numbers": "2026-03-01,00471,138.27,0.014,-12.50\n2026-03-02,00472,149.93,0.021,+11.66\n2026-03-03,00473,152.12,0.019,+2.19\n2026-03-04,00474,139.62,0.023,-12.50",
+  "Spanish": "El tren de la mañana se detuvo justo antes de llegar a la estación. Una pasajera al otro lado del pasillo dobló el periódico y levantó la vista. Cuando por fin se abrieron las puertas, me dio la página del crucigrama. Alguien había escrito todas las respuestas salvo el nombre del río que acabábamos de cruzar.",
+  "Japanese": "朝の列車は駅の手前で止まった。通路の向こうに座っていた女性が新聞を折り畳んで顔を上げた。ようやくドアが開くと、彼女はクロスワードのページを私にくれた。たった今渡った川の名前以外は、すべての答えが書き込まれていた。"
+}

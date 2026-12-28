@@ -20,6 +20,7 @@ jobs:
           node-version: '22'
       - run: node scripts/build-models.mjs
       - run: node scripts/blog-generator.mjs --report
+      - run: node scripts/monthly-report.mjs
       - run: node scripts/build-blog-catalog.mjs
       - run: node --test tests/*.test.mjs
       - name: Save validated snapshot and report
@@ -27,4 +28,7 @@ jobs:
           git config user.name "TokenRate ModelBot"
           git config user.email "bot@tokenrate.dev"
           git add src/lib/catalog.json content/routes.json content/history.json content/blog/text-workload-price-report.json src/lib/blog-catalog.generated.ts
+          for draft in content/blog-drafts/ai-price-report-*.json; do
+            if [ -f "$draft" ]; then git add "$draft"; fi
+          done
           git diff --cached --quiet || (git commit -m "Refresh pricing observations and workload report" && git push)

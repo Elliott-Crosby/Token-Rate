@@ -55,5 +55,6 @@
     "gpt-6-3-astra-vs-claude-fable-5-2",
     "gpt-6-2-sol-vs-claude-sonnet-5-5",
     "claude-haiku-5-5-long-context-pricing"
-  ]
+  ],
+  "updatedAt": "2026-12-24"
 }

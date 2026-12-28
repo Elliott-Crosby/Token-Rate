@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react'
+import ArticleTool from './ArticleTool'
+import ResearchData from './ResearchData'
 import Link from 'next/link'
 import type { BlogPost, ComparisonTable } from '@/lib/blog-types'
 
@@ -8,7 +10,7 @@ function renderLinks(text: string) {
   const segments: ReactNode[] = []
   let offset = 0
   for (const match of text.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)) {
-    if (!/^\/(?!\/)[a-z0-9/-]+$|^https:\/\//i.test(match[2])) continue
+    if (!/^\/(?!\/)[a-z0-9/-]+(?:\?[a-z0-9=&,._%-]+)?$|^https:\/\//i.test(match[2])) continue
     segments.push(text.slice(offset, match.index))
     segments.push(<Link key={match.index} href={match[2]}>{match[1]}</Link>)
     offset = match.index + match[0].length
@@ -22,9 +24,10 @@ export function ArticleTable({ table, label, highlightFirstRow = false }: {
   highlightFirstRow?: boolean
 }) {
   return (
-    <div className={label ? "site-data-scroll my-3" : "site-data-scroll"} tabIndex={label ? 0 : undefined} role={label ? 'region' : undefined} aria-label={label}>
-      <table className="site-data" style={label ? { minWidth: Math.max(24, table.columns.length * 6) + "rem" } : undefined}>
-        {table.caption && <caption className="site-meta pb-2 text-left">{table.caption}</caption>}
+    <>{(table.caption || table.columns.length > 3) && <div className="site-meta pb-2">{table.caption}{table.columns.length > 3 && <span className="sm:hidden">{table.caption && ' · '}Scroll for all columns →</span>}</div>}
+    <div className={label ? "site-data-scroll my-3" : "site-data-scroll"} tabIndex={0} role="region" aria-label={label ?? table.caption}>
+      <table className={table.columns.length > 3 ? 'site-data article-table' : 'site-data'} style={label || table.columns.length > 4 ? { minWidth: Math.max(24, table.columns.length * 6) + "rem" } : undefined}>
+        {table.caption && <caption className="sr-only">{table.caption}</caption>}
         <thead>
           <tr>{table.columns.map((column, index) => <th key={index} scope="col" className={index ? 'text-right' : undefined}>{column}</th>)}</tr>
         </thead>
@@ -36,7 +39,7 @@ export function ArticleTable({ table, label, highlightFirstRow = false }: {
           </tr>
         ))}</tbody>
       </table>
-    </div>
+    </div></>
   )
 }
 
@@ -60,10 +63,14 @@ export default function ArticleBody({ post }: { post: BlogPost }) {
   return (
     <>
       <article className="site-stack site-prose min-w-0">
-        {post.sections.map(section => (
+        {post.pricingAsOf === '2026-12-17' && post.sections.some(s => s.body.includes('272,000')) &&
+          <aside className="site-note">Historical tables below retain the December 17 figures. On December 24, <a href="https://developers.openai.com/api/docs/pricing">OpenAI’s Standard sheet</a> listed different output rates above 272,000 input tokens. Per million output tokens, Luna was $0.75, GPT-6.2 Sol was $15 and GPT-6.3 Astra was $60. <Link href="/blog/providers/openai-api-pricing-guide-2026">Check the price bands</Link>.</aside>}
+        {post.sections.map((section, i) => (
           <section className="site-section min-w-0" key={section.heading}>
             <h2>{section.heading}</h2>
             {section.body.split(/\n\n+/).map((block, index) => renderBlock(block, section.heading, index))}
+            <ArticleTool slug={post.slug} index={i} />
+            <ResearchData post={post} index={i} />
           </section>
         ))}
       </article>
@@ -78,7 +85,7 @@ export default function ArticleBody({ post }: { post: BlogPost }) {
           ))}</ul>
           {post.pricingAsOf && <p className="site-meta">
             Pricing snapshot from <time dateTime={post.pricingAsOf}>{articleDate.format(new Date(post.pricingAsOf))}</time>.
-            {' Workload calculations are TokenRate scenarios. No firsthand performance measurements were used.'}
+            {' Costs are modeled. No model performance was measured.'}
           </p>}
         </section>
       ) : null}

@@ -25,19 +25,6 @@ export const metadata: Metadata = {
   },
   description:
     'Free AI token calculator with OpenRouter prices. Convert between money, tokens, and characters across model listings — and estimate API costs. No sign-up.',
-  keywords: [
-    'AI token calculator',
-    'AI pricing comparison',
-    'AI pricing updated daily',
-    'current LLM pricing',
-    'Claude Opus 4.8 pricing',
-    'GPT-5 pricing',
-    'Gemini pricing',
-    'tokens to dollars',
-    'AI API cost',
-    'LLM pricing',
-    'tokens per dollar',
-  ],
   authors: [{ name: 'Elliott Crosby', url: 'https://tokenrate.dev/about#author' }],
   creator: 'Elliott Crosby',
   openGraph: {

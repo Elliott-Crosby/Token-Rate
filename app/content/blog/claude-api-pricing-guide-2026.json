@@ -3,11 +3,12 @@
   "category": "providers",
   "kind": "guide",
   "title": "Claude API Pricing: How to Calculate Your Bill",
-  "description": "Read Anthropic's current model rates, cache and batch rules, then estimate a Claude request from measured usage.",
+  "seoTitle": "Claude API Pricing — Haiku, Sonnet & Opus Costs",
+  "description": "Compare Claude Haiku, Sonnet and Opus prices per million tokens on OpenRouter. See a sample request and learn how cache and batch charges affect your bill.",
   "tldr": "Claude models have separate input and output rates. The exact model and billing features matter: prompt cache writes, cache reads, batch processing and long context can affect the final cost.",
   "readTime": "3 min read",
   "publishedAt": "2026-06-11",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "Claude",
     "Anthropic",
@@ -31,7 +32,7 @@
     },
     {
       "heading": "Account for cache and batch",
-      "body": "Anthropic separates cache creation and cache read billing from ordinary input. Repeated context may save money only when the cache is actually hit. Its batch feature can change eligible processing rates. Add these categories from the usage report rather than charging all input at one price."
+      "body": "Anthropic separates cache creation and cache read billing from ordinary input. Repeated context may save money only when the cache is actually hit. Its batch feature can change eligible processing rates. Add these categories from the usage report rather than charging all input at one price.\n\nUse the [Haiku threshold calculator](/blog/providers/claude-haiku-5-5-long-context-pricing) to price a prompt just above 100,000 tokens."
     },
     {
       "heading": "Compare models on your tasks",

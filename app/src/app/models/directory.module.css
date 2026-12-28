@@ -13,7 +13,7 @@
 }
 
 .heading, .toolbar { justify-content: space-between; }
-.heading { margin-bottom: 19px; }
+.heading { margin-bottom: 19px; flex-wrap: wrap; }
 .heading h1 {
   font-size: clamp(28px, 4vw, 38px);
   font-weight: 700;

@@ -1,7 +1,9 @@
+import WorkloadCalculator from '@/components/WorkloadCalculator'
+import { MODELS_UPDATED_AT } from '@/lib/models'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { ALL_COMPARISONS, exampleCost, getComparisonBySlug, getComparisonModels } from '@/lib/comparisons'
+import { ALL_COMPARISONS, workloadQuote, getComparisonBySlug, getComparisonModels } from '@/lib/comparisons'
 import { articlePath, getArticleLinks, getComparisonArticle, getComparisonArticles, getLinkedAnalysis } from '@/lib/blog'
 import type { BlogPost } from '@/lib/blog-types'
 import { buildMetadata, SITE_URL } from '@/lib/seo'
@@ -23,11 +25,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: article.seoTitle ?? article.title,
     description: article.description,
     path: articlePath(article),
+    article,
   })
   const comp = getComparisonBySlug(slug)
   if (!comp) return {}
   return buildMetadata({
-    title: comp.title, noIndex: comp.noIndex,
+    title: comp.title.includes(' vs ') ? comp.title + ' Pricing' : comp.title, noIndex: comp.noIndex,
     description: comp.description,
     path: `/compare/${slug}`,
   })
@@ -41,13 +44,6 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
   if (!comparison) notFound()
 
   const models = getComparisonModels(comparison)
-  const [least, next] = [...models].sort((a, b) => exampleCost(a) - exampleCost(b))
-  const cheapest = next && exampleCost(least) < exampleCost(next) ? least.slug : undefined
-  const markers = Object.fromEntries(models.map(model => [
-    model.slug, [
-      ...(cheapest === model.slug ? ['Lowest blended cost'] : []),
-    ],
-  ]))
   const url = `https://tokenrate.dev/compare/${slug}`
 
   return (
@@ -59,17 +55,14 @@ export default async function ComparePage({ params }: { params: Promise<{ slug: 
       ])} />
       <SitePage title={comparison.title} intro={comparison.description}
         action={<Link className="site-action" href="/tools/compare-prices">Compare prices →</Link>}
-        meta={<p className="site-meta">OpenRouter · Base token rates</p>}>
+        meta={<p className="site-meta">OpenRouter · Base token rates · Checked <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time> UTC</p>}>
         <div className="site-stack">
-          <section className="site-section">
-            <h2>Cost for 1,000 input and 300 output tokens</h2>
-            <p className="site-prose">{comparison.verdict || 'No current rates for this pair.'}</p>
-          </section>
+          {models.length >= 2 && <WorkloadCalculator models={models.map(workloadQuote)} />}
           <section className="site-section">
             <h2>Pricing and specs</h2>
-            {models.length > 0 && <ModelTable models={models} markers={markers} />}
+            {models.length > 0 && <ModelTable models={models} />}
             {comparison.missing.map(slug => <p className="site-meta" key={slug}>No quote · <Link className="site-action" href={`/models/${slug}`}>{slug}</Link></p>)}
-            {cheapest && <p className="site-meta">Blended cost assumes 3 output tokens per 10 input tokens.</p>}
+            <p className="site-meta">Tiers group model names. <Link className="site-action" href="/about">Sources and methodology</Link></p>
           </section>
           <RelatedPages title="Related pricing analysis" pages={getLinkedAnalysis("/compare/" + slug)} />
           <Link className="site-action" href="/compare">All comparisons →</Link>

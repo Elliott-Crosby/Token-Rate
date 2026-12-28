@@ -1,0 +1,28 @@
+sample,model,characters,words,tokens,tokens_per_word,characters_per_token,relative_tokens,usd_per_million,input_usd
+English,openai/gpt-4o-mini,275,48,53,1.1042,5.1887,1.0,0.15,0.00000795
+English,qwen/qwen3-32b,275,48,53,1.1042,5.1887,1.0,0.08,0.00000424
+English,deepseek/deepseek-v3.2,275,48,53,1.1042,5.1887,1.0,0.26,0.00001378
+API docs,openai/gpt-4o-mini,262,44,62,1.4091,4.2258,1.0,0.15,0.0000093
+API docs,qwen/qwen3-32b,262,44,67,1.5227,3.9104,1.0806,0.08,0.00000536
+API docs,deepseek/deepseek-v3.2,262,44,67,1.5227,3.9104,1.0806,0.26,0.00001742
+Python,openai/gpt-4o-mini,259,26,63,2.4231,4.1111,1.0,0.15,0.00000945
+Python,qwen/qwen3-32b,259,26,62,2.3846,4.1774,0.9841,0.08,0.00000496
+Python,deepseek/deepseek-v3.2,259,26,64,2.4615,4.0469,1.0159,0.26,0.00001664
+JavaScript,openai/gpt-4o-mini,270,35,72,2.0571,3.75,1.0,0.15,0.0000108
+JavaScript,qwen/qwen3-32b,270,35,71,2.0286,3.8028,0.9861,0.08,0.00000568
+JavaScript,deepseek/deepseek-v3.2,270,35,75,2.1429,3.6,1.0417,0.26,0.0000195
+JSON compact,openai/gpt-4o-mini,170,1,61,61.0,2.7869,1.0,0.15,0.00000915
+JSON compact,qwen/qwen3-32b,170,1,69,69.0,2.4638,1.1311,0.08,0.00000552
+JSON compact,deepseek/deepseek-v3.2,170,1,62,62.0,2.7419,1.0164,0.26,0.00001612
+JSON indented,openai/gpt-4o-mini,262,29,102,3.5172,2.5686,1.0,0.15,0.0000153
+JSON indented,qwen/qwen3-32b,262,29,111,3.8276,2.3604,1.0882,0.08,0.00000888
+JSON indented,deepseek/deepseek-v3.2,262,29,103,3.5517,2.5437,1.0098,0.26,0.00002678
+Numbers,openai/gpt-4o-mini,146,4,87,21.75,1.6782,1.0,0.15,0.00001305
+Numbers,qwen/qwen3-32b,146,4,142,35.5,1.0282,1.6322,0.08,0.00001136
+Numbers,deepseek/deepseek-v3.2,146,4,87,21.75,1.6782,1.0,0.26,0.00002262
+Spanish,openai/gpt-4o-mini,310,56,73,1.3036,4.2466,1.0,0.15,0.00001095
+Spanish,qwen/qwen3-32b,310,56,86,1.5357,3.6047,1.1781,0.08,0.00000688
+Spanish,deepseek/deepseek-v3.2,310,56,86,1.5357,3.6047,1.1781,0.26,0.00002236
+Japanese,openai/gpt-4o-mini,106,1,91,91.0,1.1648,1.0,0.15,0.00001365
+Japanese,qwen/qwen3-32b,106,1,82,82.0,1.2927,0.9011,0.08,0.00000656
+Japanese,deepseek/deepseek-v3.2,106,1,77,77.0,1.3766,0.8462,0.26,0.00002002

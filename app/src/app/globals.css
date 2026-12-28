@@ -86,6 +86,8 @@ html.dark { color-scheme: dark; }
   padding: 5px 6px;
 }
 @media (max-width: 620px) {
+  .token-costs { font-size: 12px; }
+  .token-costs tbody th { min-width: 85px; }
   .calculator-mast .calculator-width { width: calc(100% - 26px); }
   .calculator-mast nav { font-size: 12px; }
 }
@@ -167,7 +169,8 @@ html.dark { color-scheme: dark; }
   .site-page, .site-footer { width: calc(100% - 26px); }
   .site-page { padding-top: 20px; }
   .site-data :is(th, td) { padding-inline: 5px; }
-  .site-example-table td { font-size: 12px; }
+  .site-example-table { font-size: 12px; }
+  .site-example-table thead th { overflow-wrap: normal; }
   .site-compare-table, .site-compare-table tbody { display: block; }
   .site-compare-table { border-top: 1px solid var(--site-rule); }
   .site-compare-table thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
@@ -184,6 +187,13 @@ html.dark { color-scheme: dark; }
 }
 
 .site-stack > * { min-width: 0; }
+@media (max-width: 639px) {
+  .site-prose .site-data tr > :first-child { position: sticky; left: 0; max-width: 31vw; background: var(--site-field); }
+  .site-prose .site-data thead tr > :first-child { background: var(--site-soft); }
+  .article-table tr > :first-child { width: 29vw; }
+  .article-table tr > :not(:first-child) { min-width: 5rem; }
+  .index-plot text { font-size: 17px; }
+}
 .site-stack { grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
 .rate-table { min-width: 670px; }
 .rate-table td.text-right { white-space: nowrap; }

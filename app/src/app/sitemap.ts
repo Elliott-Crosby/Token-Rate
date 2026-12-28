@@ -4,7 +4,9 @@ import { ALL_COMPARISONS } from '@/lib/comparisons'
 import { articlePath, getAllBlogPosts, getComparisonArticles } from '@/lib/blog'
 import { CATEGORIES } from '@/lib/categories'
 import { SITE_URL } from '@/lib/seo'
-import { changes, observations } from '@/lib/history'
+import { observations } from '@/lib/history'
+import { TOOLS } from '@/lib/tools'
+import { guideModels } from '@/lib/guide-models'
 
 function entry(path: string, lastModified?: string) {
   return { url: SITE_URL + path, ...(lastModified ? { lastModified } : {}) }
@@ -18,9 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const comparisons = ALL_COMPARISONS.filter(c => !c.noIndex)
   return [
     ...['/about','/contact','/privacy','/terms','/tools','/advertise'].map(path => entry(path)),
-    ...['','/models','/providers','/tools/words-to-tokens','/tools/token-to-usd',
-      '/tools/api-cost-estimator','/tools/compare-prices'].map(path => entry(path, latest)),
-    entry('/changes', changes[0]?.at ?? observations[0]?.at),
+    ...['','/models','/providers', ...TOOLS.map(tool => tool.href)].map(path => entry(path, latest)),
+    entry('/changes', observations.at(-1)?.at),
     entry('/blog', newest(posts.map(p => p.updatedAt ?? p.publishedAt))),
     entry('/compare', newest([
       ...comparisons.map(c => c.updatedAt),
@@ -37,7 +38,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const list = posts.filter(p => p.category === c.slug)
       return list.length ? [entry('/blog/' + c.slug, newest(list.map(p => p.updatedAt ?? p.publishedAt)))] : []
     }),
-    ...posts.map(p => entry(`/blog/${p.category}/${p.slug}`, p.updatedAt ?? p.publishedAt)),
+    ...posts.map(p => entry(articlePath(p), newest([
+      p.updatedAt ?? p.publishedAt, ...guideModels(p.slug).map(m => m.updatedAt),
+    ]))),
   ]
 }
 export const dynamic = 'force-static'

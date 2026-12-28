@@ -7,7 +7,7 @@
   "tldr": "For ordinary English prose, 1,000 words is often roughly 1,300–1,700 tokens. It is only a planning range. Code, lists, other languages and the chosen tokenizer can move the number substantially.",
   "readTime": "3 min read",
   "publishedAt": "2026-02-05",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "word count",
     "token estimate"
@@ -30,7 +30,7 @@
     },
     {
       "heading": "Why a word count misses billable text",
-      "body": "Your API input includes more than the visible user prompt. System instructions, conversation history, retrieved passages, tool definitions and formatting may all be sent and billed. The model's output adds another count with a separate rate. A document of 1,000 words is therefore not the whole request."
+      "body": "Your API input includes more than the visible user prompt. System instructions, conversation history, retrieved passages, tool definitions and formatting may all be sent and billed. The model's output adds another count with a separate rate. A document of 1,000 words is therefore not the whole request.\n\nOur [nine-sample study](/blog/fundamentals/tokenizer-comparison) counted 53 tokens in 48 English words and 73 to 86 in a 56-word Spanish translation. Neither ratio is a reliable document-wide constant."
     },
     {
       "heading": "Measure before a large run",

@@ -1,0 +1,60 @@
+{
+  "slug": "tokenizer-comparison",
+  "category": "fundamentals",
+  "title": "How GPT-4o mini, Qwen3 and DeepSeek tokenize the same text",
+  "description": "All three tokenizers counted 53 tokens in one English passage. On the same four rows of numbers, counts ranged from 87 to 142. Download all 27 measurements.",
+  "kind": "guide",
+  "pricingAsOf": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "readTime": "3 min read",
+  "sections": [
+    {
+      "heading": "Raw token counts by sample",
+      "body": "We encoded nine short strings separately with the GPT-4o mini, Qwen3-32B and DeepSeek-V3.2 tokenizers. These are exact counts for the strings as supplied, before chat templates, role markers or tools. The final row adds the nine independent counts."
+    },
+    {
+      "heading": "What a space costs in JSON",
+      "body": "Adding two-space indentation and line breaks to the same invoice raised the count from 61 to 102 for GPT-4o mini, 69 to 111 for Qwen and 62 to 103 for DeepSeek. Compact serialization saved 38% to 40% of the indented input. At a million identical invoices, 41 fewer GPT-4o mini tokens per invoice would save $6.15 in uncached input.\n\nThe four-character rule in the [text estimator](/tools/words-to-tokens) gives 66 tokens for both our API documentation and indented JSON. Both contain 262 characters. The GPT tokenizer counted 62 for the documentation and 102 for the JSON. For a recurring job, sample the serialized payload that actually leaves your application."
+    },
+    {
+      "heading": "Why fewer tokens can still cost more",
+      "body": "Qwen used 79 more tokens than GPT across these samples. The numeric rows alone account for 55 of that difference. Yet Qwen had the lowest modeled input cost because its routed rate was $0.08 per million, against $0.15 for GPT and $0.26 for DeepSeek. The table prices one million repetitions of the full set, with each string billed independently."
+    },
+    {
+      "heading": "Reproduce the measurements",
+      "body": "Download the script and samples together. With Python 3.12, install tiktoken==0.12.0 and tokenizers==0.22.1, then run python measure.py. It uses OpenAI’s o200k_base encoding and pinned tokenizer files from the Qwen and DeepSeek repositories. The script verifies file hashes and disables added special tokens.\n\nEach character is one Unicode code point. A word is a whitespace-separated field, so the compact JSON and Japanese samples each count as one field. Tokens per word are useful for spaced prose only. Relative tokens divide each count by the GPT count for that same string. A value below one means fewer tokens."
+    },
+    {
+      "heading": "Scope and billing",
+      "body": "These original examples include one passage and two translations, two short functions, a documentation excerpt, numeric rows and two versions of one invoice. They cannot establish average rates for a language or a model family. We made no inference calls. A serving provider may add its own formatting. Check the actual usage record before [converting tokens to dollars](/tools/token-to-usd).\n\nThe prices use the December 24 OpenRouter listings for [GPT-4o mini](/models/gpt-4o-mini), [Qwen3-32B](/models/qwen3-32b) and [DeepSeek V3.2](/models/deepseek-v3-2). OpenAI lists January 14, 2027 for direct GPT-4o mini retirement. The pinned local measurement remains reproducible."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI tokenizer mapping",
+      "url": "https://github.com/openai/tiktoken/blob/main/tiktoken/model.py"
+    },
+    {
+      "label": "Qwen tokenizer",
+      "url": "https://huggingface.co/Qwen/Qwen3-32B/blob/9216db5781bf21249d130ec9da846c4624c16137/tokenizer.json"
+    },
+    {
+      "label": "DeepSeek tokenizer",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/tokenizer.json"
+    },
+    {
+      "label": "OpenAI deprecations",
+      "url": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+      "label": "OpenRouter model catalog",
+      "url": "https://openrouter.ai/api/v1/models"
+    }
+  ],
+  "relatedSlugs": [
+    "how-many-tokens-in-1000-words",
+    "what-are-ai-tokens",
+    "workload-cost-benchmarks"
+  ],
+  "faq": []
+}

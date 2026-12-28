@@ -7,7 +7,7 @@
   "tldr": "Some providers offer lower rates for asynchronous batch processing. OpenAI documents a 50% Batch API discount for eligible work, but the benefit depends on successful completion and your workflow's latency needs.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-23T01:08:22.357Z",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "batch API",
     "asynchronous processing"
@@ -34,7 +34,7 @@
     },
     {
       "heading": "Check the model and category",
-      "body": "OpenAI's Batch API documentation describes a 50% discount relative to standard synchronous API rates for eligible models and workloads. Other providers have their own batch rules. Check the current model, endpoint, turnaround window and pricing page before applying a blanket discount to all usage. Tool or non-text charges may follow different rules."
+      "body": "OpenAI's Batch API documentation describes a 50% discount relative to standard synchronous API rates for eligible models and workloads. Other providers have their own batch rules. Check the current model, endpoint, turnaround window and pricing page before applying a blanket discount to all usage. Tool or non-text charges may follow different rules.\n\nFor the direct rates behind this example see the [OpenAI price bands](/blog/providers/openai-api-pricing-guide-2026) and [Claude batch prices](/blog/providers/claude-api-pricing-guide-2026)."
     },
     {
       "heading": "Example with a failure allowance",

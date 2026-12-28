@@ -27,6 +27,11 @@
   letter-spacing:-.045em;
   margin-bottom:15px;
 }
+#tr-mix .tr-intro {
+  margin:-7px 0 15px;
+  color:var(--site-muted);
+  font-size:13px;
+}
 #tr-mix .tr-entry {
   display:flex;
   align-items:center;

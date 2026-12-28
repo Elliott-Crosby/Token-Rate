@@ -2,12 +2,13 @@
 import Link from 'next/link'
 
 import { useState, useMemo, useEffect, useRef } from 'react'
-import { ALL_MODELS } from '@/lib/models'
+import type { CalculatorRates } from '@/lib/models'
 import { track } from '@/lib/track'
 
 import dynamic from 'next/dynamic'
 import { formatMoney } from '@/lib/conversions'
-import { tokenCost } from '@/lib/token-cost.mjs'
+import { requestCost } from '@/lib/scenario.mjs'
+import WorkloadPicker from '@/components/WorkloadPicker'
 const CachePanel = dynamic(() => import('./CachePanel'))
 
 function Slider({ label, value, min, max, step, onChange }: {
@@ -29,13 +30,15 @@ function Slider({ label, value, min, max, step, onChange }: {
   )
 }
 
-export default function ApiCostClient() {
+export default function ApiCostClient({ models }: { models: CalculatorRates }) {
   const [inputTokens, setInputTokens] = useState(500)
   const [outputTokens, setOutputTokens] = useState(300)
   const [requestsPerDay, setRequestsPerDay] = useState(1000)
 
   const [cacheOpen, setCacheOpen] = useState(false)
-  const requestsPerMonth = requestsPerDay * 30
+  const [upper, setUpper] = useState({ input:10000, output:5000, daily:100000 })
+  const [monthlyOverride, setMonthlyOverride] = useState<number | null>(null)
+  const requestsPerMonth = monthlyOverride ?? requestsPerDay * 30
 
   // Only count real slider interactions, not the default estimate on first paint.
   const interacted = useRef(false)
@@ -50,24 +53,32 @@ export default function ApiCostClient() {
   }, [inputTokens, outputTokens, requestsPerMonth])
 
   const results = useMemo(() =>
-    ALL_MODELS
+    models
       .map((m) => {
-        const monthly = requestsPerMonth * tokenCost(inputTokens, outputTokens, m.input, m.output)
+        const cost = requestCost(m, inputTokens, outputTokens)
+        const monthly = cost == null ? null : requestsPerMonth * cost
         return { model: m, monthly }
       })
-      .sort((a, b) => a.monthly - b.monthly),
-    [inputTokens, outputTokens, requestsPerMonth]
+      .sort((a, b) => (a.monthly ?? Infinity) - (b.monthly ?? Infinity)),
+    [models, inputTokens, outputTokens, requestsPerMonth]
   )
 
   return (
     <div className="site-stack">
       <div className="grid gap-4">
-        <Slider label="Input tokens per request" value={inputTokens} min={100} max={10000} step={100}
+        <WorkloadPicker apply={w => {
+          setUpper({ input:Math.max(w.input,10000), output:Math.max(w.output,5000), daily:Math.max(Math.ceil(w.requests/30),100000) })
+          setInputTokens(w.input)
+          setOutputTokens(w.output)
+          setRequestsPerDay(Math.round(w.requests / 30))
+          setMonthlyOverride(w.requests)
+        }} />
+        <Slider label="Input tokens per request" value={inputTokens} min={0} max={upper.input} step={1}
           onChange={value => { setInputTokens(value); interacted.current = true }} />
-        <Slider label="Output tokens per request" value={outputTokens} min={50} max={5000} step={50}
+        <Slider label="Output tokens per request" value={outputTokens} min={0} max={upper.output} step={1}
           onChange={value => { setOutputTokens(value); interacted.current = true }} />
-        <Slider label="Requests per day" value={requestsPerDay} min={100} max={100000} step={100}
-          onChange={value => { setRequestsPerDay(value); interacted.current = true }} />
+        <Slider label={monthlyOverride != null && monthlyOverride % 30 ? "Requests per day (rounded)" : "Requests per day"} value={requestsPerDay} min={0} max={upper.daily} step={1}
+          onChange={value => { setMonthlyOverride(null); setRequestsPerDay(value); interacted.current = true }} />
         <dl className="site-facts">
           <div><dt>Tokens / request</dt><dd>{(inputTokens + outputTokens).toLocaleString('en-US')}</dd></div>
           <div><dt>Requests / month</dt><dd>{requestsPerMonth.toLocaleString('en-US')}</dd></div>
@@ -86,11 +97,11 @@ export default function ApiCostClient() {
             <tr key={model.slug}>
               <th scope="row" className="text-left"><Link href={`/models/${model.slug}`} prefetch={false} className="hover:underline">{model.name}</Link></th>
               <td className="hidden sm:table-cell">{model.provider}</td>
-              <td className="site-in whitespace-nowrap text-right">{formatMoney(monthly, 2)}</td>
+              <td className="site-in whitespace-nowrap text-right">{monthly == null ? 'Over limit' : formatMoney(monthly, 2)}</td>
             </tr>
           ))}</tbody>
         </table>
-        <p className="site-meta">Based on a 30-day month and catalog rates. <Link className="site-action" href="/">Compare base rates →</Link></p>
+        <p className="site-meta">30 days per month. Includes listed prompt bands above each threshold. Excludes time-based rates and fees. <Link className="site-action" href="/">Compare base rates →</Link></p>
       </div>
     </div>
   )

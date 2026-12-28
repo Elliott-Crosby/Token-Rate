@@ -8,6 +8,7 @@
   "description": "See the confirmed January 1 Gemini 3.8 Flash rate change, cache storage costs and migration break-even calculations.",
   "tldr": "Gemini 3.8 Flash’s paid standard token rates are scheduled to double on January 1, 2027: input rises from $0.75 to $1.50 and output from $3.75 to $7.50 per million tokens. Cache rates and storage prices also increase. For unchanged token usage under that rate card, budget twice as much for the affected billing categories. Google’s published future rates were checked December 17, 2026.",
   "readTime": "4 min read",
+  "updatedAt": "2026-12-24",
   "publishedAt": "2026-12-17",
   "pricingAsOf": "2026-12-17",
   "tags": [

@@ -1,0 +1,126 @@
+{
+  "slug": "ai-price-report-2026-12",
+  "category": "comparisons",
+  "kind": "guide",
+  "publishedAt": "2026-12-24",
+  "pricingAsOf": "2026-12-24",
+  "title": "December 2026 AI API price report · Baseline",
+  "description": "The general market median fell from $11 to $10.50 per 10,000 calls while the same five models cost 0.24% more. See December 18–24 prices for five workloads.",
+  "readTime": "3 min read",
+  "faq": [],
+  "sections": [
+    {
+      "heading": "What changed for a fixed workload",
+      "body": "Only DeepSeek V4 Pro moved in the fixed group. Its input price rose from $0.84347 to $0.87894 per million while output fell from $1.5381 to $1.5146. That matters most when prompts are long and answers short. The largest proportional move in our fixed basket was for document extraction (+0.61%). At one million calls that changes the estimate by $55.81. The general market median went from $11 to $10.5. Listings can enter or leave that median. Use the fixed series for budget changes on unchanged models.\n\ndeepseek/deepseek-v4.1-flash-1214 moved from $1.72 to $0.48 per 10,000 general calls (-72.09%). deepseek/deepseek-v4.1-flash moved from $1.94 to $3.07 per 10,000 general calls (+58.25%). meta-llama/llama-3.1-8b-instruct moved from $0.74 to $0.32 per 10,000 general calls (-56.76%)."
+    },
+    {
+      "heading": "Which listings were cheapest?",
+      "body": "The dated Flash 1214 listing and the Flash alias moved in opposite directions. Record the full model ID before using a past quote in a forecast. The [workload study](/blog/comparisons/workload-cost-benchmarks) shows why Flash 1214 leads on extraction but loses on coding.\n\nWe priced 10,000 uncached calls on 244 paid, unsuffixed text-output listings with text input, no listed request fee, at least 13,500 context and 1,500 output tokens. The table shows one minimum per workload on 2026-12-24, with ties resolved by catalog order. We did not test quality or latency. [Compare the extraction workload](/tools/compare-prices?workload=extraction&requests=10000&models=llama-3-1-8b,deepseek-v4-1-flash-1214) and check [cost per accepted task](/blog/comparisons/compare-ai-models-cost-per-successful-task) before switching."
+    },
+    {
+      "heading": "New and removed listings",
+      "body": "We observed 5 new unsuffixed listings and 5 confirmed removals. Listed examples include tencent/hy4.1-flash, anthropic/claude-opus-5.6, anthropic/claude-sonnet-5.6. Removed examples include nousresearch/hermes-4-405b, nvidia/nemotron-3-nano-30b-a3b, z-ai/glm-4.5. A removal requires two missing checks. Only provider notices establish retirement dates."
+    },
+    {
+      "heading": "Provider announcements",
+      "body": "2026-12-11 · OpenAI introduced GPT-6.3 Astra.\n\n2026-12-21 · Anthropic released Claude Sonnet 5.6 and Opus 5.6."
+    },
+    {
+      "heading": "Confirmed dates ahead",
+      "body": "2027-01-01 · The [Gemini 3.8 Flash schedule](/blog/providers/gemini-3-8-flash-price-change) doubles Standard token rates. At 10,000 general calls, that raises direct text charges from $18.75 to $37.50. On January 12 Google plans to charge 1.25× base input for [Gemini 4 cache writes](/blog/providers/gemini-4-api-pricing-comparison).\n\n2027-01-14 · OpenAI lists January 14 for the direct GPT-4o mini shutdown. Check routed availability separately.\n\n2027-03-01 · GPT-6.2 Sol and Astra Ultrafast pricing moves from 3× to 6× Standard on March 1 Pacific time. Standard traffic is unaffected."
+    },
+    {
+      "heading": "Coverage and method",
+      "body": "This report uses 7 daily observations from 2026-12-18 through 2026-12-24 UTC. This partial month establishes a baseline. There is no previous month to compare. The fixed mean uses the same five revisions on both dates. Market medians use all positive unsuffixed base quotes. For each listing multiply input and output counts by their respective USD rates per million, add, then divide by 100 for 10,000 calls. See the [AI API Price Index](/changes) for daily values, CSV and eligibility details."
+    }
+  ],
+  "comparison": {
+    "caption": "OpenRouter · USD for 10,000 calls · Fixed mean at start and end, market median and minimum at end",
+    "columns": [
+      "Workload",
+      "In / out",
+      "Start",
+      "End",
+      "Median",
+      "Lowest listing",
+      "Cost"
+    ],
+    "rows": [
+      [
+        "General usage",
+        "1000 / 300",
+        "$23.9378",
+        "$23.99464",
+        "$10.5",
+        "Llama 3.1 8B Instruct",
+        "$0.32"
+      ],
+      [
+        "Customer support chatbot",
+        "2000 / 300",
+        "$34.18474",
+        "$34.31252",
+        "$16",
+        "Llama 3.1 8B Instruct",
+        "$0.52"
+      ],
+      [
+        "Coding assistant",
+        "6000 / 1200",
+        "$116.24508",
+        "$116.61432",
+        "$51.84",
+        "Llama 3.1 8B Instruct",
+        "$1.68"
+      ],
+      [
+        "Document extraction",
+        "8000 / 200",
+        "$91.10276",
+        "$91.66088",
+        "$43",
+        "DeepSeek V4.1 Flash 1214",
+        "$1.2"
+      ],
+      [
+        "Autonomous agent",
+        "12000 / 1500",
+        "$191.41758",
+        "$192.19836",
+        "$90",
+        "Llama 3.1 8B Instruct",
+        "$3"
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "label": "Google AI Studio pricing",
+      "url": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "label": "OpenRouter model catalog",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "label": "Launch · 2026-12-11",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "label": "Launch · 2026-12-21",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "label": "Retirement · 2027-01-14",
+      "url": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
+      "label": "Price increase · 2027-03-01",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    }
+  ],
+  "relatedSlugs": [
+    "workload-cost-benchmarks",
+    "text-workload-price-report"
+  ]
+}

@@ -9,7 +9,7 @@ const previous = load('src/lib/catalog')
 const { data, checkedAt } = await fetchData(source)
 const catalog = normalize(data.data, checkedAt, previous)
 const history = observe(load('content/history', { samples: [], events: [] }), catalog, load('content/price-corrections'))
-const routes = await collectRoutes(catalog.models, load('content/routes', []))
+const routes = await collectRoutes(catalog.models, load('content/routes', []), checkedAt)
 
 const changes = { 'content/history': history, 'content/routes': routes, 'src/lib/catalog': catalog }
 for (const [name, value] of Object.entries(changes)) {

@@ -7,7 +7,7 @@
   "tldr": "Most text models quote separate input and output rates per million tokens. Apply each rate to its own usage count. Then account for caching, batch jobs, non-text inputs and other services shown on the provider's price sheet.",
   "readTime": "3 min read",
   "publishedAt": "2026-01-20",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "API pricing",
     "billing",
@@ -35,7 +35,7 @@
     },
     {
       "heading": "A complete text request",
-      "body": "Suppose a request uses 2,000 input and 500 output tokens, with hypothetical rates of $3 and $15 per million. The calculation is (2,000 × 3 + 500 × 15) / 1,000,000 = $0.0135. For 10,000 such requests, budget $135. This calculation is reproducible from a usage export and published price sheet."
+      "body": "Suppose a request uses 2,000 input and 500 output tokens, with hypothetical rates of $3 and $15 per million. The calculation is (2,000 × 3 + 500 × 15) / 1,000,000 = $0.0135. For 10,000 such requests, budget $135. This calculation is reproducible from a usage export and published price sheet.\n\nThe [workload study](/blog/comparisons/workload-cost-benchmarks) shows a case where the lower input rate loses once output exceeds a tenth of input."
     },
     {
       "heading": "Find the exact SKU",

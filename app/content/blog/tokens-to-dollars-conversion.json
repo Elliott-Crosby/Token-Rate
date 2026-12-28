@@ -7,7 +7,7 @@
   "tldr": "Multiply input tokens by the input price, output tokens by the output price, then divide each by one million and add them. A single total token count cannot give an exact bill when input and output have different rates.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-18",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "tokens",
     "API pricing",
@@ -39,7 +39,7 @@
     },
     {
       "heading": "Scale a request into a budget",
-      "body": "At 10,000 identical requests, the example costs $135 before discounts or other billable services. Use real usage samples, not only a best-case prompt. Conversation history can grow on later turns, and retries increase the number of requests. For a monthly forecast, multiply each observed token class by expected monthly request count before applying its rate."
+      "body": "At 10,000 identical requests, the example costs $135 before discounts or other billable services. Use real usage samples, not only a best-case prompt. Conversation history can grow on later turns, and retries increase the number of requests. For a monthly forecast, multiply each observed token class by expected monthly request count before applying its rate.\n\nTry the [support chatbot workload](/tools/api-cost-estimator?workload=support) for 60,000 monthly calls. See how [the same workload changes over time](/changes)."
     },
     {
       "heading": "Check billing exceptions",

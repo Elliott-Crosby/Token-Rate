@@ -26,15 +26,20 @@ export function articlePath(post: BlogPost): string {
 }
 
 export function getLinkedAnalysis(path: string) {
-  return ALL_BLOG_POSTS.filter(post => post.pricingAsOf && post.sections.some(section => section.body.includes('](' + path + ')')))
-    .map(post => ({ href: articlePath(post), label: post.title }))
+  return ALL_BLOG_POSTS.filter(post => post.sections.some(section => section.body.includes('](' + path + ')') || section.body.includes('](' + path + '?')))
+    .slice(0, 3).map(post => ({ href: articlePath(post), label: post.title }))
 }
 
 export function getArticleLinks(post: BlogPost, fallback: BlogPost[] = []) {
   const explicit = (post.relatedSlugs ?? []).flatMap(slug => ALL_BLOG_POSTS.find(item => item.slug === slug) ?? [])
-  const candidates = explicit.length < 3 ? [...explicit, ...fallback] : explicit
+  const topics = (p: BlogPost) => new Set((p.slug + ' ' + p.title + ' ' + (p.tags ?? []).join(' ')).toLowerCase()
+    .split(/[^a-z0-9]+/).filter(t => t.length > 2 && !['the','and','for','how','2026','api','cost','pricing','model','models','guide'].includes(t)))
+  const own = topics(post)
+  const ranked = fallback.map(item => ({ item, score: [...topics(item)].filter(t => own.has(t)).length }))
+    .filter(x => x.score > 0).sort((a,b) => b.score - a.score)
+  const candidates = [...explicit, ...ranked.map(x => x.item)]
   return [...new Map(candidates.filter(item => item.slug !== post.slug).map(item => [item.slug, item])).values()]
-    .slice(0, 4)
+    .slice(0, 3)
     .map(item => ({ href: articlePath(item), label: item.title }))
 }
 

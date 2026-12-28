@@ -7,7 +7,7 @@ import RelatedPages from '@/components/RelatedPages'
 import SitePage from '@/components/SitePage'
 
 export const metadata = buildMetadata({
-  title: 'AI Model Comparisons — Side-by-Side LLM Reviews',
+  title: 'LLM Cost Comparisons by Model and Workload',
   description: 'Compare AI models by pricing, context windows, and sample request costs.',
   path: '/compare',
 })

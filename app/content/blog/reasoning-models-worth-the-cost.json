@@ -7,7 +7,7 @@
   "tldr": "Compare models on cost per successful task, not headline token price alone. Reasoning models can consume extra output tokens; they are worth paying for when the improvement in correct outcomes exceeds that added cost.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-29T12:52:06.471Z",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "reasoning models",
     "evaluation",
@@ -31,7 +31,7 @@
   "sections": [
     {
       "heading": "Reasoning usage is easy to miss",
-      "body": "Some reasoning models spend tokens on internal reasoning as well as the visible answer. Provider usage accounting and output limits differ. Inspect the output or reasoning fields in actual responses, then price the billable usage according to the provider's current documentation."
+      "body": "Some reasoning models spend tokens on internal reasoning as well as the visible answer. Provider usage accounting and output limits differ. Inspect the output or reasoning fields in actual responses, then price the billable usage according to the provider's current documentation.\n\nCompare a fixed output allowance on [reasoning models](/compare/reasoning-models-compared?workload=coding)."
     },
     {
       "heading": "Build a representative test set",

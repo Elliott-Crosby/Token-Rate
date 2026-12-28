@@ -3,6 +3,7 @@ import { buildMetadata, SITE_URL } from '@/lib/seo'
 import ToolPage from '@/components/ToolPage'
 import RelatedPages from '@/components/RelatedPages'
 import ApiCostClient from './ApiCostClient'
+import { calculatorRates } from '@/lib/models'
 
 export const metadata: Metadata = buildMetadata({
   title: 'AI API Cost Estimator — Monthly Bill Calculator',
@@ -32,8 +33,9 @@ export default function ApiCostEstimatorPage() {
       intro="Estimate your monthly bill from request volume and tokens per request." narrow
       instructions={{ name: "Monthly API cost", description: "Project monthly API costs from token usage and request volume.",
         url: SITE_URL + '/tools/api-cost-estimator', totalTime: 'PT1M', steps: HOW_TO_STEPS }}>
-      <ApiCostClient />
+      <ApiCostClient models={calculatorRates} />
       <RelatedPages pages={[
+        { href: '/blog/building/ai-saas-cost-per-user-calculation', label: 'Estimate cost per active user' },
         { href: '/tools/token-to-usd', label: 'Price a single request' },
         { href: '/blog/building/ai-api-budget-worksheet', label: 'API budget worksheet' },
       ]} />

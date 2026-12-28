@@ -7,7 +7,7 @@
   "tldr": "A 200,000-token context window is a capacity limit, not a flat charge. You pay for tokens actually processed, subject to the model's billing rules and any long-context price tiers.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-22T10:00:00.000Z",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "context window",
     "long context",
@@ -39,7 +39,7 @@
     },
     {
       "heading": "Long input can change the rate",
-      "body": "Some provider price sheets distinguish requests above a context threshold or specify different rates for particular model modes. Before estimating a 100K-token document, inspect the exact model's current pricing notes, not just the headline input rate. Output, cache reads and non-text inputs may also have separate prices."
+      "body": "Some provider price sheets distinguish requests above a context threshold or specify different rates for particular model modes. Before estimating a 100K-token document, inspect the exact model's current pricing notes, not just the headline input rate. Output, cache reads and non-text inputs may also have separate prices.\n\nIn the [Haiku threshold example](/blog/providers/claude-haiku-5-5-long-context-pricing), a single additional token changes both rates. Compare [long-context listings](/compare/long-context-models-compared?workload=summary) on shorter documents too."
     },
     {
       "heading": "A 100K-token document example",

@@ -7,7 +7,7 @@
   "tldr": "Cost per active user = total monthly AI usage cost divided by monthly active users. For planning, calculate each feature's cost per request and multiply by requests per active user, including retries and expensive outliers.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-28T08:03:55.757Z",
-  "updatedAt": "2026-09-24",
+  "updatedAt": "2026-12-24",
   "tags": [
     "SaaS",
     "unit economics",
@@ -31,7 +31,7 @@
     },
     {
       "heading": "Price one feature at a time",
-      "body": "For each feature, record the exact model, average input tokens, average output tokens and per-million rates. Cost per request is (input × input rate + output × output rate) / 1,000,000. Multiply by calls per active user. For example, 20 calls at $0.01 each cost $0.20 per active user before other features."
+      "body": "For each feature, record the exact model, average input tokens, average output tokens and per-million rates. Cost per request is (input × input rate + output × output rate) / 1,000,000. Multiply by calls per active user. For example, 20 calls at $0.01 each cost $0.20 per active user before other features.\n\nUse the [support estimate](/tools/api-cost-estimator?workload=support) to price 20 calls each for 3,000 active users."
     },
     {
       "heading": "Include tails and failures",

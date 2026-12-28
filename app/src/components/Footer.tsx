@@ -7,6 +7,8 @@ export default function Footer() {
         <Link className="site-action" href="/changes">Price changes</Link>
       </div>
       <nav aria-label="Footer">
+        <Link href="/compare">Model comparisons</Link>
+        <Link href="/providers">Model creators</Link>
         <Link href="/blog/fundamentals/how-ai-api-pricing-works">Pricing guide</Link>
         <Link href="/about">About</Link>
         <Link href="/advertise">Advertise</Link>

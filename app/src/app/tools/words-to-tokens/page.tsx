@@ -1,13 +1,16 @@
+import { studyRows, tokenCsv } from '@/lib/research'
+import samples from '../../../../public/research/tokenizers/samples.json'
 import type { Metadata } from 'next'
 import { buildMetadata, SITE_URL } from '@/lib/seo'
 import ToolPage from '@/components/ToolPage'
 import RelatedPages from '@/components/RelatedPages'
 import WordsToTokensClient from './WordsToTokensClient'
+import { calculatorRates } from '@/lib/models'
 
 export const metadata: Metadata = buildMetadata({
   title: 'Words to Tokens Converter — Estimate AI Token Count Free',
   description:
-    'Paste any text to instantly estimate the AI token count. See how many tokens your text uses across GPT-4o, Claude, and Gemini models. Free, no login required.',
+    'Estimate tokens from words or characters and compare API costs. See English word count examples from a 100-word email to an 80,000-word novel.',
   path: '/tools/words-to-tokens',
 })
 
@@ -22,17 +25,22 @@ const HOW_TO_STEPS = [
   },
   {
     name: 'Compare costs across models',
-    text: 'See what the same text would cost as input on Claude, GPT-4o, Gemini, and other major AI models — side by side.',
+    text: 'Compare the estimated cost of the same text on Claude, GPT and Gemini models.',
   },
 ]
 
 export default function WordsToTokensPage() {
+  const rows = studyRows(tokenCsv)
+  const study = Object.entries(samples).map(([name,text]) => ({
+    name,text, counts: rows.filter(r => r[0] === name).map(r => Number(r[4])),
+  }))
+  const examples = ['claude-sonnet-5-6', 'claude-haiku-5-5', 'gpt-6-3-astra', 'gpt-4o-mini', 'gemini-4-carbon', 'gemini-3-5-flash']
   return (
     <ToolPage title="Words to tokens" path="/tools/words-to-tokens"
       intro="Estimate tokens and costs from pasted text. The estimate uses about four characters per English token. Code, emoji and other languages can vary widely." narrow
       instructions={{ name: "Words to tokens", description: "Estimate tokens in a piece of text and compare API costs.",
         url: SITE_URL + '/tools/words-to-tokens', totalTime: 'PT30S', steps: HOW_TO_STEPS }}>
-      <WordsToTokensClient />
+      <WordsToTokensClient study={study} models={calculatorRates.filter(m => examples.includes(m.slug))} />
       <details className="site-disclosure">
         <summary>English reference · about 0.75 words per token</summary>
         <table className="site-data">

@@ -1,0 +1,11 @@
+{
+  "general": { "label": "General usage", "input": 1000, "output": 300, "requests": 30000 },
+  "support": { "label": "Customer support chatbot", "input": 2000, "output": 300, "requests": 60000 },
+  "coding": { "label": "Coding assistant", "input": 6000, "output": 1200, "requests": 9000 },
+  "extraction": { "label": "Document extraction", "input": 8000, "output": 200, "requests": 30000 },
+  "summary": { "label": "Long-document summary", "input": 24000, "output": 800, "requests": 3000 },
+  "rag": { "label": "Retrieval (RAG)", "input": 5000, "output": 500, "requests": 30000 },
+  "agent": { "label": "Autonomous agent", "input": 12000, "output": 1500, "requests": 90000 },
+  "classification": { "label": "High-volume classification", "input": 400, "output": 10, "requests": 300000 },
+  "json": { "label": "Structured JSON generation", "input": 800, "output": 1000, "requests": 15000 }
+}

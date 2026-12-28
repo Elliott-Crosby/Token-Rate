@@ -10,6 +10,14 @@ export function tokenCost(inputTokens, outputTokens, inputRate, outputRate) {
   return (inputTokens * inputRate + outputTokens * outputRate) / 1_000_000
 }
 
+// Fraction of requests that must hit for prefix spend to equal ordinary input.
+// Only use when a miss is quoted as a full write and a hit is cheaper.
+export function cacheBreakEven(input, read, write) {
+  if (![input, read, write].every(n => Number.isFinite(n) && n >= 0)
+      || read >= input || write < input) return null
+  return (write - input) / (write - read)
+}
+
 // Rates are total USD per million tokens, including the base cost on a write.
 export function cachedCost(input, output, reusable, hit, inputRate, outputRate, read, write) {
   if (![input, output, reusable].every(n => Number.isSafeInteger(n) && n >= 0) || reusable > input ||
