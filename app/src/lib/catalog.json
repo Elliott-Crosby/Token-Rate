@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T12:24:07.585Z",
+  "checkedAt": "2026-12-28T15:11:17.925Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -37,8 +37,8 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Batch",
       "variant": true,
-      "input": 0.485,
-      "output": 1.466,
+      "input": 0.5,
+      "output": 1.337,
       "read": 0.015,
       "write": null,
       "write1h": null,
@@ -54,7 +54,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-24T12:58:58.099Z"
+      "updatedAt": "2026-12-28T15:11:17.925Z"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -586,35 +586,6 @@
       "read": 1.5,
       "write": 18.75,
       "write1h": 30,
-      "tiered": false,
-      "request": null,
-      "context": 200000,
-      "maxOutput": 32000,
-      "created": 1754411591,
-      "quality": null,
-      "inputs": [
-        "image",
-        "text",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
-      "id": "anthropic/claude-opus-4.1:batch",
-      "slug": "claude-opus-4-1-batch",
-      "name": "Claude Opus 4.1 (batch)",
-      "creator": "anthropic",
-      "canonical": "anthropic/claude-4.1-opus-20250805",
-      "billing": "Batch",
-      "variant": true,
-      "input": 7.5,
-      "output": 37.5,
-      "read": 0.75,
-      "write": 9.375,
-      "write1h": 15,
       "tiered": false,
       "request": null,
       "context": 200000,
@@ -2130,8 +2101,8 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Batch",
       "variant": true,
-      "input": 0.02,
-      "output": 0.115,
+      "input": 0.023,
+      "output": 0.135,
       "read": 0.001,
       "write": null,
       "write1h": null,
@@ -2148,7 +2119,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-27T12:24:07.585Z"
+      "updatedAt": "2026-12-28T15:11:17.925Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -2267,36 +2238,6 @@
       "updatedAt": "2026-12-18T00:06:49.802Z"
     },
     {
-      "id": "google/gemini-2.5-pro-preview",
-      "slug": "gemini-2-5-pro-preview",
-      "name": "Gemini 2.5 Pro Preview 06-05",
-      "creator": "google",
-      "canonical": "google/gemini-2.5-pro-preview-06-05",
-      "billing": "Standard",
-      "variant": true,
-      "input": 1.25,
-      "output": 10,
-      "read": 0.125,
-      "write": 0.375,
-      "write1h": null,
-      "tiered": true,
-      "request": null,
-      "context": 1048576,
-      "maxOutput": 65536,
-      "created": 1749137257,
-      "quality": null,
-      "inputs": [
-        "file",
-        "image",
-        "text",
-        "audio"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
       "id": "google/gemini-3-flash-preview",
       "slug": "gemini-3-flash-preview",
       "name": "Gemini 3 Flash Preview",
@@ -2388,35 +2329,6 @@
       "updatedAt": "2026-12-18T00:06:49.802Z"
     },
     {
-      "id": "google/gemini-3-pro-image-preview",
-      "slug": "gemini-3-pro-image-preview",
-      "name": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
-      "creator": "google",
-      "canonical": "google/gemini-3-pro-image-preview-20251120",
-      "billing": "Standard",
-      "variant": true,
-      "input": 2,
-      "output": 12,
-      "read": 0.2,
-      "write": 0.375,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 65536,
-      "maxOutput": 32768,
-      "created": 1763653797,
-      "quality": null,
-      "inputs": [
-        "image",
-        "text"
-      ],
-      "outputs": [
-        "image",
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
       "id": "google/gemini-3.1-flash-image",
       "slug": "gemini-3-1-flash-image",
       "name": "Nano Banana 2 (Gemini 3.1 Flash Image)",
@@ -2444,35 +2356,6 @@
         "text"
       ],
       "updatedAt": "2026-12-21T13:52:29.815Z"
-    },
-    {
-      "id": "google/gemini-3.1-flash-image-preview",
-      "slug": "gemini-3-1-flash-image-preview",
-      "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-      "creator": "google",
-      "canonical": "google/gemini-3.1-flash-image-preview-20260226",
-      "billing": "Standard",
-      "variant": true,
-      "input": 0.5,
-      "output": 3,
-      "read": null,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 65536,
-      "maxOutput": 58982,
-      "created": 1772119558,
-      "quality": null,
-      "inputs": [
-        "image",
-        "text"
-      ],
-      "outputs": [
-        "image",
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
     },
     {
       "id": "google/gemini-3.1-flash-lite",
@@ -2562,37 +2445,6 @@
         "text"
       ],
       "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
-      "id": "google/gemini-3.1-flash-lite-preview",
-      "slug": "gemini-3-1-flash-lite-preview",
-      "name": "Gemini 3.1 Flash Lite Preview",
-      "creator": "google",
-      "canonical": "google/gemini-3.1-flash-lite-preview-20260303",
-      "billing": "Standard",
-      "variant": true,
-      "input": 0.25,
-      "output": 1.5,
-      "read": 0.025,
-      "write": 0.0833333333333333,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 1048576,
-      "maxOutput": 65536,
-      "created": 1772512673,
-      "quality": null,
-      "inputs": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
       "id": "google/gemini-3.1-flash-lite:batch",
@@ -3633,9 +3485,9 @@
       "canonical": "google/gemma-4-26b-a4b-it-20260403",
       "billing": "Standard",
       "variant": false,
-      "input": 0.05625,
-      "output": 0.16875,
-      "read": 0.028125,
+      "input": 0.075,
+      "output": 0.225,
+      "read": 0.0375,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3652,7 +3504,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-26T12:09:42.422Z"
+      "updatedAt": "2026-12-28T15:11:17.925Z"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
@@ -3691,9 +3543,9 @@
       "canonical": "google/gemma-4-31b-it-20260402",
       "billing": "Standard",
       "variant": false,
-      "input": 0.069,
-      "output": 0.116,
-      "read": 0.034,
+      "input": 0.06,
+      "output": 0.1,
+      "read": 0.03,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3710,7 +3562,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-26T12:09:42.422Z"
+      "updatedAt": "2026-12-28T15:11:17.925Z"
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -4161,9 +4013,9 @@
       "canonical": "minimax/minimax-m3.1-flash-20261019",
       "billing": "Standard",
       "variant": false,
-      "input": 0.15,
-      "output": 0.6,
-      "read": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "read": 0.0075,
       "write": null,
       "write1h": null,
       "tiered": true,
@@ -4180,7 +4032,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-28T15:11:17.925Z"
     },
     {
       "id": "minimax/minimax-m4",
@@ -5149,9 +5001,9 @@
       "canonical": "nvidia/nemotron-3.5-lightning-20260807",
       "billing": "Standard",
       "variant": false,
-      "input": 0.025,
-      "output": 0.1,
-      "read": 0.005,
+      "input": 0.05,
+      "output": 0.16,
+      "read": 0.01,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -5166,7 +5018,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-28T15:11:17.925Z"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
@@ -9144,9 +8996,9 @@
       "canonical": "qwen/qwen3.8-27b-20260814",
       "billing": "Standard",
       "variant": false,
-      "input": 0.04,
-      "output": 2.3,
-      "read": 0.02,
+      "input": 0.06,
+      "output": 1.96,
+      "read": 0.059,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -9163,7 +9015,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-27T12:24:07.585Z"
+      "updatedAt": "2026-12-28T15:11:17.925Z"
     },
     {
       "id": "qwen/qwen3.8-27b:batch",
@@ -10692,6 +10544,11 @@
       "name": "Claude Opus 4"
     },
     {
+      "id": "anthropic/claude-opus-4.1:batch",
+      "slug": "claude-opus-4-1-batch",
+      "name": "Claude Opus 4.1 (batch)"
+    },
+    {
       "id": "anthropic/claude-sonnet-4",
       "slug": "claude-sonnet-4",
       "name": "Claude Sonnet 4"
@@ -10745,6 +10602,26 @@
       "id": "google/gemini-2.5-pro",
       "slug": "gemini-2-5-pro",
       "name": "Gemini 2.5 Pro"
+    },
+    {
+      "id": "google/gemini-2.5-pro-preview",
+      "slug": "gemini-2-5-pro-preview",
+      "name": "Gemini 2.5 Pro Preview 06-05"
+    },
+    {
+      "id": "google/gemini-3.1-flash-image-preview",
+      "slug": "gemini-3-1-flash-image-preview",
+      "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)"
+    },
+    {
+      "id": "google/gemini-3.1-flash-lite-preview",
+      "slug": "gemini-3-1-flash-lite-preview",
+      "name": "Gemini 3.1 Flash Lite Preview"
+    },
+    {
+      "id": "google/gemini-3-pro-image-preview",
+      "slug": "gemini-3-pro-image-preview",
+      "name": "Nano Banana Pro (Gemini 3 Pro Image Preview)"
     },
     {
       "id": "z-ai/glm-4.5",
