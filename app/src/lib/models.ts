@@ -10,6 +10,7 @@ export const RETIRED = catalog.retired
 // Keep provider/providerSlug as the legacy creator keys used by /providers and search.
 export const ALL_MODELS = catalog.models.map(m => ({
   ...m,
+  bands: ('bands' in m ? m.bands : undefined) as import('./scenario.mjs').Quote['bands'],
   provider: getProviderBySlug(m.creator)!.name,
   providerSlug: m.creator,
   inputPricePerMillion: m.input,

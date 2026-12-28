@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-24T18:37:30.725Z",
+  "source": "https://openrouter.ai/api/v1/models",
+  "values": {
+    "openai/gpt-4o-mini": [
+      0.15,
+      0.6,
+      "openai/gpt-4o-mini"
+    ],
+    "qwen/qwen3-32b": [
+      0.08,
+      0.28,
+      "qwen/qwen3-32b-04-28"
+    ],
+    "deepseek/deepseek-v3.2": [
+      0.26,
+      0.38,
+      "deepseek/deepseek-v3.2-20251201"
+    ],
+    "deepseek/deepseek-v4.1-flash-1214": [
+      0.012,
+      0.12,
+      "deepseek/deepseek-v4.1-flash-20261214"
+    ],
+    "meta-llama/llama-3.1-8b-instruct": [
+      0.02,
+      0.04,
+      "meta-llama/llama-3.1-8b-instruct"
+    ],
+    "anthropic/claude-haiku-5.5": [
+      0.1,
+      0.5,
+      "anthropic/claude-haiku-5.5-20261007"
+    ]
+  }
+}

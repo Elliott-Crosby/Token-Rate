@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import direct from '../content/direct-prices.json' with { type: 'json' }
 import catalog from '../src/lib/catalog.json' with { type: 'json' }
+import study from '../content/study-snapshot-2026-12.json' with { type: 'json' }
 import history from '../content/history.json' with { type: 'json' }
 import news from '../content/provider-events.json' with { type: 'json' }
 import presets from '../src/lib/workloads.json' with { type: 'json' }
@@ -74,7 +75,7 @@ test('index isolates entry, revisions, missing observations, corrected samples a
   assert.equal(check(second).mean,null)
   const index = priceIndex(history.samples)
   const general = index.find(r=>r.at===snapshot.at)
-  near(general.mean,23.99464)
+  near(general.mean,fixed.reduce((sum,id)=>sum+(1000*snapshot.values[id][0]+300*snapshot.values[id][1])/100,0)/fixed.length)
   near(general.median,10.50)
   assert.equal(indexCsv(index).trim().split('\n').length,1+history.samples.length*5)
 })
@@ -106,7 +107,7 @@ test('every measured token cost and modeled workload matches the dated source', 
   assert.equal(counts.length,27)
   for (const [,id,chars,words,n,tw,ct,,rate,cost] of counts) {
     totals.set(id,(totals.get(id)??0)+Number(n))
-    assert.equal(Number(rate),snapshot.values[id][0])
+    assert.equal(Number(rate),study.values[id][0])
     near(Number(cost),n*rate/1e6)
     assert.equal((n/words).toFixed(4),Number(tw).toFixed(4))
     assert.equal((chars/n).toFixed(4),Number(ct).toFixed(4))
@@ -115,8 +116,8 @@ test('every measured token cost and modeled workload matches the dated source', 
   const modeled = csv('workloads-2026-12.csv')
   assert.equal(modeled.length,15)
   for (const [at,,id,rev,i,o,calls,amount] of modeled) {
-    assert.equal(at,snapshot.at)
-    const [a,b,version] = snapshot.values[id]
+    assert.equal(at,study.at)
+    const [a,b,version] = study.values[id]
     assert.equal(rev,version)
     near((a*i+b*o)*calls/1e6,Number(amount))
   }
