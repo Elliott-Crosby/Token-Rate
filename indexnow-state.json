@@ -312,7 +312,17 @@
     "https://tokenrate.dev/tools/token-to-usd": "0eacd936bdf915883b4e52aaea459587b72a4a1639fc92f4586b7b0d3155f702",
     "https://tokenrate.dev/tools/words-to-tokens": "a3ff7c8f908ae569204bfa783fc15f68c8b856e6bb70c9daf4c1365cbfd4fd1e",
     "https://tokenrate.dev/models/hy4-1-flash": "0636ce23bf27c6b13d206078fd6b7f18ca21ed27dec5e3c4ec86609124f13867",
-    "https://tokenrate.dev/models/kimi-k3-2-flash": "0b31fc885c36a9cede149fc5112318d1faf60909513b3ba4182878969a9ad2c6"
+    "https://tokenrate.dev/models/kimi-k3-2-flash": "0b31fc885c36a9cede149fc5112318d1faf60909513b3ba4182878969a9ad2c6",
+    "https://tokenrate.dev/blog/comparisons/ai-price-report-2026-12": "a831d96c40c803307b0f32b1273256339b59f0ebaa8f81150ac9488ae714713a",
+    "https://tokenrate.dev/blog/comparisons/workload-cost-benchmarks": "556e31c969b8dd93e8eb2139d9f528096293536860c035cf1f64cc4f36a20bd4",
+    "https://tokenrate.dev/blog/fundamentals/tokenizer-comparison": "7ebb08e03ea16237b83f3d58eb6eef2df9a643693f13067977d9de11edd00e1e",
+    "https://tokenrate.dev/compare/claude-haiku-5-5-vs-deepseek-v4-1-flash": "8ea2c559e1f25469ad743139124bd143414a5b47f32087f9972e8cda6368b034",
+    "https://tokenrate.dev/compare/claude-sonnet-5-6-vs-claude-opus-5-6": "3572f4094cdb8c1429131712f4d5d94e137927c6e82b59f0ab78613973ad96bd",
+    "https://tokenrate.dev/compare/gemini-3-5-flash-vs-gemini-3-5-flash-lite": "7862d89363f5eed418509f0effcb39ce5554fbafb5f7e164fb0660fef82bf293",
+    "https://tokenrate.dev/compare/gemini-4-hydrogen-vs-gemini-4-carbon": "54033b9f16069cb7900e71e7f918aa5d7ec219fbd7bbdd714f9c24227175f7d2",
+    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-claude-opus-5-6": "0f9a154b4a6060380fa7c68851bef3a89f2dd0a923dccbb4b843eaa52d60ff4f",
+    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-gpt-6-2-sol": "c03d6af093d32d976dbb4a32805166e53e8f17532edab10c6328684eaa03b9ff",
+    "https://tokenrate.dev/tools/prompt-caching": "8b9385cd3756246c16325b31c37bc665de4939e540854203e5af2c02792bbd0a"
   },
   "pending": {
     "https://tokenrate.dev/tools": {
@@ -1844,63 +1854,13 @@
       "hash": "f4ec5bf0852b175731ae4f3e95356ab46affe998a41f70335a4955fe8a5c8914",
       "priority": 1,
       "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/tools/prompt-caching": {
-      "hash": "8b9385cd3756246c16325b31c37bc665de4939e540854203e5af2c02792bbd0a",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/claude-sonnet-5-6-vs-claude-opus-5-6": {
-      "hash": "3572f4094cdb8c1429131712f4d5d94e137927c6e82b59f0ab78613973ad96bd",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-claude-opus-5-6": {
-      "hash": "0f9a154b4a6060380fa7c68851bef3a89f2dd0a923dccbb4b843eaa52d60ff4f",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/claude-haiku-5-5-vs-deepseek-v4-1-flash": {
-      "hash": "8ea2c559e1f25469ad743139124bd143414a5b47f32087f9972e8cda6368b034",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/gemini-4-hydrogen-vs-gemini-4-carbon": {
-      "hash": "54033b9f16069cb7900e71e7f918aa5d7ec219fbd7bbdd714f9c24227175f7d2",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-gpt-6-2-sol": {
-      "hash": "c03d6af093d32d976dbb4a32805166e53e8f17532edab10c6328684eaa03b9ff",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/gemini-3-5-flash-vs-gemini-3-5-flash-lite": {
-      "hash": "7862d89363f5eed418509f0effcb39ce5554fbafb5f7e164fb0660fef82bf293",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/comparisons/ai-price-report-2026-12": {
-      "hash": "a831d96c40c803307b0f32b1273256339b59f0ebaa8f81150ac9488ae714713a",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/fundamentals/tokenizer-comparison": {
-      "hash": "7ebb08e03ea16237b83f3d58eb6eef2df9a643693f13067977d9de11edd00e1e",
-      "priority": 0,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/comparisons/workload-cost-benchmarks": {
-      "hash": "556e31c969b8dd93e8eb2139d9f528096293536860c035cf1f64cc4f36a20bd4",
-      "priority": 0,
-      "queuedAt": 1798516176551
     }
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798537776551,
+  "nextAttemptAt": 1798519779295,
   "lastAttempt": {
-    "at": "2026-12-28T20:57:34.052Z",
+    "at": "2026-12-29T03:49:39.295Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
