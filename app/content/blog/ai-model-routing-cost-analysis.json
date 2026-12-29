@@ -17,7 +17,7 @@
   "sections": [
     {
       "heading": "Direct API rate card",
-      "body": "Rates checked December 17, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| GPT-6 Luna (short) | $0.1 | $0.5 | $0.01 | $0.05 / $0.25 |\n| GPT-6 Luna (> 272,000 input) | $0.2 | $1 | $0.02 | Not shown |\n| GPT-6.2 Sol (short) | $2 | $10 | $0.1 | $1 / $5 |\n| GPT-6.2 Sol (> 272,000 input) | $4 | $20 | $0.2 | Not shown |\n| GPT-6.3 Astra (short) | $8 | $40 | $0.4 | $4 / $20 |\n| GPT-6.3 Astra (> 272,000 input) | $16 | $80 | $0.8 | Not shown |\n| Mistral 5 Flash | $0.21 | $0.6 | $0.025 | Not verified |\n| Mistral 5 Nano | $0.105 | $0.3 | $0.0125 | Not verified |"
+      "body": "Rates checked December 17, 2026. OpenAI output rates above 272,000 input tokens corrected December 29, 2026. All figures are USD per million billable text tokens, unless otherwise specified. Standard and Batch columns are direct provider rates; short/long bands apply per request where indicated. A blank or unverified rate is not a zero-price service. Actual provider usage may count identical text differently. TokenRate’s linked model pages use primarily OpenRouter-derived rates, which may differ from the direct rate card; check route, fees and tier before purchase.\n\n| Model | Standard input | Standard output | Cached input read | Batch input / output |\n|---|---:|---:|---:|---:|\n| GPT-6 Luna (short) | $0.1 | $0.5 | $0.01 | $0.05 / $0.25 |\n| GPT-6 Luna (> 272,000 input) | $0.2 | $0.75 | $0.02 | Not shown |\n| GPT-6.2 Sol (short) | $2 | $10 | $0.1 | $1 / $5 |\n| GPT-6.2 Sol (> 272,000 input) | $4 | $15 | $0.2 | Not shown |\n| GPT-6.3 Astra (short) | $8 | $40 | $0.4 | $4 / $20 |\n| GPT-6.3 Astra (> 272,000 input) | $16 | $60 | $0.8 | Not shown |\n| Mistral 5 Flash | $0.21 | $0.6 | $0.025 | Not verified |\n| Mistral 5 Nano | $0.105 | $0.3 | $0.0125 | Not verified |"
     },
     {
       "heading": "Calculated workload costs",
@@ -56,5 +56,5 @@
     "claude-haiku-5-5-vs-gpt-6-luna",
     "gpt-6-3-astra-api-cost"
   ],
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-29"
 }

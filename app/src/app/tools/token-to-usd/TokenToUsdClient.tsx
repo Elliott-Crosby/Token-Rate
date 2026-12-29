@@ -13,7 +13,7 @@ const compact = new Intl.NumberFormat('en-US', { notation: 'compact' })
 
 type SortKey = 'name' | 'provider' | 'input' | 'output' | 'total'
 
-export default function TokenToUsdClient({ models, checkedAt }: { models: CalculatorRates; checkedAt: string }) {
+export default function TokenToUsdClient({ models, checkedAt, tool = 'token_to_usd' }: { models: CalculatorRates; checkedAt: string; tool?: string }) {
   const providers = useMemo(() => [...new Set(models.map(m => m.provider))].sort(), [models])
   const [tokens, setTokens] = useState('1,000,000')
   const [mode, setMode] = useState<'single' | 'combined'>('single')
@@ -42,10 +42,10 @@ export default function TokenToUsdClient({ models, checkedAt }: { models: Calcul
   useEffect(() => {
     if (!interacted.current || !valid) return
     const id = setTimeout(() => {
-      track('value_entered', { tool: 'token_to_usd', mode, input_tokens: inputCount, output_tokens: outputCount })
+      track('value_entered', { tool, mode, input_tokens: inputCount, output_tokens: outputCount })
     }, 1000)
     return () => clearTimeout(id)
-  }, [inputCount, outputCount, mode, valid])
+  }, [inputCount, outputCount, mode, valid, tool])
 
   const rows = useMemo(() => {
     const q = search.trim().toLowerCase()
@@ -89,7 +89,7 @@ export default function TokenToUsdClient({ models, checkedAt }: { models: Calcul
     ]
   const columns: { key: SortKey; label: string; style: string }[] = [
     { key: 'name', label: 'Model', style: 'text-left' },
-    { key: 'provider', label: 'Creator', style: 'hidden text-left sm:table-cell' },
+    ...(providers.length > 1 ? [{ key: 'provider' as const, label: 'Creator', style: 'hidden text-left sm:table-cell' }] : []),
     { key: 'input', label: 'Input', style: 'site-in text-right' },
     { key: 'output', label: 'Output', style: 'site-out text-right' },
   ]
@@ -140,10 +140,10 @@ export default function TokenToUsdClient({ models, checkedAt }: { models: Calcul
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <input type="search" className="site-control" aria-label="Search models" placeholder="Search models"
             value={search} onChange={event => setSearch(event.target.value)} />
-          <select className="site-control" aria-label="Filter by creator" value={provider} onChange={event => setProvider(event.target.value)}>
+          {providers.length > 1 && <select className="site-control" aria-label="Filter by creator" value={provider} onChange={event => setProvider(event.target.value)}>
             <option value="All">All creators</option>
             {providers.map(name => <option key={name}>{name}</option>)}
-          </select>
+          </select>}
           <span className="site-meta ml-auto" role="status">{rows.length} models</span>
         </div>
         <div className="site-data-scroll">
@@ -164,7 +164,7 @@ export default function TokenToUsdClient({ models, checkedAt }: { models: Calcul
                     <Link href={`/models/${model.slug}`} className="hover:underline" prefetch={false}>{model.name}</Link>
                     <small className="block font-normal text-[var(--site-muted)]">${model.input}/1M in · ${model.output}/1M out</small>
                   </th>
-                  <td className="hidden sm:table-cell">{model.provider}</td>
+                  {providers.length > 1 && <td className="hidden sm:table-cell">{model.provider}</td>}
                   <td className="site-in whitespace-nowrap text-right">{valid ? formatMoney(inputCost, 4) : '—'}</td>
                   <td className="site-out whitespace-nowrap text-right">{valid ? formatMoney(outputCost, 4) : '—'}</td>
                   {mode === 'combined' && <td className="whitespace-nowrap text-right font-semibold">{valid ? formatMoney(inputCost + outputCost, 4) : '—'}</td>}

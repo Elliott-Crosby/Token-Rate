@@ -19,6 +19,10 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/build-models.mjs
+      - name: Refresh Copilot rates
+        # A GitHub Docs format change keeps the last good snapshot and does not block prices.
+        continue-on-error: true
+        run: node scripts/build-copilot.mjs
       - run: node scripts/blog-generator.mjs --report
       - run: node scripts/monthly-report.mjs
       - run: node scripts/build-blog-catalog.mjs
@@ -27,7 +31,7 @@ jobs:
         run: |
           git config user.name "TokenRate ModelBot"
           git config user.email "bot@tokenrate.dev"
-          git add src/lib/catalog.json content/routes.json content/history.json content/blog/text-workload-price-report.json src/lib/blog-catalog.generated.ts
+          git add src/lib/catalog.json content/routes.json content/history.json content/copilot-rates.json content/blog/text-workload-price-report.json src/lib/blog-catalog.generated.ts
           for draft in content/blog-drafts/ai-price-report-*.json; do
             if [ -f "$draft" ]; then git add "$draft"; fi
           done

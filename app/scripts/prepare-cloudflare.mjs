@@ -37,6 +37,14 @@ const replacements = {
   'deepseek-api-pricing-guide-2026': '/providers/deepseek',
   'google-gemini-api-pricing-guide-2026': '/providers/google',
   'grok-xai-api-pricing-guide-2026': '/providers/xai',
+  'llm-api-pricing-glossary': '/blog/fundamentals/how-ai-api-pricing-works',
+  'output-token-pricing-explained': '/blog/fundamentals/how-ai-api-pricing-works',
+  'how-much-does-an-ai-chatbot-cost-to-run-2026': '/tools/api-cost-estimator',
+  'quality-per-dollar-llm-ranking-2026': '/blog/comparisons/compare-ai-models-cost-per-successful-task',
+  'claude-vs-gpt-vs-gemini-quality-per-dollar-showdown': '/blog/comparisons/compare-ai-models-cost-per-successful-task',
+  'underrated-bargain-llms-qwen-mistral-llama': '/compare/cheapest-ai-models',
+  'best-llm-under-1-dollar-per-million-tokens-2026': '/compare/cheapest-ai-models',
+  'mmlu-pro-gpqa-elo-llm-benchmarks-explained': '/blog/comparisons/artificial-analysis-intelligence-index-vs-arena-elo',
 }
 for (const [slug, destination] of Object.entries(replacements)) {
   if (existsSync(join('content/blog', slug + '.json'))) continue
@@ -45,6 +53,24 @@ for (const [slug, destination] of Object.entries(replacements)) {
   for (const source of [`/blog/${category}/${slug}`, `/blog/${slug}`, `/guides/${slug}`]) {
     redirects.set(source, destination)
     redirects.set(source + '/', destination)
+  }
+}
+// Models Google still requests that left the catalog without a retired page.
+const removedModels = {
+  openai: ['gpt-4','gpt-3-5-turbo-16k','gpt-5-image-mini','o3-mini-high','o4-mini-high','o1-pro','gpt-5-1-chat','gpt-4o-mini-search-preview'],
+  qwen: ['qwen-2-5-7b-instruct','qwen3-max','qwen3-30b-a3b-thinking-2507','qwen3-8-max','qwen3-vl-30b-a3b-thinking'],
+  xai: ['grok-build-0-1'], minimax: ['minimax-m1','minimax-m2-1'], meta: ['llama-3-70b-instruct','llama-guard-3-8b'],
+  amazon: ['nova-premier-v1'], tencent: ['hunyuan-a13b-instruct'], bytedance: ['seed-1-6-flash'], liquid: ['lfm-2-5-2-6b'], nous: ['hermes-3-llama-3-1-405b'],
+  baidu: ['ernie-4-5-vl-424b-a47b'], nvidia: ['nemotron-3-5-content-safety'], google: ['gemma-3n-e4b-it'],
+}
+for (const [creator, slugs] of Object.entries(removedModels)) {
+  const destination = '/providers/' + creator
+  // Creators come and go with the daily catalog, so skip rather than fail.
+  if (!existsSync(join(root, destination + '.html'))) continue
+  for (const slug of slugs) {
+    if (existsSync(join(root, 'models', slug + '.html'))) continue
+    redirects.set('/models/' + slug, destination)
+    redirects.set('/models/' + slug + '/', destination)
   }
 }
 assert.ok(redirects.size < 2000, 'Cloudflare static redirect limit exceeded')

@@ -12,12 +12,14 @@ export default function AdSlot({ slot }: { slot?: string }) {
   const consent = useConsent('advertising')
   const container = useRef<HTMLElement>(null)
   const pushed = useRef(false)
-  const google = network === 'adsense' && !!slot && /^\d+$/.test(slot)
+  // Without a slot ID the script still loads, so side rails enabled in AdSense can fill.
+  const google = network === 'adsense'
+  const unit = google && !!slot && /^\d+$/.test(slot)
   const useCarbon = network === 'carbon' && !!carbon && /^[a-zA-Z0-9]+$/.test(carbon)
 
   useEffect(() => {
     if (!consent || !container.current) return
-    if (google && !pushed.current) {
+    if (unit && !pushed.current) {
       const w = window as Window & { adsbygoogle?: unknown[] }
       w.adsbygoogle ??= []
       w.adsbygoogle.push({})
@@ -31,14 +33,14 @@ export default function AdSlot({ slot }: { slot?: string }) {
       container.current.append(script)
       return () => script.remove()
     }
-  }, [consent, google, useCarbon])
+  }, [consent, unit, useCarbon])
 
   if (!consent || !(google || useCarbon)) return null
-  return <aside ref={container} aria-label="Advertisement" className="site-meta">
-    Advertisement
-    {google && <>
-      <Script src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}`} crossOrigin="anonymous" />
-      <ins className="adsbygoogle block" data-ad-client={client} data-ad-slot={slot} data-ad-format="horizontal" data-full-width-responsive="true" />
-    </>}
-  </aside>
+  return <>
+    {google && <Script src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}`} crossOrigin="anonymous" />}
+    {(unit || useCarbon) && <aside ref={container} aria-label="Advertisement" className="site-meta">
+      Advertisement
+      {unit && <ins className="adsbygoogle block" data-ad-client={client} data-ad-slot={slot} data-ad-format="horizontal" data-full-width-responsive="true" />}
+    </aside>}
+  </>
 }

@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PrivacyChoices from './PrivacyChoices'
 
 export default function Footer() {
   return (
@@ -16,6 +17,7 @@ export default function Footer() {
         <Link href="/contact">Contact</Link>
         <Link href="/privacy">Privacy</Link>
         <Link href="/terms">Terms</Link>
+        <PrivacyChoices />
       </nav>
     </footer>
   )

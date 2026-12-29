@@ -8,20 +8,20 @@ import WordsToTokensClient from './WordsToTokensClient'
 import { calculatorRates } from '@/lib/models'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Words to Tokens Converter: Estimate AI Token Count Free',
+  title: 'Words to Tokens Converter: Free AI Token Counter',
   description:
-    'Estimate tokens from words or characters and compare API costs. See English word count examples from a 100-word email to an 80,000-word novel.',
+    'Convert words to tokens, or paste text for an exact GPT token count. See what it costs on Claude, GPT and Gemini, from an email to a novel.',
   path: '/tools/words-to-tokens',
 })
 
 const HOW_TO_STEPS = [
   {
-    name: 'Paste your text',
-    text: 'Copy and paste any text (prompt, document, code snippet) into the input field. The tool accepts plain text in any language.',
+    name: 'Enter words or paste text',
+    text: 'Type a word count, or switch to Paste text and add a prompt, document or code snippet.',
   },
   {
     name: 'Read the token count',
-    text: 'The estimator instantly displays the approximate token count using the rough English estimate of four characters per token.',
+    text: 'The estimate uses 0.75 English words or four characters per token. For pasted text, you can also count GPT tokens exactly.',
   },
   {
     name: 'Compare costs across models',
@@ -36,8 +36,8 @@ export default function WordsToTokensPage() {
   }))
   const examples = ['claude-sonnet-5-6', 'claude-haiku-5-5', 'gpt-6-3-astra', 'gpt-4o-mini', 'gemini-4-carbon', 'gemini-3-5-flash']
   return (
-    <ToolPage title="Words to tokens" path="/tools/words-to-tokens"
-      intro="Estimate tokens and costs from pasted text. The estimate uses about four characters per English token. Code, emoji and other languages can vary widely." narrow
+    <ToolPage title="Words to tokens converter" path="/tools/words-to-tokens"
+      intro="1,000 English words is about 1,333 tokens. Enter a word count, or paste text to count GPT tokens exactly. Code, emoji and other languages can vary widely." narrow
       instructions={{ name: "Words to tokens", description: "Estimate tokens in a piece of text and compare API costs.",
         url: SITE_URL + '/tools/words-to-tokens', totalTime: 'PT30S', steps: HOW_TO_STEPS }}>
       <WordsToTokensClient study={study} models={calculatorRates.filter(m => examples.includes(m.slug))} />

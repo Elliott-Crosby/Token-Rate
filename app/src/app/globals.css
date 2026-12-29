@@ -127,6 +127,10 @@ html.dark { color-scheme: dark; }
 .site-links li a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 2px; font-weight: 600; font-size: 14px; }
 .site-links p { color: var(--site-muted); margin-top: 2px; font-size: 13px; font-weight: 400; }
 .site-link-arrow { color: var(--site-green); flex-shrink: 0; }
+.privacy-bar { position: fixed; z-index: 40; inset: auto 12px 12px; margin-inline: auto; max-width: 620px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 12px 14px; border: 1px solid var(--site-rule); border-radius: 12px; background: var(--site-field); color: var(--site-ink); font-size: 13px; box-shadow: 0 6px 24px rgb(0 0 0 / .14); }
+.privacy-bar p { flex: 1 1 280px; }
+.site-footer nav button { font: inherit; color: var(--site-green); font-weight: 600; }
+.site-footer nav button:hover { text-decoration: underline; }
 .site-note { border-radius: 12px; padding: 11px 14px; background: var(--site-soft); color: var(--site-muted); font-size: 13px; }
 .site-disclosure { border-top: 1px solid var(--site-rule); color: var(--site-muted); font-size: 14px; }
 .site-disclosure:last-child { border-bottom: 1px solid var(--site-rule); }

@@ -17,6 +17,7 @@
     "approve:draft": "node scripts/approve-draft.mjs"
   },
   "dependencies": {
+    "gpt-tokenizer": "^4.1.2",
     "next": "16.2.6",
     "posthog-js": "^1.376.3",
     "react": "19.2.4",

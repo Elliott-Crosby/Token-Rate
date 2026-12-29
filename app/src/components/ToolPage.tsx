@@ -4,6 +4,7 @@ import { SITE_URL } from '@/lib/seo'
 import { TOOLS, type ToolPath } from '@/lib/tools'
 import JsonLd, { breadcrumbSchema, howToSchema, webAppSchema } from './JsonLd'
 import SitePage from './SitePage'
+import AdSlot from './AdSlot'
 
 interface ToolPageProps {
   title: string
@@ -34,6 +35,7 @@ export default function ToolPage({ title, path, instructions, children, intro, n
             ))}
           </nav>
           {children}
+          <AdSlot slot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_TOOL} />
         </div>
       </SitePage>
     </>

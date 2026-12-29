@@ -63,8 +63,6 @@ export default function ArticleBody({ post }: { post: BlogPost }) {
   return (
     <>
       <article className="site-stack site-prose min-w-0">
-        {post.pricingAsOf === '2026-12-17' && post.sections.some(s => s.body.includes('272,000')) &&
-          <aside className="site-note">Historical tables below retain the December 17 figures. On December 24, <a href="https://developers.openai.com/api/docs/pricing">OpenAI’s Standard sheet</a> listed different output rates above 272,000 input tokens. Per million output tokens, Luna was $0.75, GPT-6.2 Sol was $15 and GPT-6.3 Astra was $60. <Link href="/blog/providers/openai-api-pricing-guide-2026">Check the price bands</Link>.</aside>}
         {post.sections.map((section, i) => (
           <section className="site-section min-w-0" key={section.heading}>
             <h2>{section.heading}</h2>

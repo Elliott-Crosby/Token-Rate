@@ -30,7 +30,7 @@ const HOW_TO_STEPS = [
 
 export default function TokenToUsdPage() {
   return (
-    <ToolPage title="Token to USD calculator" path="/tools/token-to-usd"
+    <ToolPage title="AI tokens to USD calculator" path="/tools/token-to-usd"
       intro="See what one million tokens cost at each model’s input or output rate. Choose Input + output to price both parts of a request."
       instructions={{ name: "Token to USD calculator", description: "Estimate the USD cost of input and output tokens across AI models.",
         url: SITE_URL + '/tools/token-to-usd', totalTime: 'PT30S', steps: HOW_TO_STEPS }}>
@@ -47,6 +47,8 @@ export default function TokenToUsdPage() {
         <p><Link className="site-action" href="/blog/fundamentals/tokens-to-dollars-conversion">Worked pricing example →</Link></p>
       </details>
       <RelatedPages pages={[
+        { href: '/tools/claude-tokens-to-dollars', label: 'Claude tokens to dollars' },
+        { href: '/tools/github-copilot-token-calculator', label: 'GitHub Copilot tokens to credits' },
         { href: '/tools/api-cost-estimator', label: 'Forecast monthly spend' },
         { href: '/', label: 'Full token calculator' },
       ]} />

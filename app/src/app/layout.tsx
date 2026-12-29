@@ -43,6 +43,8 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://tokenrate.dev' },
+  // Lets AdSense confirm site ownership without loading any ad script.
+  other: { 'google-adsense-account': 'ca-pub-8739160864788471' },
   verification: process.env.NEXT_PUBLIC_GSC_VERIFICATION
     ? { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION }
     : undefined,
