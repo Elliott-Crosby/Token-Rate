@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T15:11:17.925Z",
+  "checkedAt": "2026-12-29T14:16:20.912Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -443,6 +443,15 @@
       "write1h": 0.2,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 100000,
+          "input": 0.5,
+          "output": 2.5,
+          "read": 0.05,
+          "write": 0.625
+        }
+      ],
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1791397883,
@@ -455,7 +464,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "anthropic/claude-haiku-5.5:batch",
@@ -472,6 +481,15 @@
       "write1h": 0.1,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 100000,
+          "input": 0.25,
+          "output": 1.25,
+          "read": 0.025,
+          "write": 0.3125
+        }
+      ],
       "context": 1000000,
       "maxOutput": 128000,
       "created": 1791397883,
@@ -484,7 +502,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "anthropic/claude-mythos-5",
@@ -1367,6 +1385,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 128000,
+          "input": 0.5,
+          "output": 4,
+          "read": null,
+          "write": null
+        }
+      ],
       "context": 262144,
       "maxOutput": 131072,
       "created": 1773157231,
@@ -1379,7 +1406,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "bytedance-seed/seed-2.0-mini",
@@ -1396,6 +1423,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 128000,
+          "input": 0.2,
+          "output": 0.8,
+          "read": null,
+          "write": null
+        }
+      ],
       "context": 262144,
       "maxOutput": 131072,
       "created": 1772131107,
@@ -1408,7 +1444,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "bytedance/ui-tars-1.5-7b",
@@ -1971,7 +2007,7 @@
       "context": 1048576,
       "maxOutput": 943718,
       "created": 1789021285,
-      "quality": null,
+      "quality": 25,
       "inputs": [
         "text",
         "image"
@@ -1979,7 +2015,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-26T12:09:42.422Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -2073,15 +2109,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Standard",
       "variant": true,
-      "input": 0.02,
-      "output": 0.1,
-      "read": 0.018,
+      "input": 0.015,
+      "output": 0.06,
+      "read": 0.0003,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 393216,
       "created": 1797250980,
       "quality": 40,
       "inputs": [
@@ -2091,7 +2127,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-26T12:09:42.422Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -2101,9 +2137,9 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Batch",
       "variant": true,
-      "input": 0.023,
+      "input": 0.038,
       "output": 0.135,
-      "read": 0.001,
+      "read": 0.002,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -2119,7 +2155,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-28T15:11:17.925Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -2167,7 +2203,7 @@
       "context": 1048576,
       "maxOutput": 384000,
       "created": 1789021285,
-      "quality": null,
+      "quality": 25,
       "inputs": [
         "text",
         "image"
@@ -2175,7 +2211,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "google/gemini-2.5-flash-image",
@@ -2492,6 +2528,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 4,
+          "output": 18,
+          "read": 0.4,
+          "write": null
+        }
+      ],
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1771509627,
@@ -2506,7 +2551,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "google/gemini-3.1-pro-preview-customtools",
@@ -2523,6 +2568,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 4,
+          "output": 18,
+          "read": 0.4,
+          "write": null
+        }
+      ],
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1772045923,
@@ -2537,7 +2591,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "google/gemini-3.1-pro-preview:batch",
@@ -2554,6 +2608,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 2,
+          "output": 9,
+          "read": null,
+          "write": null
+        }
+      ],
       "context": 1048576,
       "maxOutput": 65536,
       "created": 1771509627,
@@ -2568,7 +2631,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -3543,9 +3606,9 @@
       "canonical": "google/gemma-4-31b-it-20260402",
       "billing": "Standard",
       "variant": false,
-      "input": 0.06,
-      "output": 0.1,
-      "read": 0.03,
+      "input": 0.083,
+      "output": 0.139,
+      "read": 0.042,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3562,7 +3625,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-28T15:11:17.925Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -4013,13 +4076,14 @@
       "canonical": "minimax/minimax-m3.1-flash-20261019",
       "billing": "Standard",
       "variant": false,
-      "input": 0.075,
-      "output": 0.3,
-      "read": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "read": 0.015,
       "write": null,
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [],
       "context": 1048576,
       "maxOutput": 524288,
       "created": 1792379569,
@@ -4032,7 +4096,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-28T15:11:17.925Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "minimax/minimax-m4",
@@ -5872,6 +5936,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 5,
+          "output": 22.5,
+          "read": 0.5,
+          "write": null
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1772734352,
@@ -5884,7 +5957,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.4-image-2",
@@ -6047,6 +6120,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 60,
+          "output": 270,
+          "read": null,
+          "write": null
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1772734366,
@@ -6059,7 +6141,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.4-pro:batch",
@@ -6076,6 +6158,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 30,
+          "output": 135,
+          "read": null,
+          "write": null
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1772734366,
@@ -6088,7 +6179,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.4:batch",
@@ -6105,6 +6196,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2.5,
+          "output": 11.25,
+          "read": 0.25,
+          "write": null
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1772734352,
@@ -6117,7 +6217,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.5",
@@ -6134,6 +6234,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 10,
+          "output": 45,
+          "read": 1,
+          "write": null
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1777051893,
@@ -6146,7 +6255,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.5-pro",
@@ -6163,6 +6272,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 60,
+          "output": 270,
+          "read": null,
+          "write": null
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1777051896,
@@ -6175,7 +6293,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.5-pro:batch",
@@ -6192,6 +6310,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 30,
+          "output": 135,
+          "read": null,
+          "write": null
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1777051896,
@@ -6204,7 +6331,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.5:batch",
@@ -6221,6 +6348,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 5,
+          "output": 22.5,
+          "read": 0.5,
+          "write": null
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1777051893,
@@ -6233,7 +6369,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-cyber",
@@ -6250,6 +6386,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 25,
+          "output": 112.5,
+          "read": 2.5,
+          "write": 31.25
+        }
+      ],
       "context": 400000,
       "maxOutput": 128000,
       "created": 1793287256,
@@ -6261,7 +6406,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-luna",
@@ -6278,6 +6423,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 0.4,
+          "output": 1.8,
+          "read": 0.04,
+          "write": 0.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590864,
@@ -6290,7 +6444,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-luna-pro",
@@ -6307,6 +6461,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 0.4,
+          "output": 1.8,
+          "read": 0.04,
+          "write": 0.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590867,
@@ -6319,7 +6482,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-luna-pro:batch",
@@ -6336,6 +6499,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 0.2,
+          "output": 0.9,
+          "read": 0.02,
+          "write": 0.25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590867,
@@ -6348,7 +6520,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-luna:batch",
@@ -6365,6 +6537,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 0.2,
+          "output": 0.9,
+          "read": 0.02,
+          "write": 0.25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590864,
@@ -6377,7 +6558,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -6394,6 +6575,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 11,
+          "output": 49.5,
+          "read": 1.1,
+          "write": 13.75
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590850,
@@ -6406,7 +6596,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-sol-pro",
@@ -6423,6 +6613,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 10,
+          "output": 45,
+          "read": 1,
+          "write": 12.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590854,
@@ -6435,7 +6634,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-sol-pro:batch",
@@ -6452,6 +6651,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 5,
+          "output": 22.5,
+          "read": 0.5,
+          "write": 6.25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590854,
@@ -6464,7 +6672,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-sol:batch",
@@ -6481,6 +6689,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 5,
+          "output": 22.5,
+          "read": 0.5,
+          "write": 6.25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590850,
@@ -6493,7 +6710,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-terra",
@@ -6510,6 +6727,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 4,
+          "output": 18,
+          "read": 0.4,
+          "write": 5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590857,
@@ -6522,7 +6748,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-terra-pro",
@@ -6539,6 +6765,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 4,
+          "output": 18,
+          "read": 0.4,
+          "write": 5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590861,
@@ -6551,7 +6786,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-terra-pro:batch",
@@ -6568,6 +6803,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 9,
+          "read": 0.2,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590861,
@@ -6580,7 +6824,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-5.6-terra:batch",
@@ -6597,6 +6841,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 9,
+          "read": 0.2,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1783590857,
@@ -6609,7 +6862,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-astra",
@@ -6626,6 +6879,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 20,
+          "output": 75,
+          "read": 2,
+          "write": 25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1788552838,
@@ -6638,7 +6900,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-astra-pro",
@@ -6655,6 +6917,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 20,
+          "output": 75,
+          "read": 2,
+          "write": 25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1788552835,
@@ -6667,7 +6938,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-astra-pro:batch",
@@ -6684,6 +6955,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 10,
+          "output": 37.5,
+          "read": 1,
+          "write": 12.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1788552835,
@@ -6696,7 +6976,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-astra:batch",
@@ -6713,6 +6993,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 10,
+          "output": 37.5,
+          "read": 1,
+          "write": 12.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1788552838,
@@ -6725,7 +7014,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-luna",
@@ -6742,6 +7031,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 0.2,
+          "output": 0.75,
+          "read": 0.02,
+          "write": 0.25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100786,
@@ -6754,7 +7052,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-luna-pro",
@@ -6771,6 +7069,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 0.2,
+          "output": 0.75,
+          "read": 0.02,
+          "write": 0.25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100791,
@@ -6783,7 +7090,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-luna-pro:batch",
@@ -6800,6 +7107,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 0.1,
+          "output": 0.375,
+          "read": 0.01,
+          "write": 0.125
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100791,
@@ -6812,7 +7128,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-luna:batch",
@@ -6829,6 +7145,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 0.1,
+          "output": 0.375,
+          "read": 0.01,
+          "write": 0.125
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100786,
@@ -6841,7 +7166,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-sol",
@@ -6858,6 +7183,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 4,
+          "output": 15,
+          "read": 0.4,
+          "write": 5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100775,
@@ -6870,7 +7204,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-sol-pro",
@@ -6887,6 +7221,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 4,
+          "output": 15,
+          "read": 0.4,
+          "write": 5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100781,
@@ -6899,7 +7242,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-sol-pro:batch",
@@ -6916,6 +7259,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 7.5,
+          "read": 0.2,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100781,
@@ -6928,7 +7280,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6-sol:batch",
@@ -6945,6 +7297,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 7.5,
+          "read": 0.2,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790100775,
@@ -6957,7 +7318,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.1-sol",
@@ -6974,6 +7335,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 4,
+          "output": 15,
+          "read": 0.2,
+          "write": 5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790702882,
@@ -6986,7 +7356,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.1-sol-pro",
@@ -7003,6 +7373,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 4,
+          "output": 15,
+          "read": 0.2,
+          "write": 5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790702886,
@@ -7015,7 +7394,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.1-sol-pro:batch",
@@ -7032,6 +7411,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 7.5,
+          "read": 0.1,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790702886,
@@ -7044,7 +7432,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.1-sol:batch",
@@ -7061,6 +7449,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 7.5,
+          "read": 0.1,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1790702882,
@@ -7073,7 +7470,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -7090,6 +7487,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 7.5,
+          "read": 0.1,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1793038409,
@@ -7102,7 +7508,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -7119,6 +7525,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 7.5,
+          "read": 0.1,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1793038556,
@@ -7131,7 +7546,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.1-terra-pro:batch",
@@ -7148,6 +7563,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 1,
+          "output": 3.75,
+          "read": 0.05,
+          "write": 1.25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1793038556,
@@ -7160,7 +7584,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.1-terra:batch",
@@ -7177,6 +7601,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 1,
+          "output": 3.75,
+          "read": 0.05,
+          "write": 1.25
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1793038409,
@@ -7189,7 +7622,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-astra",
@@ -7206,6 +7639,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 16,
+          "output": 60,
+          "read": 0.8,
+          "write": 20
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938423,
@@ -7218,7 +7660,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-astra-pro",
@@ -7235,6 +7677,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 16,
+          "output": 60,
+          "read": 0.8,
+          "write": 20
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938432,
@@ -7247,7 +7698,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-astra-pro:batch",
@@ -7264,6 +7715,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 8,
+          "output": 30,
+          "read": 0.4,
+          "write": 10
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938432,
@@ -7276,7 +7736,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-astra:batch",
@@ -7293,6 +7753,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 8,
+          "output": 30,
+          "read": 0.4,
+          "write": 10
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938423,
@@ -7305,7 +7774,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-cyber",
@@ -7322,6 +7791,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 80,
+          "output": 300,
+          "read": 4,
+          "write": 100
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1797888342,
@@ -7332,7 +7810,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-22T13:13:38.064Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -7349,6 +7827,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 4,
+          "output": 15,
+          "read": 0.2,
+          "write": 5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938371,
@@ -7361,7 +7848,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-sol-pro",
@@ -7378,6 +7865,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 4,
+          "output": 15,
+          "read": 0.2,
+          "write": 5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938409,
@@ -7390,7 +7886,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-sol-pro:batch",
@@ -7407,6 +7903,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 7.5,
+          "read": 0.1,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938409,
@@ -7419,7 +7924,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.2-sol:batch",
@@ -7436,6 +7941,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 2,
+          "output": 7.5,
+          "read": 0.1,
+          "write": 2.5
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1794938371,
@@ -7448,7 +7962,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.3-astra",
@@ -7465,6 +7979,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 16,
+          "output": 60,
+          "read": 0.8,
+          "write": 20
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1796996550,
@@ -7478,7 +8001,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-6.3-astra:batch",
@@ -7495,6 +8018,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 272000,
+          "input": 8,
+          "output": 30,
+          "read": 0.4,
+          "write": 10
+        }
+      ],
       "context": 1050000,
       "maxOutput": 128000,
       "created": 1796996550,
@@ -7508,7 +8040,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "openai/gpt-audio",
@@ -7967,6 +8499,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 256000,
+          "input": 0.78,
+          "output": 2.34,
+          "read": 0.156,
+          "write": 0.975
+        }
+      ],
       "context": 1000000,
       "maxOutput": 32768,
       "created": 1738409840,
@@ -7977,7 +8518,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen2.5-vl-72b-instruct",
@@ -8042,15 +8583,15 @@
       "canonical": "qwen/qwen3-235b-a22b-07-25",
       "billing": "Standard",
       "variant": true,
-      "input": 0.14,
-      "output": 0.8,
-      "read": 0.05,
+      "input": 0.09,
+      "output": 0.55,
+      "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 16384,
       "created": 1753119555,
       "quality": null,
       "inputs": [
@@ -8059,7 +8600,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-21T13:52:29.815Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3-30b-a3b",
@@ -8204,8 +8745,8 @@
       "canonical": "qwen/qwen3-coder-30b-a3b-instruct",
       "billing": "Standard",
       "variant": false,
-      "input": 0.15,
-      "output": 0.6,
+      "input": 0.07,
+      "output": 0.28,
       "read": null,
       "write": null,
       "write1h": null,
@@ -8221,7 +8762,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3-coder-flash",
@@ -8238,6 +8779,22 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 32000,
+          "input": 0.325,
+          "output": 1.625,
+          "read": 0.065,
+          "write": 0.40625
+        },
+        {
+          "threshold": 128000,
+          "input": 0.52,
+          "output": 2.6,
+          "read": 0.104,
+          "write": 0.65
+        }
+      ],
       "context": 1000000,
       "maxOutput": 65536,
       "created": 1758115536,
@@ -8248,7 +8805,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3-coder-next",
@@ -8661,6 +9218,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 256000,
+          "input": 0.325,
+          "output": 1.95,
+          "read": null,
+          "write": null
+        }
+      ],
       "context": 1000000,
       "maxOutput": 65536,
       "created": 1771229416,
@@ -8673,7 +9239,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3.5-plus-20260420",
@@ -8690,6 +9256,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 256000,
+          "input": 0.375,
+          "output": 2.25,
+          "read": 0.0375,
+          "write": 0.46875
+        }
+      ],
       "context": 1000000,
       "maxOutput": 65536,
       "created": 1777261368,
@@ -8702,7 +9277,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3.6-27b",
@@ -8806,6 +9381,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 256000,
+          "input": 0.75,
+          "output": 3,
+          "read": 0.075,
+          "write": 0.9375
+        }
+      ],
       "context": 1000000,
       "maxOutput": 65536,
       "created": 1777261362,
@@ -8818,7 +9402,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3.6-plus",
@@ -8835,6 +9419,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 256000,
+          "input": 1.3,
+          "output": 3.9,
+          "read": 0.13,
+          "write": 1.625
+        }
+      ],
       "context": 1000000,
       "maxOutput": 65536,
       "created": 1775133557,
@@ -8847,7 +9440,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3.7-flash",
@@ -8864,6 +9457,22 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 32000,
+          "input": 0.1,
+          "output": 0.4,
+          "read": 0.02,
+          "write": 0.125
+        },
+        {
+          "threshold": 256000,
+          "input": 0.2,
+          "output": 0.8,
+          "read": 0.04,
+          "write": 0.25
+        }
+      ],
       "context": 1000000,
       "maxOutput": 131072,
       "created": 1785190561,
@@ -8876,7 +9485,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3.7-max",
@@ -8920,6 +9529,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 256000,
+          "input": 0.96,
+          "output": 3.84,
+          "read": 0.192,
+          "write": 1.2
+        }
+      ],
       "context": 1000000,
       "maxOutput": 131072,
       "created": 1780491783,
@@ -8931,7 +9549,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "qwen/qwen3.7-plus:batch",
@@ -9709,6 +10327,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 2.5,
+          "output": 5,
+          "read": 0.4,
+          "write": null
+        }
+      ],
       "context": 2000000,
       "maxOutput": 1800000,
       "created": 1774979019,
@@ -9721,7 +10348,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "x-ai/grok-4.20-multi-agent",
@@ -9738,6 +10365,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 2.5,
+          "output": 5,
+          "read": 0.4,
+          "write": null
+        }
+      ],
       "context": 2000000,
       "maxOutput": 1800000,
       "created": 1774979158,
@@ -9750,7 +10386,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "x-ai/grok-4.3",
@@ -9767,6 +10403,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 2.5,
+          "output": 5,
+          "read": 0.4,
+          "write": null
+        }
+      ],
       "context": 1000000,
       "maxOutput": 900000,
       "created": 1777591821,
@@ -9779,7 +10424,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "x-ai/grok-4.3:batch",
@@ -9796,6 +10441,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 2,
+          "output": 4,
+          "read": 0.32,
+          "write": null
+        }
+      ],
       "context": 1000000,
       "maxOutput": 900000,
       "created": 1777591821,
@@ -9808,7 +10462,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "x-ai/grok-4.5",
@@ -9825,6 +10479,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 4,
+          "output": 12,
+          "read": 0.6,
+          "write": null
+        }
+      ],
       "context": 500000,
       "maxOutput": 450000,
       "created": 1783523154,
@@ -9837,7 +10500,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "x-ai/grok-4.6",
@@ -9854,6 +10517,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 4,
+          "output": 12,
+          "read": 1,
+          "write": null
+        }
+      ],
       "context": 500000,
       "maxOutput": 450000,
       "created": 1786548957,
@@ -9866,7 +10538,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "x-ai/grok-4.6:batch",
@@ -9883,6 +10555,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 3.2,
+          "output": 9.6,
+          "read": 0.8,
+          "write": null
+        }
+      ],
       "context": 500000,
       "maxOutput": 450000,
       "created": 1786548957,
@@ -9895,7 +10576,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "x-ai/grok-4.7",
@@ -9912,6 +10593,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 4,
+          "output": 12,
+          "read": 1,
+          "write": null
+        }
+      ],
       "context": 500000,
       "maxOutput": 450000,
       "created": 1790007541,
@@ -9924,7 +10614,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "x-ai/grok-4.7:batch",
@@ -9941,6 +10631,15 @@
       "write1h": null,
       "tiered": true,
       "request": null,
+      "bands": [
+        {
+          "threshold": 200000,
+          "input": 3.2,
+          "output": 9.6,
+          "read": 0.8,
+          "write": null
+        }
+      ],
       "context": 500000,
       "maxOutput": 450000,
       "created": 1790007541,
@@ -9953,7 +10652,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-29T14:16:20.912Z"
     },
     {
       "id": "z-ai/glm-4.5-air",
