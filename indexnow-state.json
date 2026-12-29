@@ -59,7 +59,7 @@
     "https://tokenrate.dev/models/deepseek-v4-flash": "1b30bd9a99a67627034f3f64a4371fe33fa816a28ddf26b2d12040aa33554cd8",
     "https://tokenrate.dev/models/deepseek-v4-1-flash": "fa9f309752a3864bce45627058eeeb16496074f6932c26ca185d53fa768db9a9",
     "https://tokenrate.dev/models/gemini-2-5-flash-image": "c7db5b685ef358835829ab3cbf1d2fd3fe3502ebacc41b61eb1db93204d9cd8b",
-    "https://tokenrate.dev/models/gemini-2-5-flash-lite": "fd655653da64fe4ae62c20e667695d113fe59e7de1f3d84f0b317b0a1a20926f",
+    "https://tokenrate.dev/models/gemini-2-5-flash-lite": "f19f441a21908f1c4699dbb65c89404014113fd4e5f0d15cf615054732b42ca0",
     "https://tokenrate.dev/models/gemini-3-pro-image": "8b2fa92aa8b37b9de15ccfcae2b7bbf6687c8218fcbe16656ef3169febc9f543",
     "https://tokenrate.dev/models/gemini-3-1-flash-image": "ca0c1927519b62b315af79f8af5a76e5a7231611eb4fabaca38436610d158e8d",
     "https://tokenrate.dev/models/gemini-3-1-flash-lite": "bbce83eb3f2dc5578bbcba627bb7ef05e08b9242c12a2348ce009de49777320d",
@@ -67,7 +67,7 @@
     "https://tokenrate.dev/models/gemini-3-5-flash": "6620afda406c60b786c763585a4c0dfb99d350199742e75b1d0dea244d719312",
     "https://tokenrate.dev/models/gemini-3-5-flash-lite": "9c99cf3bdd41d6d3317d4606041aa94e7bbd7dc51d0a383e05e6b9a7521f3498",
     "https://tokenrate.dev/models/gemini-3-6-flash": "6c484007912655863dff90918c9fddafee6d791cb3c482abfde5e6cdc476e1c8",
-    "https://tokenrate.dev/models/gemini-3-7-flash": "174db48b94e0eb205ddb7dfafb22c3b4f1e2dd88f988011260d6b361434dbd6e",
+    "https://tokenrate.dev/models/gemini-3-7-flash": "e2b7fe4a2388096f273c63e56f644f99f0037b58533eb6ad16d48743b89bfd65",
     "https://tokenrate.dev/models/gemini-3-8-flash": "cce36a8a81dca51bf7bf54747d6c0bb06e09f88b0c5c99b95f068639f3f3d1d2",
     "https://tokenrate.dev/models/gemini-4-argon": "8474afc750ff9f6b49e39086e288890653ee2f7002ffa9e9b395fe3cf3155d96",
     "https://tokenrate.dev/models/gemini-4-carbon": "8cacb0ab5b8032fb63a4c0e363e6db27ad8eb259cf0771aedd8727efe30d9a92",
@@ -322,7 +322,15 @@
     "https://tokenrate.dev/compare/gemini-4-hydrogen-vs-gemini-4-carbon": "54033b9f16069cb7900e71e7f918aa5d7ec219fbd7bbdd714f9c24227175f7d2",
     "https://tokenrate.dev/compare/gpt-6-3-astra-vs-claude-opus-5-6": "0f9a154b4a6060380fa7c68851bef3a89f2dd0a923dccbb4b843eaa52d60ff4f",
     "https://tokenrate.dev/compare/gpt-6-3-astra-vs-gpt-6-2-sol": "c03d6af093d32d976dbb4a32805166e53e8f17532edab10c6328684eaa03b9ff",
-    "https://tokenrate.dev/tools/prompt-caching": "8b9385cd3756246c16325b31c37bc665de4939e540854203e5af2c02792bbd0a"
+    "https://tokenrate.dev/tools/prompt-caching": "8b9385cd3756246c16325b31c37bc665de4939e540854203e5af2c02792bbd0a",
+    "https://tokenrate.dev/tools/claude-tokens-to-dollars": "63b3aaad550e622fd0fc6107e696537d1d59a212e80f6ee3cc7f2149a4a888e2",
+    "https://tokenrate.dev/tools/github-copilot-token-calculator": "2f090e4dd3d18e73428dab8348d282e89f48d8e1ca2df32ec068529086ea042b",
+    "https://tokenrate.dev/blog/building/ai-agent-cost-per-task": "ee1a531b1fe55da8dbf9117e89e91526ce4de51f5a4f10497bb0d87325b99da5",
+    "https://tokenrate.dev/blog/building/ai-chatbot-cost-per-1000-conversations": "ecf55fb06d8991c01c516e5a3207fcf3e87769d6a27735a041d1646780c4f4ab",
+    "https://tokenrate.dev/blog/building/rag-cost-per-query": "b42827748b6d4bda14b34188c8af86f69f8bdb8c5a849ae1e317dd09ead098b5",
+    "https://tokenrate.dev/blog/comparisons/ai-coding-assistant-pricing-comparison": "af4d01ca2bbcbeb519d6ced9c9eb0e1d5912bd7d7124b45b04324ee717ddea32",
+    "https://tokenrate.dev/blog/cost-optimization/free-ai-apis-and-limits": "9460a1f5668eb1a1d7eab14650fbb36a01685b9f0a00b549a29479d1c65d5917",
+    "https://tokenrate.dev/blog/providers/deepseek-v4-1-flash-pricing": "4f987bb145ea2d348a92daaaedcfa83a0057ab5f7909d7b71ef29c1db604b56e"
   },
   "pending": {
     "https://tokenrate.dev/privacy": {
@@ -595,11 +603,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/models/gemini-2-5-flash-lite": {
-      "hash": "f19f441a21908f1c4699dbb65c89404014113fd4e5f0d15cf615054732b42ca0",
-      "priority": 1,
-      "queuedAt": 1798374411512
-    },
     "https://tokenrate.dev/models/gemini-3-pro-image": {
       "hash": "01ad29dc80c9262d30313209389eea916a5e35bbe1d03aaad3b82d563b28684b",
       "priority": 1,
@@ -629,11 +632,6 @@
       "hash": "d5ab0fa3bab5733ccf82bedac036cc59e9ca896f70190d072c3908bbcb30dd4b",
       "priority": 1,
       "queuedAt": 1798491452122
-    },
-    "https://tokenrate.dev/models/gemini-3-7-flash": {
-      "hash": "e2b7fe4a2388096f273c63e56f644f99f0037b58533eb6ad16d48743b89bfd65",
-      "priority": 1,
-      "queuedAt": 1798374411512
     },
     "https://tokenrate.dev/models/gemini-3-8-flash": {
       "hash": "a72b396cb710c09c905b89803da04e5d4e5c594b68f4ef61f881768e6b6ff9ca",
@@ -1804,53 +1802,13 @@
       "hash": "b79f52ffa9cc9717d88a3e98ec341ef4fbb48b6728ffae14b8f0779051e1afbb",
       "priority": 1,
       "queuedAt": 1798569364047
-    },
-    "https://tokenrate.dev/tools/claude-tokens-to-dollars": {
-      "hash": "63b3aaad550e622fd0fc6107e696537d1d59a212e80f6ee3cc7f2149a4a888e2",
-      "priority": 0,
-      "queuedAt": 1798571016971
-    },
-    "https://tokenrate.dev/tools/github-copilot-token-calculator": {
-      "hash": "2f090e4dd3d18e73428dab8348d282e89f48d8e1ca2df32ec068529086ea042b",
-      "priority": 0,
-      "queuedAt": 1798571016971
-    },
-    "https://tokenrate.dev/blog/building/ai-agent-cost-per-task": {
-      "hash": "ee1a531b1fe55da8dbf9117e89e91526ce4de51f5a4f10497bb0d87325b99da5",
-      "priority": 0,
-      "queuedAt": 1798572750699
-    },
-    "https://tokenrate.dev/blog/building/ai-chatbot-cost-per-1000-conversations": {
-      "hash": "ecf55fb06d8991c01c516e5a3207fcf3e87769d6a27735a041d1646780c4f4ab",
-      "priority": 0,
-      "queuedAt": 1798572750699
-    },
-    "https://tokenrate.dev/blog/comparisons/ai-coding-assistant-pricing-comparison": {
-      "hash": "af4d01ca2bbcbeb519d6ced9c9eb0e1d5912bd7d7124b45b04324ee717ddea32",
-      "priority": 0,
-      "queuedAt": 1798572750699
-    },
-    "https://tokenrate.dev/blog/providers/deepseek-v4-1-flash-pricing": {
-      "hash": "4f987bb145ea2d348a92daaaedcfa83a0057ab5f7909d7b71ef29c1db604b56e",
-      "priority": 0,
-      "queuedAt": 1798572750699
-    },
-    "https://tokenrate.dev/blog/cost-optimization/free-ai-apis-and-limits": {
-      "hash": "9460a1f5668eb1a1d7eab14650fbb36a01685b9f0a00b549a29479d1c65d5917",
-      "priority": 0,
-      "queuedAt": 1798572750699
-    },
-    "https://tokenrate.dev/blog/building/rag-cost-per-query": {
-      "hash": "b42827748b6d4bda14b34188c8af86f69f8bdb8c5a849ae1e317dd09ead098b5",
-      "priority": 0,
-      "queuedAt": 1798572750699
     }
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798599235177,
+  "nextAttemptAt": 1798581237261,
   "lastAttempt": {
-    "at": "2026-12-29T18:36:05.917Z",
+    "at": "2026-12-29T20:53:57.261Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
