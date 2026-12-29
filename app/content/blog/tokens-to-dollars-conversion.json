@@ -3,11 +3,11 @@
   "category": "fundamentals",
   "kind": "guide",
   "title": "Tokens to Dollars: Calculate an AI API Request",
-  "description": "A worked input and output token calculation, with the billing categories that a simple token converter cannot include.",
-  "tldr": "Multiply input tokens by the input price, output tokens by the output price, then divide each by one million and add them. A single total token count cannot give an exact bill when input and output have different rates.",
+  "description": "Convert AI tokens to dollars with one formula, a live price table and worked examples for a single request, a monthly bill and a $10 budget.",
+  "tldr": "Multiply your input tokens by the input price and your output tokens by the output price, add the two, and divide by one million. There is no single price for a token: on December 29, a million tokens cost anywhere from about $0.18 to $14.40 on the models below.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-18",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-29",
   "tags": [
     "tokens",
     "API pricing",
@@ -30,31 +30,40 @@
   ],
   "sections": [
     {
-      "heading": "Start with the usage record",
-      "body": "Your API response or provider dashboard should report input and output usage separately. Input includes instructions, the current message and any conversation history sent again. Output includes generated text and, for some models, reasoning tokens. A total token count hides the split, so a precise cost calculation starts with both counts."
+      "heading": "What a million tokens costs",
+      "body": "A token is a piece of a word. One million tokens is roughly 800,000 English words. Most requests send much more text than they get back, so this table assumes 80% input and 20% output.\n\n{{cost input=800000 output=200000 prompt=2000 requests=1 | gpt-6-luna, claude-haiku-5-5, gemini-helium, claude-sonnet-5-6, gpt-6-2-sol, claude-opus-5-6, gpt-6-3-astra}}\n\nThe mix matters as much as the model. On Claude Sonnet 5.6, a million tokens costs $2 if it is all input and $10 if it is all output."
     },
     {
       "heading": "Use the formula",
-      "body": "USD = (input tokens × input price per million + output tokens × output price per million) ÷ 1,000,000. For example, assume 2,000 input tokens at $3 per million and 500 output tokens at $15 per million. Input costs $0.006; output costs $0.0075; the request costs $0.0135. These are illustrative rates, not a quote for a named model."
+      "body": "Dollars = (input tokens × input price + output tokens × output price) ÷ 1,000,000, where both prices are per million tokens.\n\nFor 2,000 input tokens and 500 output tokens on a model that charges $2 and $10:\n\n1. Input: 2,000 × $2 ÷ 1,000,000 = $0.004\n2. Output: 500 × $10 ÷ 1,000,000 = $0.005\n3. Total: $0.009, a little under one cent\n\nThe reply was a quarter of the size of the prompt and still cost more."
     },
     {
-      "heading": "Scale a request into a budget",
-      "body": "At 10,000 identical requests, the example costs $135 before discounts or other billable services. Use real usage samples, not only a best-case prompt. Conversation history can grow on later turns, and retries increase the number of requests. For a monthly forecast, multiply each observed token class by expected monthly request count before applying its rate.\n\nTry the [support chatbot workload](/tools/api-cost-estimator?workload=support) for 60,000 monthly calls. See how [the same workload changes over time](/changes)."
+      "heading": "Turn one request into a monthly bill",
+      "body": "Multiply the cost of one request by how many you expect. A support chatbot that handles 60,000 messages a month, with 2,000 tokens in and 300 out each time, comes to:\n\n{{cost input=2000 output=300 requests=60000 | gpt-6-luna, claude-haiku-5-5, gemini-helium, claude-sonnet-5-6, claude-opus-5-6}}\n\nAdd retries. If 5% of requests run twice, multiply by 1.05. Watch conversations too, because each new message sends the earlier ones again. [See what a full conversation costs](/blog/building/ai-chatbot-cost-per-1000-conversations), or [change the numbers](/tools/api-cost-estimator?workload=support)."
     },
     {
-      "heading": "Check billing exceptions",
-      "body": "Provider price pages may list separate rates for cached input, batch processing, long context, images, audio, tool calls and service tiers. A text-token estimate omits those categories. Check the exact model ID, route and billing date on the provider's price page before treating an estimate as an invoice. [Open the Tokens to USD calculator](/tools/token-to-usd) for current catalog rates and separate input/output entry."
+      "heading": "Turn dollars back into tokens",
+      "body": "Divide your budget by the blended price per million. At 80% input and 20% output, Claude Sonnet 5.6 averages $3.60 per million, so $10 buys about 2.8 million tokens. GPT-6 Luna averages $0.18, so the same $10 buys about 55 million.\n\nThat is around 1,100 Sonnet requests, or 22,000 Luna requests, at 2,000 tokens in and 500 out. [Set a budget and see how far it goes](/tools/token-to-usd)."
+    },
+    {
+      "heading": "Why your bill may not match",
+      "body": "Four things break a simple estimate:\n\n1. Reasoning models bill their hidden thinking as output.\n2. Cached input is cheaper, and writing to the cache can cost more than normal input.\n3. Some models charge more for the whole request once a prompt passes a size limit.\n4. Web search, images, audio and file storage have their own prices.\n\nUse the token counts in the API response instead of counting the words yourself. Then [check them against the invoice](/blog/building/reconcile-ai-api-invoice)."
     }
   ],
   "faq": [
     {
       "question": "Can I convert one million tokens into one fixed dollar amount?",
-      "answer": "No. The amount depends on the model, provider, input/output mix and any special billing categories."
+      "answer": "No. The price depends on the model and on how many of the tokens are input or output."
+    },
+    {
+      "question": "How many tokens is $1 worth?",
+      "answer": "With 80% input and 20% output, $1 buys about 5.5 million tokens on GPT-6 Luna and about 278,000 on Claude Sonnet 5.6, at December 29, 2026 prices."
     },
     {
       "question": "Are reasoning tokens free?",
-      "answer": "Usually not. Check the provider's usage record and pricing rules. When reasoning is already included in reported output tokens, do not add it again."
+      "answer": "No. They are billed as output. They are normally included in the reported output count, so do not add them twice."
     }
   ],
-  "ctaText": "Use the TokenRate tools to calculate cost from your own usage and the current model rates."
+  "ctaText": "Use the TokenRate tools to calculate cost from your own usage and the current model rates.",
+  "pricingAsOf": "2026-12-29"
 }

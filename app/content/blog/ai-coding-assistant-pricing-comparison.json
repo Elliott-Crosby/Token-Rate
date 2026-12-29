@@ -1,0 +1,83 @@
+{
+  "slug": "ai-coding-assistant-pricing-comparison",
+  "kind": "guide",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "pricingAsOf": "2026-12-29",
+  "relatedSlugs": [],
+  "category": "comparisons",
+  "title": "AI Coding Assistant Pricing: Copilot, Claude Code, Codex and Grok Build",
+  "seoTitle": "AI Coding Assistant Pricing Compared (2026)",
+  "description": "GitHub Copilot, Claude Code, Codex and Grok Build (formerly Cursor) plans side by side, plus what one coding session costs at API prices.",
+  "tldr": "Paid plans start at $8 to $20 a month. Copilot Pro at $10 is the cheapest way to use several companies' models, and the only plan here with a published dollar allowance. If you code with it most days, a $100 plan can cost less than pay-as-you-go API prices.",
+  "tags": [
+    "coding assistants",
+    "GitHub Copilot",
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ],
+  "sources": [
+    {
+      "label": "GitHub Copilot plans",
+      "url": "https://docs.github.com/en/copilot/get-started/plans"
+    },
+    {
+      "label": "Claude plans",
+      "url": "https://claude.com/pricing"
+    },
+    {
+      "label": "Codex pricing",
+      "url": "https://learn.chatgpt.com/docs/pricing"
+    },
+    {
+      "label": "Grok plans",
+      "url": "https://grok.com/pricing"
+    },
+    {
+      "label": "Grok Build models and pricing",
+      "url": "https://docs.grok.com/build/agents-window/models-and-pricing"
+    },
+    {
+      "label": "Claude Code cost guide",
+      "url": "https://code.claude.com/docs/en/costs"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Monthly plans side by side",
+      "body": "Individual plans in US dollars, checked on December 29, 2026, before tax:\n\n| Product | Entry plan | Middle plan | Top plan |\n| --- | --- | --- | --- |\n| GitHub Copilot | Pro $10 | Pro+ $39 | Max $100 |\n| Claude (includes Claude Code) | Pro $20 | Max $100 | Ultra $200 |\n| ChatGPT (includes Codex) | Plus $20 | Pro $100 or $200 | Pro $500 |\n| Grok Build | Plus $8 | Premium $30 or Super $100 | Ultra $200 |\n\nClaude Pro is $17 a month if you pay for a year. ChatGPT also has an $8 Go plan with a limited version of Codex. Copilot, Codex and Grok Build have free plans with small allowances.\n\nLooking for Cursor? Its pricing page now leads to Grok Build. Existing Cursor Pro, Pro+ and Ultra plans keep working, but new customers are offered the plans above."
+    },
+    {
+      "heading": "What each plan really includes",
+      "body": "Only Copilot states its allowance in money. One Copilot credit is worth $0.01:\n\n| Copilot plan | Price | Credits | Worth of usage |\n| --- | --- | --- | --- |\n| Pro | $10 | 1,500 | $15 |\n| Pro+ | $39 | 7,000 | $70 |\n| Max | $100 | 20,000 | $200 |\n\nPart of the individual allowance is a flexible amount on top of the base credits, so check the current total before you buy.\n\nThe others describe limits by comparison. Claude Max has five times the usage of Pro, and Ultra has ten times the weekly usage of Pro. Max also comes with $100 of API credit a month, and Ultra with $200. Grok Premium has four times the usage of Plus. None of those pages says how many tokens you get. You have to try the plan to learn whether it lasts you a month.\n\nWatch one detail with Grok Build: its plans cover Grok and Composer models only. Claude, GPT and Gemini models are charged separately at API prices, and only on Premium and above."
+    },
+    {
+      "heading": "What one coding session costs at API prices",
+      "body": "API prices give a common yardstick. Picture a solid session of 40 steps. It starts with 20,000 tokens of code, and every step adds 1,500 tokens of files and results plus 500 tokens written by the model. Caching is on.\n\n{{cost input=2360000 cached=2262000 written=98000 output=20000 prompt=98000 requests=20 | gpt-6-luna, claude-haiku-5-5, claude-sonnet-5-6, gpt-6-2-sol, claude-opus-5-6, gpt-6-3-astra}}\n\n{{bars input=2360000 cached=2262000 written=98000 output=20000 prompt=98000 requests=20 | gpt-6-luna, claude-haiku-5-5, claude-sonnet-5-6, gpt-6-2-sol, claude-opus-5-6, gpt-6-3-astra}}\n\nThe last column is one session on each of 20 working days. Copilot charges its credits at these same rates for the Claude and GPT models we checked, so the $15 in Copilot Pro covers about 22 of these sessions on Sonnet 5.6, or 11 on Opus 5.6."
+    },
+    {
+      "heading": "Plan or pay as you go?",
+      "body": "Below roughly one session a day on a mid-priced model, paying by the token costs about the same as a $10 to $20 plan. You can stop whenever you like.\n\nHeavy use is different. Anthropic says businesses average about $13 per developer for each active day of Claude Code, or $150 to $250 a month. If that is you, a $100 plan is the better deal as long as its limits hold.\n\nModel choice moves the bill more than the plan does. In the table above, Opus 5.6 costs twice as much as Sonnet 5.6, and about 30 times as much as Luna."
+    },
+    {
+      "heading": "Which one to pick",
+      "body": "1. You want one cheap plan with several companies' models: Copilot Pro at $10.\n2. You mostly want Claude: Claude Pro at $20. Move to Max only after you hit the limit often.\n3. You already pay for ChatGPT Plus: try Codex first, since it is included.\n4. You like the Cursor editor and are happy with Grok models: Grok Build Plus at $8 or Premium at $30.\n5. You code a few times a month, or need it in automated scripts: use an API key and pay for what you use.\n\nTake the monthly option first. Use it for two normal weeks, look at the usage page, and then decide. We compared prices here and did not test which one writes better code.\n\n[Work out your Copilot credits](/tools/github-copilot-token-calculator) or [convert Claude tokens to dollars](/tools/claude-tokens-to-dollars)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the cheapest AI coding assistant?",
+      "answer": "Among paid individual plans we checked, Grok Build Plus is $8 a month and covers Grok and Composer models only. GitHub Copilot Pro is $10 and includes models from several companies. Copilot, Codex and Grok Build also have limited free plans."
+    },
+    {
+      "question": "Is Claude Code included in Claude Pro?",
+      "answer": "Yes. Claude Pro is $20 a month, or $17 a month when paid yearly, and includes Claude Code within the plan's usage limits."
+    },
+    {
+      "question": "What happened to Cursor pricing?",
+      "answer": "Cursor's pricing page now leads to Grok Build. Its documentation says older Cursor plans keep working as they are, and new customers start on the current Free, Plus, Premium, Super and Ultra plans."
+    }
+  ],
+  "readTime": "3 min read"
+}

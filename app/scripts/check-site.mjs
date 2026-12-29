@@ -56,6 +56,7 @@ for (const url of urls) {
   const html = read(path+'.html')
   const head = html.split('</head>')[0]
   assert.ok(depths.has(path), url+' unreachable via indexable pages')
+  assert.ok(!html.includes('{{rates') && !html.includes('{{cost') && !html.includes('{{bars'), url+' unrendered live table')
   assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1, url+' primary heading')
   assert.equal((head.match(/rel="canonical"/g) ?? []).length, 1, url+' canonical count')
   for (const [seen, value, field] of [

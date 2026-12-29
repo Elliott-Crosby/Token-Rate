@@ -1,0 +1,77 @@
+{
+  "slug": "deepseek-v4-1-flash-pricing",
+  "kind": "guide",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "pricingAsOf": "2026-12-29",
+  "relatedSlugs": [],
+  "category": "providers",
+  "title": "DeepSeek V4.1 Flash Pricing: Peak, Off-Peak and Cheaper Hosts",
+  "seoTitle": "DeepSeek V4.1 Flash Pricing: Peak vs Off-Peak",
+  "description": "DeepSeek V4.1 Flash costs $0.15 in and $0.60 out per million tokens off-peak, and double at peak. See the hours in US time and when other hosts win.",
+  "tldr": "DeepSeek charges $0.15 per million input tokens and $0.60 per million output for V4.1 Flash, and twice that during peak hours. Peak falls in the evening and overnight in the United States. GPT-6 Luna is cheaper for one-off prompts, while DeepSeek wins when most of the prompt is cached.",
+  "tags": [
+    "DeepSeek",
+    "DeepSeek Flash",
+    "pricing"
+  ],
+  "sources": [
+    {
+      "label": "DeepSeek API pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "label": "OpenRouter hosts for this version",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints"
+    },
+    {
+      "label": "OpenRouter FAQ",
+      "url": "https://openrouter.ai/docs/faq"
+    },
+    {
+      "label": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "DeepSeek's own prices",
+      "body": "These are DeepSeek's direct rates per million tokens, checked on December 29, 2026. The name to use in your code is deepseek-flash, which currently runs version DeepSeek-V4.1-Flash-1214.\n\n| Model and time | Input | Cached input | Output |\n| --- | --- | --- | --- |\n| V4.1 Flash off-peak | $0.15 | $0.003 | $0.60 |\n| V4.1 Flash peak | $0.30 | $0.006 | $1.20 |\n| V4 Pro off-peak | $0.66 | $0.022 | $1.98 |\n| V4 Pro peak | $1.32 | $0.044 | $3.96 |\n\nBoth can read up to 1 million tokens at once. The older names deepseek-v4-flash and deepseek-v4-flash-vision-exp still work, but they now run V4.1 Flash at the Flash price."
+    },
+    {
+      "heading": "When peak prices apply",
+      "body": "Peak hours are 01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday, except on Chinese public holidays. In winter time that is:\n\n| Place | First peak | Second peak |\n| --- | --- | --- |\n| London | 1 to 4 am | 6 to 10 am |\n| New York | 8 to 11 pm | 1 to 5 am |\n| Los Angeles | 5 to 8 pm | 10 pm to 2 am |\n\nThe first US peak starts on Sunday evening, because it is already Monday in UTC. A normal US working day is entirely off-peak. European mornings are not.\n\nOvernight jobs are the trap. A batch that starts at 1 am in New York pays double. Start it at 5 am or on a Friday night and it costs half as much. The times shift by an hour when the clocks change."
+    },
+    {
+      "heading": "What real jobs cost",
+      "body": "Direct DeepSeek prices for 10,000 requests, with nothing cached:\n\n| Job | Tokens in / out | Off-peak | Peak |\n| --- | --- | --- | --- |\n| Sort a message | 400 / 10 | $0.66 | $1.32 |\n| Support reply | 2,000 / 300 | $4.80 | $9.60 |\n| Answer from documents | 5,000 / 500 | $10.50 | $21.00 |\n| Coding request | 6,000 / 1,200 | $16.20 | $32.40 |\n\nGPT-6 Luna and Claude Haiku 5.5 charge $0.10 in and $0.50 out. They would answer the same 10,000 document questions for $7.50. DeepSeek is no longer automatically the cheapest choice."
+    },
+    {
+      "heading": "Where DeepSeek wins: repeated text",
+      "body": "DeepSeek's cached rate is one fiftieth of its normal input rate, and it lists no extra charge for writing to the cache. That suits agents and long chats, which send the same text again and again.\n\nTake a 20-step agent task that reads 445,000 tokens, with 408,500 of them cached, and writes 6,000. For 1,000 tasks:\n\n| Model | Cost |\n| --- | --- |\n| DeepSeek V4.1 Flash off-peak | $10.30 |\n| GPT-6 Luna | $11.65 |\n| DeepSeek V4.1 Flash peak | $20.60 |\n\nSo the order depends on the clock. Off-peak, DeepSeek is slightly ahead. At peak, Luna costs a little over half as much. [See how the agent example works](/blog/building/ai-agent-cost-per-task)."
+    },
+    {
+      "heading": "Other companies host it for less",
+      "body": "DeepSeek publishes its models, so other companies can run them. On December 29, OpenRouter listed 49 companies serving this exact version. Current OpenRouter rates:\n\n{{rates | deepseek-v4-1-flash-1214, deepseek-v4-1-flash, deepseek-v4-pro-0813, gpt-6-luna}}\n\nThe lowest price we saw was $0.015 in and $0.06 out, from a host running a 90% discount. Discounts like that end, so do not build a yearly budget on one.\n\nCheck three things before you pick a host. Some run a compressed copy, shown as fp4 or fp8, which can change the answers. Speeds vary a lot. And the host sees everything you send, so read its data policy. This matters for DeepSeek's own service as well."
+    },
+    {
+      "heading": "Should you use it?",
+      "body": "1. Agents and long chats outside peak hours: yes, test it against GPT-6 Luna.\n2. Short, one-off requests: Luna or Haiku 5.5 is cheaper than DeepSeek direct.\n3. Large jobs that can wait: compare hosts, choose one, and run outside peak hours.\n4. Private or regulated data: choose a host whose terms and location you can accept, whatever the price.\n\nRun 50 of your own requests and count the answers you would accept. We compared prices here and did not test quality. [Compare DeepSeek models](/providers/deepseek)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does the DeepSeek Flash API cost?",
+      "answer": "DeepSeek charges $0.15 per million input tokens and $0.60 per million output tokens off-peak, and $0.30 and $1.20 at peak, as of December 29, 2026. Cached input is $0.003 off-peak."
+    },
+    {
+      "question": "What are DeepSeek peak hours?",
+      "answer": "01:00 to 04:00 and 06:00 to 10:00 UTC, Monday to Friday, except Chinese public holidays. In New York winter time that is 8 to 11 pm and 1 to 5 am."
+    },
+    {
+      "question": "Is DeepSeek cheaper than GPT-6 Luna?",
+      "answer": "Not for uncached prompts on DeepSeek's own API. It can be cheaper off-peak when most of the prompt is cached, or through another host."
+    }
+  ],
+  "readTime": "3 min read"
+}

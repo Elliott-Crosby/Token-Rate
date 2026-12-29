@@ -4,11 +4,11 @@
   "kind": "guide",
   "title": "Claude API Pricing: How to Calculate Your Bill",
   "seoTitle": "Claude API Pricing: Haiku, Sonnet & Opus Costs",
-  "description": "Compare Claude Haiku, Sonnet and Opus prices per million tokens on OpenRouter. See a sample request and learn how cache and batch charges affect your bill.",
-  "tldr": "Claude models have separate input and output rates. The exact model and billing features matter: prompt cache writes, cache reads, batch processing and long context can affect the final cost.",
+  "description": "Current Claude Haiku, Sonnet, Opus and Fable prices per million tokens, with worked examples for caching, batch jobs, long prompts and web search.",
+  "tldr": "Claude Haiku 5.5 costs $0.10 per million input tokens and $0.50 per million output. Sonnet 5.6 is $2 and $10, Opus 5.6 is $4 and $20, and Fable 5.2 is $8 and $40. Start with Sonnet, move simple jobs to Haiku, and cache any long text you send more than once.",
   "readTime": "3 min read",
   "publishedAt": "2026-06-11",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-29",
   "tags": [
     "Claude",
     "Anthropic",
@@ -19,31 +19,56 @@
     {
       "label": "Anthropic API pricing",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "label": "Anthropic prompt caching",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
     }
   ],
   "sections": [
     {
-      "heading": "Start with the exact model name",
-      "body": "Anthropic's pricing page lists individual Claude models and billing categories. Record the model ID returned by your API and the date of the price sheet. A family nickname like “Sonnet” is not enough to quote a reliable rate because versions can differ."
+      "heading": "Claude prices per million tokens",
+      "body": "Anthropic charges one rate for the text you send (input) and a higher rate for the text Claude writes (output). On every current model, output costs five times as much as input.\n\n{{rates | claude-haiku-5-5, claude-sonnet-5-6, claude-opus-5-6, claude-fable-5-2, claude-haiku-4-5, claude-sonnet-4-6, claude-opus-4-8}}\n\nThe older models at the bottom are there for a reason. Haiku 4.5 costs ten times as much as Haiku 5.5, and Opus 4.8 costs more than Opus 5.6. If your code still names an older model, test the newer one before looking for any other saving."
     },
     {
-      "heading": "Estimate a standard request",
-      "body": "Get input and output token counts from the Anthropic usage record. Multiply each by its current per-million-token rate and add. For illustration, 2,000 input at $3 per million and 500 output at $15 per million totals $0.0135. Those sample rates are arithmetic examples; confirm the applicable live model rate before budgeting."
+      "heading": "Check the direct rates, cache and batch prices",
+      "body": "These are Anthropic's own rates for three common models. Batch means you send a group of requests and collect the answers later, for half the normal price."
     },
     {
-      "heading": "Account for cache and batch",
-      "body": "Anthropic separates cache creation and cache read billing from ordinary input. Repeated context may save money only when the cache is actually hit. Its batch feature can change eligible processing rates. Add these categories from the usage report rather than charging all input at one price.\n\nUse the [Haiku threshold calculator](/blog/providers/claude-haiku-5-5-long-context-pricing) to price a prompt just above 100,000 tokens."
+      "heading": "What the same request costs on each model",
+      "body": "Take a 2,000-token prompt with a 500-token reply. That is about 1,500 English words in and 375 out.\n\n{{cost input=2000 output=500 requests=10000 | claude-haiku-5-5, claude-sonnet-5-6, claude-opus-5-6, claude-fable-5-2}}\n\n{{bars input=2000 output=500 requests=10000 | claude-haiku-5-5, claude-sonnet-5-6, claude-opus-5-6, claude-fable-5-2}}\n\nOn December 29 that came to $4.50 for 10,000 requests on Haiku and $90 on Sonnet. A twentyfold gap is large enough to pay for some checking. Run 50 of your real requests through both and count how many Haiku answers you would accept."
     },
     {
-      "heading": "Compare models on your tasks",
-      "body": "Test a cheap, mid-range and high-capability Claude option on the same representative requests. Track pass rate, average output length, latency and retries. A model with a higher per-token rate may still be economical when it reduces rework. [Use the calculator](/tools/token-to-usd) to price the measured counts."
+      "heading": "The Haiku price jump at 100,000 tokens",
+      "body": "Haiku 5.5 is cheap only up to 100,000 input tokens. Go over and the whole request, including the output, moves to rates five times higher.\n\nA 100,000-token prompt with a 1,000-token reply costs $0.0105. Add one more input token and it costs about $0.0525. Splitting the document or trimming old conversation keeps you under the line. [Test your own prompt size](/blog/providers/claude-haiku-5-5-long-context-pricing).\n\nSonnet 5.6, Opus 5.6 and Fable 5.2 have no such jump. They charge the same rate up to their 1 million token limit."
+    },
+    {
+      "heading": "When caching pays for itself",
+      "body": "Caching lets Claude reuse text it has already read, such as a long set of instructions or a manual. Writing to the cache costs 1.25 times the input rate for five minutes of storage, or 2 times for an hour. Reading it back costs a small fraction of the input rate: one twentieth on Sonnet 5.6 and Opus 5.6.\n\nSuppose 100 customers ask about the same 10,000-token manual on Sonnet 5.6, with no gap longer than five minutes:\n\n| Setup | Cost of the manual text |\n| --- | --- |\n| Sent fresh each time | $2.00 |\n| Written once, read 99 times | $0.124 |\n\nThe five-minute cache is ahead after a single reuse, and the one-hour cache after two. The text must be at least 512 tokens on the current models and must match exactly from the start of the prompt. Put anything that changes, such as the date or a customer name, after it. [Compare your own reuse rate](/tools/prompt-caching)."
+    },
+    {
+      "heading": "Charges that surprise people",
+      "body": "Newer Claude models split the same text into more tokens. Anthropic says Claude 4.7 and later use about 30% more than its earlier models, so an old token count will understate a new bill.\n\nWeb search costs $10 per 1,000 searches, and the results are billed as input tokens on top. Tool definitions also count as input on every call. Keeping requests in the United States adds 10%.\n\nThere is no free API tier and new accounts get no free credit. The smallest credit purchase is $5. A Claude Pro subscription does not pay for API calls, although the Max and Ultra plans now include some API credit each month."
+    },
+    {
+      "heading": "Which Claude model to start with",
+      "body": "Start on Sonnet 5.6 and record how often its answers are good enough. Then try the same requests on Haiku 5.5. Sorting, tagging and pulling fields out of documents often work there at one twentieth of the price.\n\nMove up to Opus 5.6 only for the requests Sonnet gets wrong. Opus costs twice as much, so it wins when it saves a retry or a person's time. Use batch for anything that can wait, since it halves both rates and can be combined with caching.\n\n[Convert your own Claude tokens to dollars](/tools/claude-tokens-to-dollars)."
     }
   ],
   "faq": [
     {
       "question": "Is Claude subscription pricing the same as Claude API pricing?",
-      "answer": "No. Consumer subscription plans and developer API usage are separate billing products."
+      "answer": "No. Claude Pro, Max and Ultra are monthly plans for the apps. API usage is billed by the token. Max and Ultra include some monthly API credit, and Pro does not."
+    },
+    {
+      "question": "Does the Claude API have a free tier?",
+      "answer": "No. Anthropic says there is no free tier, no self-serve trial and no starting credit. The minimum purchase is $5."
+    },
+    {
+      "question": "What is the cheapest Claude model?",
+      "answer": "Claude Haiku 5.5, at $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 100,000 tokens, as of December 29, 2026."
     }
   ],
-  "ctaText": "Estimate your own usage with TokenRate tools, then compare with the provider's billing page."
+  "ctaText": "Estimate your own usage with TokenRate tools, then compare with the provider's billing page.",
+  "pricingAsOf": "2026-12-29"
 }

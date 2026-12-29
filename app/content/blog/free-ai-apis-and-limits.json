@@ -1,0 +1,99 @@
+{
+  "slug": "free-ai-apis-and-limits",
+  "kind": "guide",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "pricingAsOf": "2026-12-29",
+  "relatedSlugs": [],
+  "category": "cost-optimization",
+  "title": "Free AI APIs and Their Real Limits",
+  "seoTitle": "Free AI APIs in 2026: Real Limits Compared",
+  "description": "Gemini, Groq, OpenRouter and Cloudflare still have free AI APIs. See the daily limits, which free offers have ended, and when paying costs pennies.",
+  "tldr": "Google Gemini, Groq, OpenRouter and Cloudflare still offer free API use. Groq and OpenRouter stop you at 100 and 50 requests a day. Those same 100 requests would cost under $1 a month on GPT-6 Luna, so use free tiers for learning and pay once real people depend on it.",
+  "tags": [
+    "free API",
+    "rate limits",
+    "Gemini",
+    "Groq",
+    "OpenRouter"
+  ],
+  "sources": [
+    {
+      "label": "Gemini API pricing",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "label": "Gemini rate limits",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+    },
+    {
+      "label": "Groq rate limits",
+      "url": "https://console.groq.com/docs/rate-limits"
+    },
+    {
+      "label": "OpenRouter rate limits",
+      "url": "https://openrouter.ai/docs/api_reference/limits"
+    },
+    {
+      "label": "Cloudflare Workers AI pricing",
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+    },
+    {
+      "label": "Cerebras rate limits",
+      "url": "https://inference-docs.cerebras.ai/support/rate-limits"
+    },
+    {
+      "label": "Mistral plans and limits",
+      "url": "https://docs.mistral.ai/"
+    },
+    {
+      "label": "GitHub Models retirement",
+      "url": "https://docs.github.com/en/github-models"
+    },
+    {
+      "label": "Anthropic API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Free AI APIs that still work",
+      "body": "Checked on December 29, 2026. All four keep working month after month, though limits can change without much notice.\n\n| Service | Free limit | Good for |\n| --- | --- | --- |\n| Google Gemini | Varies by model and account | Current Gemini models at no cost |\n| Groq | 100 requests and 200,000 tokens a day on most chat models | Fast replies from open models |\n| OpenRouter | 50 requests a day, 20 a minute | Trying many models |\n| Cloudflare Workers AI | 10,000 Neurons a day | Apps already on Cloudflare |\n\nOn Google, the free models include Gemini Helium, Gemini Hydrogen and Gemini 3.8 Flash. The stronger Neon and Carbon models have no free use. Google does not publish one number for the limit. You have to sign in to AI Studio to see yours."
+    },
+    {
+      "heading": "What the limits mean in practice",
+      "body": "Groq's free plan allows 10 requests a minute. With a normal 1,300-token request, you reach 100 requests a day before you reach the token limit. One busy user could do that in an afternoon.\n\nOpenRouter raises its limit from 50 to 1,000 free requests a day once you have bought $10 of credit in total. The credit is still yours to spend on paid models, so this is the best value on the list.\n\nCloudflare counts in Neurons, its own unit of computing work. With 1,000 tokens in and 300 out, 10,000 Neurons is about 190 requests a day on gpt-oss-120b, or 380 on the smaller gpt-oss-20b."
+    },
+    {
+      "heading": "Free offers that have ended or never existed",
+      "body": "Many lists online are out of date. As of December 29:\n\n| Service | What you get now |\n| --- | --- |\n| GitHub Models | Shut down on July 30, 2026 |\n| Mistral | The free plan no longer includes API use |\n| Cerebras | $5 of credit that expires after 30 days, and you must add a payment method |\n| Claude API | No free tier, trial or starting credit. Minimum purchase is $5 |\n\nCerebras is still useful for a short test. It should not be counted as a permanent free tier."
+    },
+    {
+      "heading": "The hidden price of free",
+      "body": "Read the data terms before sending anything private. Google says it uses content from the free Gemini tier to improve its products, and that it does not do this on the paid tier. Do not put customer messages, contracts or health details through a free tier with terms like that.\n\nFree limits also stop you suddenly. When you hit one, the service returns error 429 and your app stops answering until the limit resets. Handle that error, and show people a clear message."
+    },
+    {
+      "heading": "Paying often costs pennies",
+      "body": "Here is what 3,000 requests a month, or 100 a day, costs on cheap paid models. Each request is 1,000 tokens in and 300 out.\n\n{{cost input=1000 output=300 requests=3000 | gpt-6-luna, claude-haiku-5-5, mistral-5-flash, gpt-oss-120b, gemini-helium}}\n\n{{bars input=1000 output=300 requests=3000 | gpt-6-luna, claude-haiku-5-5, mistral-5-flash, gpt-oss-120b, gemini-helium}}\n\nIf you have built workarounds to stay inside a free limit, such as several accounts or long delays, compare that effort with a bill under a dollar. [Find the cheapest model for your usage](/compare/cheapest-ai-models)."
+    },
+    {
+      "heading": "Which free API to choose",
+      "body": "1. Learning or a school project: Google Gemini.\n2. Comparing models: OpenRouter, and buy $10 of credit if 50 requests is too few.\n3. You need quick replies: Groq.\n4. Your site already runs on Cloudflare: Workers AI.\n5. Real users or private data: a cheap paid model with a monthly spending limit.\n\nWrite your code so the model name and web address are settings you can change. Free tiers come and go, and switching should take a minute."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is there a completely free AI API?",
+      "answer": "Yes, with limits. Google Gemini, Groq, OpenRouter and Cloudflare Workers AI all allow some free API use as of December 29, 2026."
+    },
+    {
+      "question": "Is the Claude API free?",
+      "answer": "No. Anthropic says the Claude API has no free tier, trial or starting credit. The minimum purchase is $5."
+    },
+    {
+      "question": "Can I use a free AI API for a business?",
+      "answer": "It is fine for a prototype. For customers, the daily limits, sudden stops and data terms make a cheap paid model the safer choice."
+    }
+  ],
+  "readTime": "3 min read"
+}

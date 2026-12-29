@@ -3,11 +3,11 @@
   "category": "cost-optimization",
   "kind": "guide",
   "title": "OpenRouter or a Direct API: Compare the Full Cost",
-  "description": "Compare OpenRouter and direct provider billing using actual model route, credit fees, features and support needs.",
-  "tldr": "OpenRouter says it passes through inference pricing without a markup, while charging fees when credits are purchased. Compare the exact route and fees with a direct provider account, then test reliability and feature support.",
+  "description": "OpenRouter adds 5.5% when you buy credit. See what that costs at $5, $100 and $1,000 a month, and when routing is still cheaper than going direct.",
+  "tldr": "OpenRouter passes on provider prices and charges 5.5% when you buy credit by card, with an $0.80 minimum. Go direct if you use one provider heavily. Use OpenRouter if you switch between models, or if you use open models where another host is much cheaper.",
   "readTime": "3 min read",
   "publishedAt": "2026-05-28T16:55:00.000Z",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-29",
   "tags": [
     "OpenRouter",
     "API routing",
@@ -20,37 +20,62 @@
       "url": "https://openrouter.ai/docs/faq"
     },
     {
+      "label": "OpenRouter model catalog",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
       "label": "OpenAI API pricing",
       "url": "https://developers.openai.com/api/docs/pricing"
     },
     {
       "label": "Anthropic API pricing",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "label": "DeepSeek API pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing"
     }
   ],
   "sections": [
     {
-      "heading": "Separate inference rates from credit fees",
-      "body": "OpenRouter's FAQ says it passes through provider inference prices without markup, but charges a fee when you buy credits. A claim that every OpenRouter token has a generic 0–10% markup is misleading. Your effective spend depends on the credit fee, any provider route selected and whether a direct account offers a discount or committed-use terms."
+      "heading": "What the OpenRouter fee costs you",
+      "body": "OpenRouter says it does not mark up token prices. It makes its money when you buy credit: 5.5% by card with a minimum of $0.80, or 5% with cryptocurrency.\n\n| Credit you buy | Card fee | Real cost added |\n| --- | --- | --- |\n| $5 | $0.80 | 16% |\n| $10 | $0.80 | 8% |\n| $25 | $1.38 | 5.5% |\n| $100 | $5.50 | 5.5% |\n| $1,000 | $55.00 | 5.5% |\n\nBuy at least $15 at a time so the minimum fee does not bite. Do not buy years of credit either. Refunds are only available for 24 hours, and OpenRouter reserves the right to expire credit after one year."
     },
     {
-      "heading": "Compare the same model and route",
-      "body": "Take a real usage sample with input and output counts. Price it using the exact OpenRouter route and the exact direct provider model. Check whether automatic routing can change provider or model behavior. Do not compare a discounted cached or batch direct rate against a standard routed inference rate without stating the difference.\n\nUse the [model directory](/models) to match listing IDs. A change in the [OpenRouter index](/changes) can reflect routing even when a direct price stays flat."
+      "heading": "Compare your own usage",
+      "body": "Enter one typical request. The calculator uses the same model on both sides so the difference is only the route."
     },
     {
-      "heading": "Operational differences matter",
-      "body": "A router may simplify multi-provider access and failover. Direct access may give you earlier features, provider-specific controls, support or account-level agreements. Evaluate rate limits, data handling and outage behavior for your workload. A small token-rate difference can be outweighed by failures or engineering time."
+      "heading": "When going direct is cheaper",
+      "body": "If nearly all of your spending goes to one company, open an account there. At $1,000 a month you save about $660 a year in fees, and you deal with that company's support yourself.\n\nAlso check the exact price on the OpenRouter listing. It can be higher than the provider's own. On December 29 the catalog showed GPT-5.6 Sol at $5.50 and $33 per million tokens while OpenAI's price was $5 and $30. Its GPT-6.2 Sol and Claude Sonnet 5.6 listings matched the direct prices."
     },
     {
-      "heading": "Make a monthly comparison",
-      "body": "Use [Tokens to USD](/tools/token-to-usd) for the base text estimate, then add credit purchase fees and any non-text or tool charges. Repeat for low, expected and high traffic. Verify live terms before purchasing because pricing and routing options change."
+      "heading": "When OpenRouter is cheaper",
+      "body": "Open models can be run by anyone, so hosts compete on price. DeepSeek charges $0.15 input and $0.60 output per million for V4.1 Flash outside its busy hours. On December 29, OpenRouter listed 49 companies serving that same version, and the lowest price was $0.015 and $0.06 under a 90% discount. That gap is far bigger than a 5.5% fee.\n\nThe cheapest host is not always a good choice. Hosts differ in speed, in how much they compress the model, and in what they do with your data. Pick one you trust and tell OpenRouter to use only that one. [Read the DeepSeek price breakdown](/blog/providers/deepseek-v4-1-flash-pricing)."
+    },
+    {
+      "heading": "A middle option: bring your own key",
+      "body": "You can connect your own OpenAI or Anthropic key to OpenRouter. The provider bills you directly, and OpenRouter charges nothing on the first $25,000 of usage each month on its pay-as-you-go plan. Above that it charges 5%.\n\nFor most small teams this removes the fee and keeps one connection for every model. The catch is that you still need an account and credit with each provider."
+    },
+    {
+      "heading": "Which one to choose",
+      "body": "1. One provider, steady use: go direct.\n2. Testing several models: use OpenRouter and buy $25 of credit.\n3. One main provider plus backups: use OpenRouter with your own key.\n4. Open models such as DeepSeek or Qwen: compare hosts on OpenRouter, then fix the one you want.\n\nBefore you switch, send the same 50 requests through both. Compare the billed cost, speed and failures. A router that saves you from one outage can be worth more than the fee. [Compare model prices](/tools/compare-prices)."
     }
   ],
   "faq": [
     {
-      "question": "Does OpenRouter add a blanket per-token markup?",
-      "answer": "Its FAQ says inference pricing is passed through without markup; credit purchases carry a fee. Check current terms and the route used."
+      "question": "Does OpenRouter add a markup to every token?",
+      "answer": "OpenRouter says it does not. It charges a fee when you buy credit: 5.5% by card, with an $0.80 minimum, or 5% by cryptocurrency."
+    },
+    {
+      "question": "Do OpenRouter credits expire?",
+      "answer": "OpenRouter reserves the right to expire unused credit one year after purchase."
+    },
+    {
+      "question": "Is OpenRouter free with my own API key?",
+      "answer": "On pay-as-you-go, there is no OpenRouter fee on the first $25,000 of usage per month at list prices. The provider still bills you for the tokens."
     }
   ],
-  "ctaText": "Estimate your own usage with TokenRate tools, then compare with the provider's billing page."
+  "ctaText": "Estimate your own usage with TokenRate tools, then compare with the provider's billing page.",
+  "pricingAsOf": "2026-12-29"
 }

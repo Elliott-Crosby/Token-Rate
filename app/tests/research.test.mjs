@@ -12,7 +12,9 @@ import { observe } from '../scripts/_lib/history.mjs'
 import { applySchedules } from '../scripts/_lib/providers.mjs'
 import { monthlyReport } from '../scripts/monthly-report.mjs'
 import { readScenario, rateFor, requestCost, escalationCost, costPerSuccess } from '../src/lib/scenario.mjs'
-import { accepted, run, summarize, tasks } from '../public/research/benchmark.mjs'
+import { accepted, ceiling, run, summarize, tasks, withBudget } from '../public/research/benchmark.mjs'
+import { usageCost } from '../src/lib/usage-cost.mjs'
+import { runInNewContext } from 'node:vm'
 
 const near = (n,expected) => assert.ok(Math.abs(n-expected)<1e-9,n+' != '+expected)
 const csv = path => readFileSync('public/research/'+path,'utf8').trim().split(/\r?\n/).slice(1).map(r=>r.split(','))
@@ -137,5 +139,41 @@ test('offline evaluator checks exact answers and retains failed billed attempts'
   assert.equal(records[0].output,7)
   assert.equal(records[0].reasoning,3)
   assert.equal(records.at(-1).summary.retries,1)
-  near(records.at(-1).summary.costPerSuccess,.012)
+  near(records.at(-1).summary.costPerSuccess,.01*(tasks.length+1)/tasks.length)
+})
+
+test('model test answers are right, distinct and inside the budget',async () => {
+  assert.equal(tasks.length,40)
+  assert.equal(new Set(tasks.map(t => t[1])).size,40)
+  assert.ok(Object.values(Object.groupBy(tasks,t => t[0])).every(group => group.length === 8))
+  for (const [,prompt,expected] of tasks.filter(t => t[1].startsWith('What does this JavaScript print'))) {
+    const lines = []
+    runInNewContext(prompt.split('\n\n').slice(1).join('\n\n'),{console:{log:(...a) => lines.push(a.join(' '))}})
+    assert.equal(lines.join('\n'),expected)
+  }
+  assert.ok(accepted({x:1},'```json\n{"x":1}\n```'))
+  assert.ok(!accepted('6','6.'))
+  let calls = 0
+  const price = {input:0,output:1e-3}
+  const call = withBudget(10,{m:price},async () => { calls++; return {usage:{cost:3}} })
+  const body = {model:'m',messages:[{content:'x'}]}
+  assert.equal(ceiling(price,'x'),4)
+  await call(body); await call(body); await call(body)
+  await assert.rejects(call(body),/Stopped before/)
+  assert.equal(calls,3)
+})
+
+test('live guide tables price caching and long prompts, and the word count guide matches its data',() => {
+  const model = {input:2,output:10,read:.1,write:2.5,bands:[{threshold:1000,input:4,output:15,read:.2,write:5}]}
+  near(usageCost(model,{input:1000,output:100}),.003)
+  near(usageCost(model,{input:1001,output:100}),.005504)
+  near(usageCost(model,{input:5000,output:100,prompt:900}),.011)
+  near(usageCost(model,{input:445000,output:6000,cached:408500,written:36500,prompt:900}),.1921)
+  near(usageCost({input:1,output:1},{input:100,output:0,cached:50,written:50}),.0001)
+  const counts = readFileSync('public/research/words/counts.csv','utf8').trim().split(/\r?\n/).slice(1).map(l => l.split(','))
+  assert.equal(counts.length,60)
+  const english = counts.filter(r => r[1] === 'English').map(r => Number(r[6])).sort((a,b) => a-b)
+  const guide = JSON.parse(readFileSync('content/blog/how-many-tokens-in-1000-words.json','utf8'))
+  assert.equal((english[14]+english[15])/2,1231)
+  for (const n of [1231,english[0],english.at(-1)]) assert.ok(guide.tldr.includes(n.toLocaleString('en-US')))
 })

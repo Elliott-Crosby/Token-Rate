@@ -1,0 +1,77 @@
+{
+  "slug": "ai-chatbot-cost-per-1000-conversations",
+  "kind": "guide",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "pricingAsOf": "2026-12-29",
+  "relatedSlugs": [],
+  "category": "building",
+  "title": "AI Chatbot Cost per 1,000 Conversations",
+  "seoTitle": "AI Chatbot Cost per 1,000 Conversations (2026)",
+  "description": "A six-message support chat costs about $1.60 per 1,000 conversations on a small model and $65 on Claude Opus 5.6. See the math and how to cut it.",
+  "tldr": "A typical six-message chat costs about $1.63 per 1,000 conversations on GPT-6 Luna or Claude Haiku 5.5, $33 on Claude Sonnet 5.6 and $65 on Opus 5.6. Most of the input is old messages being sent again, so caching cuts the Sonnet bill by over 40%.",
+  "tags": [
+    "chatbot",
+    "customer support",
+    "API costs"
+  ],
+  "sources": [
+    {
+      "label": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "label": "Anthropic API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "label": "Gemini API pricing",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "label": "OpenAI prompt caching",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-caching"
+    },
+    {
+      "label": "Anthropic prompt caching",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What 1,000 conversations cost",
+      "body": "Our example chat has six customer messages of 60 tokens and six replies of 200 tokens. The bot also carries 1,000 tokens of instructions. No caching and no document search yet.\n\n{{cost input=10260 output=1200 prompt=2360 requests=1000 | gpt-6-luna, claude-haiku-5-5, gemini-helium, claude-sonnet-5-6, gpt-6-2-sol, claude-opus-5-6}}\n\n{{bars input=10260 output=1200 prompt=2360 requests=1000 | gpt-6-luna, claude-haiku-5-5, gemini-helium, claude-sonnet-5-6, claude-opus-5-6}}\n\nEven the expensive end is under seven cents per conversation. For a small business with 1,000 chats a month, answer quality matters much more than the token price."
+    },
+    {
+      "heading": "Why a chat costs more than its words",
+      "body": "The customer and the bot only wrote 1,560 tokens between them. We were billed for 11,460. Models do not remember anything, so each new message sends the instructions and the whole chat again.\n\n| Message | Tokens sent | Running total |\n| --- | --- | --- |\n| 1 | 1,060 | 1,060 |\n| 2 | 1,320 | 2,380 |\n| 3 | 1,580 | 3,960 |\n| 4 | 1,840 | 5,800 |\n| 5 | 2,100 | 7,900 |\n| 6 | 2,360 | 10,260 |\n\nLong chats grow faster than you expect. Twelve messages instead of six would send 29,880 tokens, almost three times as much."
+    },
+    {
+      "heading": "Caching is the easiest saving",
+      "body": "Caching charges a lower rate for text the model has just read. In this chat, 7,900 of the 10,260 input tokens are repeats. Here is the same 1,000 conversations if every repeat is served from the cache:\n\n{{cost input=10260 cached=7900 written=2360 output=1200 prompt=2360 requests=1000 | gpt-6-luna, claude-haiku-5-5, claude-sonnet-5-6, gpt-6-2-sol, claude-opus-5-6}}\n\nThat is the best case. A cache expires after a few minutes, so a customer who goes to lunch starts it again. Keep fixed instructions first in the prompt and put the date, name and order number after them."
+    },
+    {
+      "heading": "Adding your help articles",
+      "body": "Most support bots look up a few help articles before each reply. Adding 1,500 tokens of articles to all six messages puts the total at 19,260 input tokens:\n\n{{cost input=19260 output=1200 prompt=3860 requests=1000 | gpt-6-luna, claude-haiku-5-5, claude-sonnet-5-6, claude-opus-5-6}}\n\nThe articles change with every question, so they are hard to cache. Sending two good passages instead of five is the better fix. [See the full cost of document search](/blog/building/rag-cost-per-query)."
+    },
+    {
+      "heading": "Estimate your own monthly bill",
+      "body": "This tool prices single messages. Multiply your conversations by the average number of customer messages to get the request count. One thousand conversations of six messages is 6,000 requests."
+    },
+    {
+      "heading": "What we would do",
+      "body": "1. Start with GPT-6 Luna or Claude Haiku 5.5. Read 50 real answers before deciding you need more.\n2. Send only the hard questions to Sonnet 5.6 or GPT-6.2 Sol.\n3. Limit reply length. Customers prefer short answers, and output costs five times as much as input.\n4. After ten messages, replace the oldest part of the chat with a short summary.\n5. Set a monthly spending limit with your provider before launch, so that a bug or a spammer cannot run up the bill.\n\nThese figures cover the AI model only. Chat software, hosting and staff time are separate, and are usually larger. [Work out the cost per user](/blog/building/ai-saas-cost-per-user-calculation)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does one AI chatbot conversation cost?",
+      "answer": "For six messages without document search, about $0.0016 on GPT-6 Luna, $0.033 on Claude Sonnet 5.6 and $0.065 on Claude Opus 5.6, at December 29, 2026 prices."
+    },
+    {
+      "question": "Why does the cost go up as a chat gets longer?",
+      "answer": "The whole conversation is sent again with every new message, so later messages carry more input tokens than earlier ones."
+    }
+  ],
+  "readTime": "3 min read"
+}

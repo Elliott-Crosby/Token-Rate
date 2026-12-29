@@ -112,7 +112,8 @@ function article(post: BlogPost) {
       + (post.pricingAsOf ? ` · Prices as of ${post.pricingAsOf.slice(0, 10)}` : ''),
     absolute(post.tldr ?? post.description),
     ...(data ? [(data.caption ? data.caption + '\n\n' : '') + table(data.columns, data.rows)] : []),
-    ...post.sections.map(s => `#### ${s.heading}\n\n${absolute(s.body)}`),
+    // Live tables hold OpenRouter rates, which this export must not repeat.
+    ...post.sections.map(s => `#### ${s.heading}\n\n${absolute(s.body.replace(/^\{\{.*\}\}$/gm, `Current table: ${SITE_URL}${articlePath(post)}`))}`),
     ...post.faq.map(f => `#### ${f.question}\n\n${absolute(f.answer)}`),
   ].join('\n\n')
 }

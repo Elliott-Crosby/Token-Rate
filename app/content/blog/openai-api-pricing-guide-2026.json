@@ -3,11 +3,11 @@
   "category": "providers",
   "kind": "guide",
   "title": "OpenAI API Pricing: Estimate a Real Request",
-  "description": "Compare GPT token prices on OpenRouter and calculate the cost of a 2,000-token prompt and 500-token reply. Check caching, batch and reasoning charges.",
-  "tldr": "OpenAI quotes separate model-specific input and output rates. Use the exact API model ID and measured usage; cached input, batch processing and reasoning can change the amount billed.",
+  "description": "Current GPT-6 Luna, Terra, Sol and Astra prices per million tokens, with worked examples for caching, batch, long prompts and hidden reasoning tokens.",
+  "tldr": "GPT-6 Luna costs $0.10 per million input tokens and $0.50 per million output. GPT-6.1 Terra is $1 and $5, GPT-6.2 Sol is $2 and $10, and GPT-6.3 Astra is $8 and $40. Prompts above 272,000 tokens cost more, and work that can wait costs up to half as much.",
   "readTime": "3 min read",
   "publishedAt": "2026-06-11",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-29",
   "tags": [
     "OpenAI",
     "API pricing",
@@ -26,31 +26,56 @@
     {
       "label": "OpenAI Batch API",
       "url": "https://developers.openai.com/api/docs/guides/batch"
+    },
+    {
+      "label": "OpenAI deprecations",
+      "url": "https://developers.openai.com/api/docs/deprecations"
     }
   ],
   "sections": [
     {
-      "heading": "Match the API model",
-      "body": "OpenAI's pricing page lists rates by model and usage category. Match the model ID in your API call or usage export, and note the date you checked it. The name in a chat product or an old article may not identify the API SKU on your invoice."
+      "heading": "OpenAI prices per million tokens",
+      "body": "OpenAI charges separately for the text you send (input) and the text the model writes (output). Each GPT-6 model has a second, higher set of rates for very long prompts.\n\n{{rates | gpt-6-luna, gpt-6-1-terra, gpt-6-2-sol, gpt-6-3-astra}}\n\nIf you still use GPT-4o or GPT-4o mini, act now. OpenAI shuts both off in its API on January 14, 2027 and names GPT-6 Luna as the replacement. Luna is also cheaper than GPT-4o mini on input and output."
     },
     {
-      "heading": "Do the basic calculation",
-      "body": "For text usage, multiply input tokens by the input rate and output tokens by the output rate, each divided by one million. Illustratively, 3,000 input at $2 per million plus 1,000 output at $8 per million costs $0.014. These are sample numbers used to show the method, not a current rate for a specific OpenAI model."
+      "heading": "Check the direct rates, cache and batch prices",
+      "body": "These are OpenAI's own rates for three of those models. Batch means you send a group of requests and collect the answers later, for half the normal price."
     },
     {
-      "heading": "Read the remaining line items",
-      "body": "Cached input can have a separate price. Batch jobs may qualify for reduced rates. Reasoning models may use billable reasoning tokens in output usage, and tools or multimodal input can have their own charges. Compare the API usage record with the full price sheet, not only the two headline token rates.\n\nTest the [Astra price step](/blog/providers/gpt-6-3-astra-api-cost) and compare the [Sol and Luna routing example](/blog/comparisons/ai-model-routing-cost-analysis)."
+      "heading": "What the same request costs on each model",
+      "body": "Take a 2,000-token prompt with a 500-token reply.\n\n{{cost input=2000 output=500 requests=10000 | gpt-6-luna, gpt-6-1-terra, gpt-6-2-sol, gpt-6-3-astra}}\n\n{{bars input=2000 output=500 requests=10000 | gpt-6-luna, gpt-6-1-terra, gpt-6-2-sol, gpt-6-3-astra}}\n\nOn December 29, 10,000 of these requests cost $4.50 on Luna and $360 on Astra. Very few products need Astra for every request. Send everything to a cheaper model first, then pass the failures up. [See when that second attempt still saves money](/blog/comparisons/ai-model-routing-cost-analysis)."
     },
     {
-      "heading": "Turn usage into a forecast",
-      "body": "Sample normal and long requests, then calculate a weighted average by feature. Multiply by expected monthly volume and include retries. [Tokens to USD](/tools/token-to-usd) handles standard text-token arithmetic; use your OpenAI dashboard to reconcile the final invoice."
+      "heading": "Hidden reasoning is billed as output",
+      "body": "Reasoning models think before they answer. You usually cannot see that text, but you pay for it at the output rate.\n\nSay GPT-6.2 Sol shows you a 200-token answer after 1,800 tokens of reasoning. You pay for 2,000 output tokens, which is $0.02, when the visible answer alone would be $0.002. This is the most common reason a bill is several times higher than an estimate.\n\nRead the output token count in the API response, since it already includes reasoning. Then try a lower reasoning effort and check whether the answers get worse. [Estimate reasoning cost](/blog/fundamentals/reasoning-models-worth-the-cost)."
+    },
+    {
+      "heading": "Long prompts cost double",
+      "body": "Once a prompt passes 272,000 tokens, the whole request moves to the long rates: twice the input price and 1.5 times the output price. Cached tokens count toward the limit.\n\nOn GPT-6.2 Sol with a 2,000-token reply, a 272,000-token prompt costs $0.564. A 273,000-token prompt costs $1.122. Removing 1,000 tokens of old conversation cuts that request in half. [Try the same step on Astra](/blog/providers/gpt-6-3-astra-api-cost)."
+    },
+    {
+      "heading": "Four ways to pay less",
+      "body": "1. Cache repeated text. On Sol, Terra and Astra, reading cached input costs one twentieth of the normal rate. The shared text must be at least 1,024 tokens and sit at the start of the prompt. Writing it costs 1.25 times the input rate.\n2. Let work wait. Batch takes 50% off. Background requests take 30% off with a 2-hour window, or 40% off with an 8-hour window.\n3. Avoid Fast mode unless a person is waiting. It doubles the token rates.\n4. Cap the reply length. Output costs five times as much as input, so a shorter answer saves more than a shorter prompt.\n\nTools are charged on top. Web search is $10 per 1,000 calls and hosted file search is $2.50 per 1,000 calls. On Luna, the search can cost more than the model."
+    },
+    {
+      "heading": "Which OpenAI model to start with",
+      "body": "Start with GPT-6 Luna for sorting, tagging, extraction and short answers. Move to Terra or Sol for writing, code and anything with several steps. Keep Astra for the few requests where a wrong answer costs real money.\n\nTo forecast a month, take 50 real requests, average their input and output counts, and multiply by your volume. Add your retry rate. [Price your request](/tools/token-to-usd)."
     }
   ],
   "faq": [
     {
       "question": "Does a ChatGPT plan include API calls?",
-      "answer": "ChatGPT subscriptions and API usage are billed separately unless a specific agreement states otherwise."
+      "answer": "No. ChatGPT plans and the API are billed separately."
+    },
+    {
+      "question": "What is the cheapest OpenAI model?",
+      "answer": "Among current GPT-6 models, GPT-6 Luna, at $0.10 per million input tokens and $0.50 per million output tokens as of December 29, 2026."
+    },
+    {
+      "question": "When does GPT-4o stop working in the API?",
+      "answer": "OpenAI lists January 14, 2027 for GPT-4o and GPT-4o mini, and recommends GPT-6 Luna as the replacement."
     }
   ],
-  "ctaText": "Estimate your own usage with TokenRate tools, then compare with the provider's billing page."
+  "ctaText": "Estimate your own usage with TokenRate tools, then compare with the provider's billing page.",
+  "pricingAsOf": "2026-12-29"
 }

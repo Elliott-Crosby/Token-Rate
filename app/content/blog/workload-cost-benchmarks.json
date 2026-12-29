@@ -26,7 +26,7 @@
     },
     {
       "heading": "A separate test for accepted work",
-      "body": "The optional runner defines five small checks before execution. It compares extracted invoice fields, a classification label, a constrained incident summary, a single-line JavaScript repair and an ordered JSON object against expected answers. It never executes returned code. These checks test exact constraints and reject some valid alternatives. They are separate from the illustrative token budgets above.\n\nFor each selected model the runner sends identical prompts at temperature zero with a 512-token output cap and allows one repeat after a failed check. It records provider, returned model, usage, reported cost, latency and acceptance per attempt. Each task has one fixture per repetition. Divide the full reported spend, including failed attempts, by accepted tasks. Missing billing data prevents a cost claim."
+      "body": "The optional runner defines 40 small checks before execution, eight each for extraction, classification, document questions, coding and JSON. It compares every reply against an expected answer. It never executes returned code. These checks test exact constraints and reject some valid alternatives. They are separate from the illustrative token budgets above.\n\nFor each selected model the runner sends identical prompts with a 4,000-token output cap and allows one repeat after a failed check. It records provider, returned model, usage, reported cost, latency and acceptance per attempt. Divide the full reported spend, including failed attempts, by accepted tasks. Missing billing data prevents a cost claim."
     }
   ],
   "sources": [

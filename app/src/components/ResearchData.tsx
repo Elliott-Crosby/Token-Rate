@@ -1,5 +1,5 @@
 import { formatMoney } from '@/lib/conversions'
-import { studyRows, tokenCsv, workloadCsv } from '@/lib/research'
+import { studyRows, tokenCsv, wordCsv, workloadCsv } from '@/lib/research'
 import type { BlogPost } from '@/lib/blog-types'
 import { articlePath } from '@/lib/blog'
 import { getModelBySlug } from '@/lib/models'
@@ -20,6 +20,21 @@ function Table({ headers, data, caption }: { headers: string[]; data: string[][]
       </tr>)}</tbody>
     </table>
   </div></>
+}
+
+function WordCounts() {
+  const books = Map.groupBy(studyRows(wordCsv), row => row[0])
+  return <>
+    <DataBars category="Text" unit="Tokens per 1,000 words" source="TokenRate · median of ten passages · o200k_base (GPT-4o)"
+      rows={[...books].map(([kind, rows]) => {
+        const n = rows.map(r => Number(r[6])).sort((a, b) => a - b)
+        return [kind, (n[Math.floor((n.length - 1) / 2)] + n[Math.floor(n.length / 2)]) / 2]
+      })} />
+    <div className="flex flex-wrap gap-x-4 text-sm">
+      <a href={wordCsv} download>Download all 60 counts (CSV)</a>
+      <a href="/research/words/measure.mjs" download>Script · Node 22</a>
+    </div>
+  </>
 }
 
 function DirectTable({ gpt }: { gpt: boolean }) {
@@ -44,6 +59,7 @@ export default function ResearchData({ post, index }: { post: BlogPost; index: n
       headers={['From (study window)','Input','Output','Read','Storage']}
       data={schedule.rates.map(p => [p.from,'$'+p.input,'$'+p.output,'$'+p.read,'$'+p.storage])} />
   }
+  if (slug === 'how-many-tokens-in-1000-words' && index === 1) return <WordCounts />
   if (index === 1 && ['openai-api-pricing-guide-2026','claude-api-pricing-guide-2026'].includes(slug))
     return <DirectTable gpt={slug.startsWith('openai')} />
   if (slug.startsWith('ai-price-report-') && index === 0)

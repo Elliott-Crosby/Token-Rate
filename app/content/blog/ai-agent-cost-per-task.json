@@ -1,0 +1,77 @@
+{
+  "slug": "ai-agent-cost-per-task",
+  "kind": "guide",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "pricingAsOf": "2026-12-29",
+  "relatedSlugs": [],
+  "category": "building",
+  "title": "What Does an AI Agent Cost per Task?",
+  "seoTitle": "AI Agent Cost per Task: Real Math by Model",
+  "description": "A 20-step AI agent task costs about $0.95 on Claude Sonnet 5.6, or $0.19 with caching. See why long tasks cost so much and how to cap them.",
+  "tldr": "A 20-step task costs about $0.95 on Claude Sonnet 5.6 without caching and $0.19 with it. Doubling the steps more than triples the uncached cost, because the agent rereads everything it has done at each step. Turn on caching first, then limit the steps.",
+  "tags": [
+    "AI agents",
+    "caching",
+    "API costs"
+  ],
+  "sources": [
+    {
+      "label": "Anthropic API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "label": "Anthropic prompt caching",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+    },
+    {
+      "label": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "label": "OpenAI prompt caching",
+      "url": "https://developers.openai.com/api/docs/guides/prompt-caching"
+    },
+    {
+      "label": "Claude Code cost guide",
+      "url": "https://code.claude.com/docs/en/costs"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What a 20-step task costs",
+      "body": "An AI agent works in a loop. It reads the task, uses a tool, reads the result and decides what to do next. Our example starts with 8,000 tokens of instructions and tool descriptions. Each of the 20 steps adds 1,200 tokens of results and 300 tokens written by the model.\n\n{{cost input=445000 output=6000 prompt=36500 requests=100 | gpt-6-luna, claude-haiku-5-5, gemini-helium, claude-sonnet-5-6, gpt-6-2-sol, claude-opus-5-6}}\n\nThe model wrote 6,000 tokens and read 445,000. Reading is almost the entire bill."
+    },
+    {
+      "heading": "Caching changes everything",
+      "body": "Nearly all of that reading is repeated. By step 20, the agent has seen the first 8,000 tokens twenty times. With caching, 408,500 of the 445,000 input tokens are charged at the low cached rate:\n\n{{cost input=445000 cached=408500 written=36500 output=6000 prompt=36500 requests=100 | gpt-6-luna, claude-haiku-5-5, claude-sonnet-5-6, gpt-6-2-sol, claude-opus-5-6}}\n\n{{bars input=445000 cached=408500 written=36500 output=6000 prompt=36500 requests=100 | gpt-6-luna, claude-haiku-5-5, claude-sonnet-5-6, gpt-6-2-sol, claude-opus-5-6}}\n\nOn Sonnet 5.6 the task drops from $0.95 to $0.19, about 80% less. This assumes every repeated token is found in the cache. Changing the instructions, the tool list or an early message breaks the match, and you pay full price for everything after it."
+    },
+    {
+      "heading": "Why long tasks get expensive fast",
+      "body": "Each step rereads all the steps before it, so the cost climbs faster than the step count. This is the same agent on Sonnet 5.6:\n\n| Steps | Tokens read | No caching | With caching |\n| --- | --- | --- | --- |\n| 10 | 147,500 | $0.33 | $0.10 |\n| 20 | 445,000 | $0.95 | $0.19 |\n| 40 | 1,490,000 | $3.10 | $0.43 |\n| 80 | 5,380,000 | $11.00 | $1.08 |\n\nAn agent stuck in a loop is therefore a real money problem. Left to run for 80 steps, one bad task costs as much as eleven normal ones."
+    },
+    {
+      "heading": "Test your own reuse",
+      "body": "Enter how much of your prompt repeats and how often. Agents that wait on slow tools for longer than the cache lasts will save less."
+    },
+    {
+      "heading": "Count finished tasks, not attempts",
+      "body": "A cheap agent that fails half the time is not cheap. Divide everything you spent, including failures, by the number of tasks that were done properly.\n\nIf a task costs $0.19 and 90% succeed, each good result costs $0.21. If a cheaper model costs $0.05 and only 20% succeed, each good result costs $0.25, and someone has to find the failures. [Work out cost per successful task](/blog/comparisons/compare-ai-models-cost-per-successful-task)."
+    },
+    {
+      "heading": "How to keep the bill under control",
+      "body": "1. Set a step limit. Start at twice the number of steps a normal task takes.\n2. Set a dollar limit per task and stop when it is reached.\n3. Shorten tool results. Returning 300 useful tokens instead of 1,200 shrinks every later step too.\n4. Only give the agent tools it needs. Every tool description is sent at every step.\n5. Give side jobs, such as searching files, to a cheaper model and return a short answer.\n\nFor a real reference point, Anthropic reports that businesses using its Claude Code agent average about $13 per developer on each active day, and that 90% of users stay under $30. [Compare coding assistant plans](/blog/comparisons/ai-coding-assistant-pricing-comparison)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why do AI agents use so many tokens?",
+      "answer": "An agent sends its instructions, tools and full history to the model at every step. In our 20-step example it reads 445,000 tokens to write 6,000."
+    },
+    {
+      "question": "How much does caching save on an agent?",
+      "answer": "About 80% in our 20-step example on Claude Sonnet 5.6, if every repeated token is read from the cache. Real savings are lower when the cache expires between steps."
+    }
+  ],
+  "readTime": "3 min read"
+}

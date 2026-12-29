@@ -3,11 +3,11 @@
   "category": "fundamentals",
   "kind": "guide",
   "title": "How Many Tokens Are in 1,000 Words?",
-  "description": "Use a rough English planning range, then measure tokens with the target model before relying on a cost estimate.",
-  "tldr": "For ordinary English prose, 1,000 words is often roughly 1,300–1,700 tokens. It is only a planning range. Code, lists, other languages and the chosen tokenizer can move the number substantially.",
+  "description": "We counted 60 passages of exactly 1,000 words. English came to about 1,230 tokens, French 27% more and German 37% more. See the results and costs.",
+  "tldr": "We counted 30 passages of 1,000 English words. The middle result was 1,231 tokens and the full range was 1,147 to 1,342. Budget 1,300 for GPT models and more for recent Claude models. Spanish, French and German need more.",
   "readTime": "3 min read",
   "publishedAt": "2026-02-05",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-29",
   "tags": [
     "word count",
     "token estimate"
@@ -19,33 +19,51 @@
       "url": "https://ai.google.dev/gemini-api/docs/tokens"
     },
     {
-      "label": "OpenAI API pricing",
-      "url": "https://developers.openai.com/api/docs/pricing"
+      "label": "Anthropic API pricing",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "label": "Project Gutenberg texts",
+      "url": "https://www.gutenberg.org/",
+      "note": "IDs 1342, 1661, 1228, 2000, 17489 and 2229"
     }
   ],
   "sections": [
     {
-      "heading": "A useful range, with limits",
-      "body": "A quick budget estimate for 1,000 words of plain English is about 1,300–1,700 tokens. Treat it as a range, not a conversion constant. Text with many numbers, symbols, URLs or code can have more tokens per word. Short common words and familiar phrasing can use fewer."
+      "heading": "The short answer",
+      "body": "1,000 words of ordinary English is about 1,230 tokens on the GPT-4o tokenizer. Use 1,300 when you plan a budget, so that a denser page does not catch you out.\n\n| English words | Typical tokens | Safe to budget |\n| --- | --- | --- |\n| 500 | 615 | 650 |\n| 1,000 | 1,230 | 1,300 |\n| 2,500 | 3,075 | 3,250 |\n| 10,000 | 12,300 | 13,000 |\n| 100,000 | 123,000 | 130,000 |\n\nEnter your own word count below. The calculator uses the common three-quarters rule, so it lands a little above our measured figure."
     },
     {
-      "heading": "Why a word count misses billable text",
-      "body": "Your API input includes more than the visible user prompt. System instructions, conversation history, retrieved passages, tool definitions and formatting may all be sent and billed. The model's output adds another count with a separate rate. A document of 1,000 words is therefore not the whole request.\n\nOur [nine-sample study](/blog/fundamentals/tokenizer-comparison) counted 53 tokens in 48 English words and 73 to 86 in a 56-word Spanish translation. Neither ratio is a reliable document-wide constant."
+      "heading": "What we measured",
+      "body": "We took six public-domain books, cut ten passages of exactly 1,000 words from the middle of each, and counted the tokens. The chart shows the middle result for each book."
     },
     {
-      "heading": "Measure before a large run",
-      "body": "Use the target provider's token counting method or inspect a small batch of actual API responses. Record a low, median and high case for your content. Price each with [Tokens to USD](/tools/token-to-usd), then multiply by expected volume. This catches expensive outliers that a single rule of thumb misses."
+      "heading": "Why the count moves",
+      "body": "Common short words are usually one token each. Long, rare or foreign words get split into pieces, and punctuation often adds a token of its own.\n\nThat is why the detective stories, which are full of dialogue and quotation marks, needed more tokens than the science book. German needed the most. These are old books, so treat them as a guide and count a sample of your own writing before a large job.\n\nCode, tables and data files are much heavier per word. In our [tokenizer study](/blog/fundamentals/tokenizer-comparison), the same data took 61 tokens as compact JSON and 102 with neat indentation."
     },
     {
-      "heading": "Worked planning example",
-      "body": "If you budget 1,500 input tokens for a 1,000-word draft and 500 output tokens, illustrative rates of $3 input and $15 output per million yield (1,500 × 3 + 500 × 15) / 1,000,000 = $0.012. Use measured counts and the exact model's current price for a real estimate."
+      "heading": "Other models count differently",
+      "body": "Each company cuts up text in its own way. Google says 100 Gemini tokens is about 60 to 80 English words, which puts 1,000 words between 1,250 and 1,670 tokens.\n\nAnthropic says Claude 4.7 and later produce about 30% more tokens than its earlier models for the same text. Allow at least 1,600 tokens per 1,000 words for those until you have a real count. Both companies have a tool that counts tokens before you send a request."
+    },
+    {
+      "heading": "What 1,000 words costs",
+      "body": "Suppose a model reads 1,000 words and writes 1,000 words back, at 1,300 tokens each way. The last column is for doing that 1,000 times.\n\n{{cost input=1300 output=1300 requests=1000 | gpt-6-luna, gemini-helium, gpt-6-2-sol, gpt-6-3-astra}}\n\nWriting costs far more than reading. Asking for a 300-word answer instead of 1,000 words cuts most of the bill.\n\nYour prompt also includes things you may not see, such as instructions, earlier messages and tool descriptions. All of them are billed as input every time. [Price your own token counts](/tools/token-to-usd)."
     }
   ],
   "faq": [
     {
       "question": "Is 1,000 words always 1,333 tokens?",
-      "answer": "No. That familiar estimate is a rough heuristic for English text, not a tokenizer result."
+      "answer": "No. That figure comes from the rule that a token is about three quarters of a word. Our English passages ranged from 1,147 to 1,342, so 1,333 is a cautious estimate for plain English."
+    },
+    {
+      "question": "How many words is 1,000 tokens?",
+      "answer": "About 810 words of ordinary English on the GPT-4o tokenizer, based on our 30 passages. Expect fewer for code, data or other languages."
+    },
+    {
+      "question": "How many tokens is one page?",
+      "answer": "A single-spaced page of about 500 English words is roughly 615 tokens."
     }
   ],
-  "ctaText": "Use the TokenRate tools to calculate cost from your own usage and the current model rates."
+  "ctaText": "Use the TokenRate tools to calculate cost from your own usage and the current model rates.",
+  "pricingAsOf": "2026-12-29"
 }

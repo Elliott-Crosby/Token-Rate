@@ -23,5 +23,8 @@ export const embeds: Record<string, [Tool, keyof typeof workloads, number]> = {
   'compare-ai-models-cost-per-successful-task': ['success', 'extraction', 2],
   'ai-saas-cost-per-user-calculation': ['user', 'support', 1],
   'openrouter-vs-direct-api-pricing-llm': ['migration', 'coding', 1],
+  'ai-chatbot-cost-per-1000-conversations': ['monthly', 'support', 4],
+  'ai-agent-cost-per-task': ['cache', 'agent', 3],
+  'rag-cost-per-query': ['monthly', 'rag', 5],
   'reasoning-models-worth-the-cost': ['reasoning', 'coding', 0],
 }

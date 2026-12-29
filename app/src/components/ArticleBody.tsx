@@ -1,6 +1,9 @@
 import type { ReactNode } from 'react'
 import ArticleTool from './ArticleTool'
 import ResearchData from './ResearchData'
+import DataBars from './DataBars'
+import { isLiveBlock, liveBlock } from '@/lib/live-blocks'
+import { MODELS_UPDATED_AT } from '@/lib/models'
 import Link from 'next/link'
 import type { BlogPost, ComparisonTable } from '@/lib/blog-types'
 
@@ -43,7 +46,18 @@ export function ArticleTable({ table, label, highlightFirstRow = false }: {
   )
 }
 
+function LiveBlock({ text, heading }: { text: string; heading: string }) {
+  const data = liveBlock(text)
+  if (!data) return null
+  if (data.kind === 'bars') return <DataBars category="Model" unit={data.unit} rows={data.rows} source="OpenRouter base rates" />
+  return <div>
+    <ArticleTable label={heading} table={data} />
+    <p className="site-meta pb-2">Live OpenRouter rates in USD. Checked <time dateTime={MODELS_UPDATED_AT}>{MODELS_UPDATED_AT}</time>.</p>
+  </div>
+}
+
 function renderBlock(block: string, heading: string, index: number) {
+  if (isLiveBlock(block)) return <LiveBlock key={index} text={block} heading={heading} />
   const lines = block.split('\n')
   if (lines.length >= 3 && lines.every(line => line.startsWith('|') && line.endsWith('|'))) {
     const [columns, separator, ...rows] = lines.map(line => line.slice(1, -1).split('|').map(cell => cell.trim()))

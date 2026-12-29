@@ -1,0 +1,61 @@
+kind,language,title,passage,words,characters,tokens
+Novel,English,Pride and Prejudice,1,1000,5534,1265
+Novel,English,Pride and Prejudice,2,1000,5611,1233
+Novel,English,Pride and Prejudice,3,1000,5786,1252
+Novel,English,Pride and Prejudice,4,1000,5468,1250
+Novel,English,Pride and Prejudice,5,1000,5755,1239
+Novel,English,Pride and Prejudice,6,1000,5678,1221
+Novel,English,Pride and Prejudice,7,1000,5755,1225
+Novel,English,Pride and Prejudice,8,1000,5706,1214
+Novel,English,Pride and Prejudice,9,1000,5674,1201
+Novel,English,Pride and Prejudice,10,1000,5668,1221
+Detective stories,English,The Adventures of Sherlock Holmes,1,1000,5397,1280
+Detective stories,English,The Adventures of Sherlock Holmes,2,1000,5331,1288
+Detective stories,English,The Adventures of Sherlock Holmes,3,1000,5226,1211
+Detective stories,English,The Adventures of Sherlock Holmes,4,1000,5368,1213
+Detective stories,English,The Adventures of Sherlock Holmes,5,1000,5486,1251
+Detective stories,English,The Adventures of Sherlock Holmes,6,1000,5466,1281
+Detective stories,English,The Adventures of Sherlock Holmes,7,1000,5479,1255
+Detective stories,English,The Adventures of Sherlock Holmes,8,1000,5375,1289
+Detective stories,English,The Adventures of Sherlock Holmes,9,1000,5313,1342
+Detective stories,English,The Adventures of Sherlock Holmes,10,1000,5345,1320
+Science,English,On the Origin of Species,1,1000,5589,1147
+Science,English,On the Origin of Species,2,1000,5883,1168
+Science,English,On the Origin of Species,3,1000,5978,1192
+Science,English,On the Origin of Species,4,1000,5920,1189
+Science,English,On the Origin of Species,5,1000,6164,1268
+Science,English,On the Origin of Species,6,1000,6137,1229
+Science,English,On the Origin of Species,7,1000,6097,1240
+Science,English,On the Origin of Species,8,1000,5999,1188
+Science,English,On the Origin of Species,9,1000,6154,1171
+Science,English,On the Origin of Species,10,1000,5921,1207
+Spanish novel,Spanish,Don Quijote,1,1000,5611,1575
+Spanish novel,Spanish,Don Quijote,2,1000,5821,1459
+Spanish novel,Spanish,Don Quijote,3,1000,5629,1365
+Spanish novel,Spanish,Don Quijote,4,1000,5315,1425
+Spanish novel,Spanish,Don Quijote,5,1000,5547,1424
+Spanish novel,Spanish,Don Quijote,6,1000,5381,1431
+Spanish novel,Spanish,Don Quijote,7,1000,5556,1433
+Spanish novel,Spanish,Don Quijote,8,1000,5528,1541
+Spanish novel,Spanish,Don Quijote,9,1000,5602,1488
+Spanish novel,Spanish,Don Quijote,10,1000,5402,1496
+French novel,French,Les Misérables I,1,1000,5986,1733
+French novel,French,Les Misérables I,2,1000,5806,1625
+French novel,French,Les Misérables I,3,1000,6256,1735
+French novel,French,Les Misérables I,4,1000,6100,1604
+French novel,French,Les Misérables I,5,1000,6006,1551
+French novel,French,Les Misérables I,6,1000,5971,1526
+French novel,French,Les Misérables I,7,1000,5898,1553
+French novel,French,Les Misérables I,8,1000,5991,1582
+French novel,French,Les Misérables I,9,1000,6140,1522
+French novel,French,Les Misérables I,10,1000,5951,1483
+German play,German,Faust,1,1000,6098,1664
+German play,German,Faust,2,1000,6123,1667
+German play,German,Faust,3,1000,6024,1672
+German play,German,Faust,4,1000,6004,1753
+German play,German,Faust,5,1000,6236,1808
+German play,German,Faust,6,1000,6017,1705
+German play,German,Faust,7,1000,5918,1663
+German play,German,Faust,8,1000,6031,1669
+German play,German,Faust,9,1000,6154,1755
+German play,German,Faust,10,1000,6033,1757
