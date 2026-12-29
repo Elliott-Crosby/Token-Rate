@@ -52,17 +52,30 @@ for (const line of readFileSync('out/_redirects', 'utf8').trim().split('\n')) {
   })
 }
 
+// Edge locations switch versions at different times, so one can still serve the
+// previous build after the sitemap matches. Retry before calling it a failure.
+async function settle(check) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await check()
+    } catch (error) {
+      if (attempt === 8) throw error
+      await delay(5000)
+    }
+  }
+}
+
 async function run(tasks) {
-  for (let i = 0; i < tasks.length; i += 12) await Promise.all(tasks.slice(i, i + 12).map(check => check()))
+  for (let i = 0; i < tasks.length; i += 12) await Promise.all(tasks.slice(i, i + 12).map(settle))
 }
 
 await run(checks)
-for (const path of ['/index.txt', '/models.txt', '/tools/token-to-usd.txt', '/indexnow-manifest.json']) {
+await run(['/index.txt', '/models.txt', '/tools/token-to-usd.txt', '/indexnow-manifest.json'].map(path => async () => {
   const response = await get(path)
   assert.equal(response.status, 200, path)
   assert.match(response.headers.get('x-robots-tag') ?? '', /noindex/i, path)
   await response.body.cancel()
-}
+}))
 assert.ok(images.size > 1, 'Expected per-route social images')
 await run([...images].map(path => async () => {
   const response = await get(path)
@@ -75,13 +88,13 @@ await run([...images].map(path => async () => {
 }))
 const key = readFileSync('out/tokenrate-indexnow-key.txt', 'utf8').trim()
 const keyFile = new URL(indexNowKeyUrl(key)).pathname.slice(1)
-for (const file of ['sitemap.xml', 'robots.txt', 'pricing.csv', 'price-index.csv', 'research/tokenizers/counts.csv', 'research/tokenizers/samples.json',
-  'research/tokenizers/measure.py', 'research/workloads-2026-12.csv', 'research/benchmark.mjs', 'tokenrate-indexnow-key.txt', keyFile, 'indexnow-manifest.json']) {
+await run(['sitemap.xml', 'llms.txt', 'llms-full.txt', 'robots.txt', 'pricing.csv', 'price-index.csv', 'research/tokenizers/counts.csv', 'research/tokenizers/samples.json',
+  'research/tokenizers/measure.py', 'research/workloads-2026-12.csv', 'research/benchmark.mjs', 'tokenrate-indexnow-key.txt', keyFile, 'indexnow-manifest.json'].map(file => async () => {
   const response = await get('/' + file)
   assert.equal(response.status, 200, file)
   if (file.endsWith('.csv') || file.startsWith('research/')) assert.match(response.headers.get('content-disposition'), /attachment/)
   assert.deepEqual(Buffer.from(await response.arrayBuffer()), readFileSync('out/' + file), file)
-}
+}))
 const indexNow = await get('/api/indexnow')
 assert.equal(indexNow.status, 200)
 assert.ok((await indexNow.json()).urlCount >= urls.length)

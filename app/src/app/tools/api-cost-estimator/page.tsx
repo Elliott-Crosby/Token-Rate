@@ -6,7 +6,7 @@ import ApiCostClient from './ApiCostClient'
 import { calculatorRates } from '@/lib/models'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'AI API Cost Estimator — Monthly Bill Calculator',
+  title: 'AI API Cost Estimator: Monthly Bill Calculator',
   description:
     'Estimate your monthly AI API bill. Enter average tokens per request, request volume, and choose a model to project your monthly costs across Claude, GPT-4o, Gemini, and more.',
   path: '/tools/api-cost-estimator',

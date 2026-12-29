@@ -8,7 +8,7 @@ import CacheSavings from './CacheSavings'
 
 const path = '/tools/prompt-caching'
 export const metadata = buildMetadata({
-  title: 'Prompt Caching Calculator — Savings & Break-Even',
+  title: 'Prompt Caching Calculator: Savings & Break-Even',
   description: 'Calculate the cache hit rate needed to save money on repeated prompts. Compare monthly cache reads and writes with uncached input at OpenRouter rates.',
   path,
 })

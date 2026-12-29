@@ -64,6 +64,7 @@ for (const url of urls) {
   ]) {
     assert.ok(value?.trim(), url+' missing '+field)
     assert.ok(!seen.has(value), url+' duplicates '+field+' on '+seen.get(value))
+    assert.ok(!value.includes('—'), url+' em dash in '+field)
     seen.set(value, url)
   }
   for (const tag of ['property="og:image"', 'name="twitter:image"']) {
@@ -84,6 +85,16 @@ for (const [page, csv, expected] of [
   assert.ok(html.includes('"@type":"Dataset"') && html.includes(base+csv),page)
   const visible = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g,'')
   assert.ok(visible.includes('<table') && visible.includes(expected) && visible.includes('href="'+csv+'"'),page)
+}
+for (const name of ['llms.txt', 'llms-full.txt']) {
+  const text = read(name+'.body')
+  assert.ok(text.startsWith('# TokenRate\n\n> ') && text.includes(catalog.checkedAt.slice(0,10)), name+' summary')
+  assert.ok((text.match(/^\| \[.+\/models\/.+\$/gm) ?? []).length >= 5, name+' featured prices')
+  assert.ok(!/undefined|NaN|\[object/.test(text), name+' unrendered value')
+  const missing = Array.from(text.matchAll(/\]\(https:\/\/tokenrate\.dev(\/[^)?#]*)/g), ([,path]) => path)
+    .filter(path => !pages.has(file(path)) && !existsSync('public'+path) && !existsSync(root+path+'.body'))
+  assert.deepEqual(missing, [], name+' broken links')
+  console.log(name, Math.round(text.length/1000)+' KB')
 }
 console.log(presets.size, 'unique preconfigured tool links')
 const home = read('index.html')

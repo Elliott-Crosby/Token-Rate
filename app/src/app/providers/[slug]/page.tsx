@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!provider) return {}
   const models = getModelsByProvider(slug)
   return buildMetadata({
-    title: `${provider.name} API Pricing — Input & Output Token Rates`,
+    title: `${provider.name} API Pricing: Input & Output Token Rates`,
     description: models.length
       ? `Compare ${provider.name} API prices across ${models.length} OpenRouter ${models.length === 1 ? 'listing' : 'listings'}. Check costs per million tokens, context limits and price history.`
       : 'No current OpenRouter listings.',

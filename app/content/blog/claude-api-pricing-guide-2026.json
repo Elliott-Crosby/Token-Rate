@@ -3,7 +3,7 @@
   "category": "providers",
   "kind": "guide",
   "title": "Claude API Pricing: How to Calculate Your Bill",
-  "seoTitle": "Claude API Pricing — Haiku, Sonnet & Opus Costs",
+  "seoTitle": "Claude API Pricing: Haiku, Sonnet & Opus Costs",
   "description": "Compare Claude Haiku, Sonnet and Opus prices per million tokens on OpenRouter. See a sample request and learn how cache and batch charges affect your bill.",
   "tldr": "Claude models have separate input and output rates. The exact model and billing features matter: prompt cache writes, cache reads, batch processing and long context can affect the final cost.",
   "readTime": "3 min read",

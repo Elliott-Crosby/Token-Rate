@@ -3,7 +3,7 @@ export { generateStaticParams } from './page'
 import { renderOGCard, OG_SIZE, OG_CONTENT_TYPE } from '@/lib/og'
 import { getModelBySlug } from '@/lib/models'
 
-export const alt = 'Model pricing — TokenRate'
+export const alt = 'Model pricing | TokenRate'
 export const size = OG_SIZE
 export const contentType = OG_CONTENT_TYPE
 

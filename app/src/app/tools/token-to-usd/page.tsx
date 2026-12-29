@@ -7,7 +7,7 @@ import TokenToUsdClient from './TokenToUsdClient'
 import { calculatorRates, MODELS_UPDATED_AT } from '@/lib/models'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Token to USD Calculator — AI Tokens to Dollars',
+  title: 'Token to USD Calculator: AI Tokens to Dollars',
   description:
     'Convert AI tokens to USD from 1K to 1 billion tokens and beyond. Compare GPT, Claude and Gemini rates or enter input and output counts for a request.',
   path: '/tools/token-to-usd',

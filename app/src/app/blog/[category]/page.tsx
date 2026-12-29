@@ -20,7 +20,7 @@ export async function generateMetadata({
   const cat = getCategory(category)
   if (!cat) return {}
   return buildMetadata({
-    title: `${cat.label} — TokenRate Guides`,
+    title: `${cat.label}: TokenRate Guides`,
     description: cat.description,
     path: `/blog/${category}`,
   })

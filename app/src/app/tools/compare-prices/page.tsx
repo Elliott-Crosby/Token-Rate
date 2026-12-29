@@ -5,7 +5,7 @@ import ToolPage from '@/components/ToolPage'
 import RelatedPages from '@/components/RelatedPages'
 
 export const metadata = buildMetadata({
-  title: 'Compare AI Token Prices — Multi-Model Price Comparison',
+  title: 'Compare AI Token Prices: Multi-Model Price Comparison',
   description: 'Compare model input and output prices, quality, and context windows side by side.',
   path: '/tools/compare-prices',
 })

@@ -61,7 +61,7 @@ for (const file of readdirSync(root)) {
 const payloadHeaders = payloadPaths.map(path => path + '\n  X-Robots-Tag: noindex\n').join('')
 
 // ImageResponse routes intentionally have extensionless canonical URLs.
-writeFileSync(join(root, '_headers'), payloadHeaders + `/opengraph-image\n  Content-Type: image/png\n/twitter-image\n  Content-Type: image/png\n/*/opengraph-image\n  Content-Type: image/png\n/price-index.csv\n  Content-Type: text/csv; charset=utf-8\n  Content-Disposition: attachment; filename="tokenrate-price-index.csv"\n/research/*\n  Content-Disposition: attachment\n  X-Content-Type-Options: nosniff\n/pricing.csv\n  Content-Type: text/csv; charset=utf-8\n  Content-Disposition: attachment; filename="tokenrate-direct-pricing.csv"\n  X-Content-Type-Options: nosniff\n/_next/static/*\n  Cache-Control: public, max-age=31536000, immutable\n`)
+writeFileSync(join(root, '_headers'), payloadHeaders + `/\n  Link: </llms.txt>; rel="describedby"; type="text/plain"\n/llms*.txt\n  Content-Type: text/plain; charset=utf-8\n/opengraph-image\n  Content-Type: image/png\n/twitter-image\n  Content-Type: image/png\n/*/opengraph-image\n  Content-Type: image/png\n/price-index.csv\n  Content-Type: text/csv; charset=utf-8\n  Content-Disposition: attachment; filename="tokenrate-price-index.csv"\n/research/*\n  Content-Disposition: attachment\n  X-Content-Type-Options: nosniff\n/pricing.csv\n  Content-Type: text/csv; charset=utf-8\n  Content-Disposition: attachment; filename="tokenrate-direct-pricing.csv"\n  X-Content-Type-Options: nosniff\n/_next/static/*\n  Cache-Control: public, max-age=31536000, immutable\n`)
 
 // Next 16.2 exports nested segment files on Windows. The browser requests
 // dotted filenames, as produced by the Linux deployment build.

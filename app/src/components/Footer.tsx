@@ -11,6 +11,7 @@ export default function Footer() {
         <Link href="/providers">Model creators</Link>
         <Link href="/blog/fundamentals/how-ai-api-pricing-works">Pricing guide</Link>
         <Link href="/about">About</Link>
+        <a href="/llms.txt">Data for AI assistants</a>
         <Link href="/advertise">Advertise</Link>
         <Link href="/contact">Contact</Link>
         <Link href="/privacy">Privacy</Link>

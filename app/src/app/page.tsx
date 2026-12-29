@@ -6,7 +6,7 @@ import { ALL_MODELS } from '@/lib/models'
 import { getPricingCatalog } from '@/lib/pricing-catalog'
 import './homepage.css'
 
-const title = 'AI Token Calculator — Dollars, Tokens & Characters'
+const title = 'AI Token Calculator: Dollars, Tokens & Characters'
 export const metadata = {
   ...buildMetadata({
     title,

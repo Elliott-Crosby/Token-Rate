@@ -5,7 +5,7 @@ import RelatedPages from '@/components/RelatedPages'
 import SitePage from '@/components/SitePage'
 
 export const metadata = buildMetadata({
-  title: 'AI Cost Tools — Tokens, Pricing & Monthly Budgets',
+  title: 'AI Cost Tools: Tokens, Pricing & Monthly Budgets',
   description: 'Price an API request, estimate tokens from text, forecast monthly spend, or compare model prices.',
   path: '/tools',
 })

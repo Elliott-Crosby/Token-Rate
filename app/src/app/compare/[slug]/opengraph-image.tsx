@@ -4,7 +4,7 @@ import { renderOGCard, OG_SIZE, OG_CONTENT_TYPE } from '@/lib/og'
 import { getComparisonBySlug, getComparisonModels } from '@/lib/comparisons'
 import { getComparisonArticle } from '@/lib/blog'
 
-export const alt = 'AI model comparison — TokenRate'
+export const alt = 'AI model comparison | TokenRate'
 export const size = OG_SIZE
 export const contentType = OG_CONTENT_TYPE
 

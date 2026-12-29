@@ -17,7 +17,7 @@ export const CATEGORIES: Category[] = [
     slug: 'fundamentals',
     label: 'Fundamentals',
     description:
-      'Tokens, pricing models, context windows — the building blocks of every AI API bill.',
+      'Tokens, pricing models, context windows: the building blocks of every AI API bill.',
     order: 1,
   },
   {
@@ -31,7 +31,7 @@ export const CATEGORIES: Category[] = [
     slug: 'cost-optimization',
     label: 'Cost Optimization',
     description:
-      'Caching, batching, output controls, system prompts — practical tactics to cut your AI bill.',
+      'Caching, batching, output controls, system prompts: practical tactics to cut your AI bill.',
     order: 3,
   },
   {

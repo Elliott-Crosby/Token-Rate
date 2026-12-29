@@ -8,7 +8,7 @@ import WordsToTokensClient from './WordsToTokensClient'
 import { calculatorRates } from '@/lib/models'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Words to Tokens Converter — Estimate AI Token Count Free',
+  title: 'Words to Tokens Converter: Estimate AI Token Count Free',
   description:
     'Estimate tokens from words or characters and compare API costs. See English word count examples from a 100-word email to an 80,000-word novel.',
   path: '/tools/words-to-tokens',

@@ -20,11 +20,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://tokenrate.dev'),
   title: {
-    default: 'TokenRate — AI Token Calculator, OpenRouter Prices',
+    default: 'TokenRate: AI Token Calculator, OpenRouter Prices',
     template: '%s | TokenRate',
   },
   description:
-    'Free AI token calculator with OpenRouter prices. Convert between money, tokens, and characters across model listings — and estimate API costs. No sign-up.',
+    'Free AI token calculator with OpenRouter prices. Convert between money, tokens, and characters across model listings and estimate API costs. No sign-up.',
   authors: [{ name: 'Elliott Crosby', url: 'https://tokenrate.dev/about#author' }],
   creator: 'Elliott Crosby',
   openGraph: {
@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://tokenrate.dev',
     siteName: 'TokenRate',
-    title: 'AI Token Calculator — OpenRouter Prices | TokenRate',
+    title: 'AI Token Calculator with OpenRouter Prices | TokenRate',
     description:
-      'Free AI token calculator with OpenRouter prices. Convert tokens to dollars and compare AI cost across model listings — instantly.',
+      'Free AI token calculator with OpenRouter prices. Convert tokens to dollars and compare AI cost across model listings instantly.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AI Token Calculator — OpenRouter Prices | TokenRate',
+    title: 'AI Token Calculator with OpenRouter Prices | TokenRate',
     description: 'Free AI token calculator with OpenRouter prices. Convert tokens to dollars and compare AI cost across model listings.',
   },
   robots: { index: true, follow: true },
@@ -56,6 +56,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
       <head>
+        <link rel="describedby" type="text/plain" href="/llms.txt" title="Prices and site guide for AI assistants" />
         {/* Anti-FOUC: apply dark class before first paint */}
         <script
           dangerouslySetInnerHTML={{
