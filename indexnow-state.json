@@ -325,8 +325,13 @@
     "https://tokenrate.dev/tools/prompt-caching": "8b9385cd3756246c16325b31c37bc665de4939e540854203e5af2c02792bbd0a"
   },
   "pending": {
+    "https://tokenrate.dev/privacy": {
+      "hash": "fb086bcd1f8a3a59e6db5bee7a159865166f2c36dd325b8f53e220492a63f289",
+      "priority": 1,
+      "queuedAt": 1798571016971
+    },
     "https://tokenrate.dev/tools": {
-      "hash": "fd01dbb49d2bc44f92ccfdf00e5701745b48a84a5938fb5c0f1eea3e7be4053c",
+      "hash": "ff2dc6b14794a6e643580e0a94b7d51083e4517611752c266a49ca183620fc1a",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1471,7 +1476,7 @@
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/compare/claude-haiku-5-5-vs-gpt-6-luna": {
-      "hash": "e498b5ab89bc9a7ff194d74cb332112e274dfa7b755b4982f0b9f57d9cb58dac",
+      "hash": "d37e05e0a0823048fc996093c565626336010ee4d243ef6047ca04924cca7eab",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1481,17 +1486,17 @@
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/compare/gpt-6-2-sol-vs-claude-sonnet-5-5": {
-      "hash": "e19dbc92d84f2d65c2dfb3e5e53b3236416866edac48f047f06152ef3d3cec65",
+      "hash": "3ce3093330523f87331d6684b1a741820e91df78f5cf24ad5248a15c72c6e01b",
       "priority": 1,
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/compare/gpt-6-3-astra-vs-claude-fable-5-2": {
-      "hash": "78ad6a0aca32aa87e3d45d30f3ca68868e28152d384e36dd22281587b6c7095d",
+      "hash": "cec4d7fd4e8af977231b155eb96033addf5084a0129f473395ac731850f3cfb5",
       "priority": 1,
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/compare/gpt-6-3-astra-vs-gemini-4-carbon": {
-      "hash": "ff6cd16aee9e270d429a3a92170888cab0b6a095ce0cf2b8c018c29b5ec68907",
+      "hash": "dde0c441025b710e91ad8f23731aa1efeab23ac34134804891907b6f23096d45",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1516,7 +1521,7 @@
       "queuedAt": 1798569364047
     },
     "https://tokenrate.dev/blog/comparisons/ai-model-routing-cost-analysis": {
-      "hash": "1d9d3d4f345a3f2c0baf073483bffa883bfe7b420b2f71980b931879146ad07c",
+      "hash": "070deb59d055af9113a2a17606c09ee195ffdcd02a9654e3c1959dc23c5a7d0e",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1536,7 +1541,7 @@
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/blog/providers/gpt-6-3-astra-api-cost": {
-      "hash": "840f18aaf1395faac1069d1a0ad6658d68eb3e4adbfe8035aa5f838f558b4cf6",
+      "hash": "a7bdcd0dbea0523d02fc2c62168ee59c22719cee127b581a9479d454e6697433",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1546,7 +1551,7 @@
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/blog/providers/openai-vs-anthropic-api-pricing": {
-      "hash": "04d561b48cf5807d486a26f100fafd53ecd3ab26624e06c9ae6364cd842cab1e",
+      "hash": "1a88eef714236cc3ba1b59ae9cdc759ef5d720c5642a8cce67dcc99d6170d29d",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1641,7 +1646,7 @@
       "queuedAt": 1798491452122
     },
     "https://tokenrate.dev/": {
-      "hash": "9e481303c0290eb9932c37470b1fe308550ba4a66089a384a9affdfbee9665db",
+      "hash": "6f915a6904201835a53ba56433ff5b2ca4dbe5264a7330dd0e4cccea3d316ba7",
       "priority": 1,
       "queuedAt": 1798491452122
     },
@@ -1766,22 +1771,22 @@
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/tools/api-cost-estimator": {
-      "hash": "0ddcba6d5200df71a17c371cd8c274cd7b1a5c20fe20d6f488432ede7cdb7e2e",
+      "hash": "02112306200214cd2781a6d2a6f07363ee147ca414162899f278085e0d065895",
       "priority": 1,
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/tools/compare-prices": {
-      "hash": "70e0177bc2459659f71f20dd94d1f5a661e9b83e98b3c3744182cb4761c22065",
+      "hash": "485272eff79602c2056aa07b0f0d9ca8109d5c535158fd6fec84adef0702251b",
       "priority": 1,
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/tools/token-to-usd": {
-      "hash": "2540c37671c3aeb56112759292ce05fe05ea3991575547671cf01cf0d7107f2f",
+      "hash": "f5fb122dd61f99c86edc25d2396730e4e8f94bcc96db596ccb078626dc09af50",
       "priority": 1,
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/tools/words-to-tokens": {
-      "hash": "7b2035968bda4de202ff809834a1115e2ce3dfaaf8b0233d3dbed6e7445fa110",
+      "hash": "af0915b0a8cc5eca59950f6bf5a4fca61d7c6c167c9fd13efa1dd7b17d2f0932",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1791,9 +1796,19 @@
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/tools/prompt-caching": {
-      "hash": "dcc06353bdb7ac88737a832de21bd9bad4130bafeed96f241260404c44fa79a8",
+      "hash": "b79f52ffa9cc9717d88a3e98ec341ef4fbb48b6728ffae14b8f0779051e1afbb",
       "priority": 1,
       "queuedAt": 1798569364047
+    },
+    "https://tokenrate.dev/tools/claude-tokens-to-dollars": {
+      "hash": "63b3aaad550e622fd0fc6107e696537d1d59a212e80f6ee3cc7f2149a4a888e2",
+      "priority": 0,
+      "queuedAt": 1798571016971
+    },
+    "https://tokenrate.dev/tools/github-copilot-token-calculator": {
+      "hash": "2f090e4dd3d18e73428dab8348d282e89f48d8e1ca2df32ec068529086ea042b",
+      "priority": 0,
+      "queuedAt": 1798571016971
     }
   },
   "batchSize": 10,
