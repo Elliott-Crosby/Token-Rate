@@ -22,9 +22,9 @@
     "https://tokenrate.dev/providers/writer": "913775b94a0b716d7576f06b8ea94e05fa33340252d6380f6283b214e65e7227",
     "https://tokenrate.dev/providers/upstage": "50b98c8d7413df8ede9b5a6445da5a43cc012e798ee605113a7679590d699707",
     "https://tokenrate.dev/models/ergo-1-0": "c1f4c62a00fdbf682c6f3c1402ba81f2e47f724d6f7ff0dd96a201d508ae1e54",
-    "https://tokenrate.dev/models/nova-2-lite-v1": "811140cdfb8f92822327caeaa0ce5ae63943b0014bccd2672663eec60c640f37",
-    "https://tokenrate.dev/models/nova-lite": "3206faa7f1a10a10959722049123b8544f3b1e87bed721d1ecce14ed532b709c",
-    "https://tokenrate.dev/models/nova-micro": "d5b1116f747cee957b7345b5bc5999be46b34bd7d68c1c2cc7bac832ac95cb14",
+    "https://tokenrate.dev/models/nova-2-lite-v1": "19c4e97d1807141dedea918c5894735dbed5f43644c4008b42f8d75d654bdc63",
+    "https://tokenrate.dev/models/nova-lite": "62b1c5122d28cb33457ee66837266f8c205ae758859f70e8d6eb9b8025bb82d0",
+    "https://tokenrate.dev/models/nova-micro": "10837402ae951221d33a430f034fcbac3e0593af99810e7f2b85e21b2e0939ad",
     "https://tokenrate.dev/models/nova-pro": "165bd14249709ec2ec8d54fb4a0723ed7a56b45393c42c806dd54284a2265d03",
     "https://tokenrate.dev/models/claude-fable-5": "03f42fcc8c89191a707380258ec738bdcb592fbe4254e6448a0df73379e7b841",
     "https://tokenrate.dev/models/claude-fable-5-1": "288ec6bef486c8b33dfbcc8c1798907e037c7dd30eedf86ced8523a69b63fae2",
@@ -92,7 +92,7 @@
     "https://tokenrate.dev/models/llama-4-scout": "39843c51ec8ea5b3bca26d143cc881df65287cba201ea5a16c70d1c5d9860425",
     "https://tokenrate.dev/models/llama-guard-4-12b": "3c911e57aeaef838769dd43ff53d13a433face3af4ec72e45a314a4897a17ff7",
     "https://tokenrate.dev/models/phi-4": "efda0474caa7ea12a4da303c003593444d14c48da8924544356f3d687125d674",
-    "https://tokenrate.dev/models/minimax-m2-5": "5780de538de5e30aba410baf7ac0978398df95611fda88ca70fa5f5ad52a484a",
+    "https://tokenrate.dev/models/minimax-m2-5": "04fd1cd75c84870d4017db0627757e4be145fcfcd4874af489e4e0c7ed3961a1",
     "https://tokenrate.dev/models/minimax-m2-7": "9ac28417bed9e20f605831177ff78439d0b2c438136f1414c26eedb42ebc523d",
     "https://tokenrate.dev/models/minimax-m3": "833e1dd5653918615fb11d45f623fbd85c7e0c098b1cec5984f2c94177750888",
     "https://tokenrate.dev/models/mistral-5-flash": "dfd9376c2b68174ca71d08ee278f235d12e6127853e92b1be2806de4b08dcc0d",
@@ -107,10 +107,10 @@
     "https://tokenrate.dev/models/kimi-k2-7-code": "7ff37457cc0ee49f1f15775747c60f1d39449b022a47bea483b5bc03aa078d2e",
     "https://tokenrate.dev/models/kimi-k3": "8425b301fad8d2fd2975fc2f913c1c85fe1bce4410647c08cb7fcba164a18524",
     "https://tokenrate.dev/models/kimi-k3-1-pro": "a7af63847278b41e3853426ce53e8163714b5187c80f36779e324fc929d268c0",
-    "https://tokenrate.dev/models/nemotron-3-super-120b-a12b": "a6695106b9ed6c9a6dba2099c36d1dea58371c9565d65f07cada319b35adcc66",
-    "https://tokenrate.dev/models/nemotron-3-ultra-550b-a55b": "31572229e4fbc42ccd9cc8ab523a9cb32f08f0d42b0a6a37534f475389635c90",
-    "https://tokenrate.dev/models/nemotron-3-5-lightning": "f1973ca5539126841b2d37313e20c154d2e54113dbe16030ba62eb887cb37a6b",
-    "https://tokenrate.dev/models/nemotron-3-5-super-vl": "3d725b79650c14dc2904159f8ad6a9a5cfe969b4dc3dcd4e4b5c206bbe8f0f4a",
+    "https://tokenrate.dev/models/nemotron-3-super-120b-a12b": "2ab913ae2260eb66c3193c995d739012df4a3616487771a0025a5ed5ce936455",
+    "https://tokenrate.dev/models/nemotron-3-ultra-550b-a55b": "305ed42b184b880d111d74771cb06556486ecc378936ef2fd06e770cff528fe9",
+    "https://tokenrate.dev/models/nemotron-3-5-lightning": "6e3cbeaa313af96f43c2e872cf4d0aac36a72b95deb138ed18f83f5f1cec4220",
+    "https://tokenrate.dev/models/nemotron-3-5-super-vl": "ecd263a85103ca386435ddd9d7874663dc495c0d34174f55397ab5db325951c7",
     "https://tokenrate.dev/models/gpt-4-1": "ee96fdea497988362f9f149c412650b1d52f2f98d54d8c1d2a971e0cac6a777e",
     "https://tokenrate.dev/models/gpt-4-1-mini": "d2d13ff7b41660c680f6038fdf31f56692729bdc5ecb7c6d1626bd128ded007e",
     "https://tokenrate.dev/models/gpt-4-1-nano": "abb4b457b3ed92e43b52f4554a6e2425947ad78bc4f59be0492b62d6a0eb275c",
@@ -172,7 +172,7 @@
     "https://tokenrate.dev/models/qwen2-5-vl-72b-instruct": "9c6452189439e2457f0f1e9863f8b3524aa5916f3d6eee688d346df2e1b220f4",
     "https://tokenrate.dev/models/qwen3-14b": "2a369778f14af67cc78530b7c6fd17d6b4e4d757203e820bf431d02267e84b00",
     "https://tokenrate.dev/models/qwen3-30b-a3b": "a5f0ff18f99c7202da831a53ab26ecc2925d54eb9dcbfea30bf9f04dc1a7bb7a",
-    "https://tokenrate.dev/models/qwen3-32b": "d005c0265ed7898614b946a8ef2363b093388cf8cef724ac4e3d712cda896e14",
+    "https://tokenrate.dev/models/qwen3-32b": "07a10bce7a749e50b6de624443f23edc9368df1b80d386bc1857ff1eaa10959e",
     "https://tokenrate.dev/models/qwen3-coder": "d2d0b45661390de1031a8780d35cbe4e317362f280beaf63a9b390e12acd4b40",
     "https://tokenrate.dev/models/qwen3-coder-30b-a3b-instruct": "bba1355515d865d31a854f3f7875d55cb8e8114e2c5dcf80f96379ec9dbb4f6b",
     "https://tokenrate.dev/models/qwen3-coder-flash": "1d50ec2ba83ec565af0f37702906237d3c1755671089b717c1d1166b1c7cfe2a",
@@ -183,7 +183,7 @@
     "https://tokenrate.dev/models/qwen3-vl-8b-instruct": "d13984cc92c767588286a90af6cc1fdd1e6c80004e7cc183c9b88a3c9ee8220c",
     "https://tokenrate.dev/models/qwen3-5-122b-a10b": "bb7d8cd6233aea642d577405303ff672d405603605759637017820d6241d3ccc",
     "https://tokenrate.dev/models/qwen3-5-27b": "08f88a59007a1dd5d699f16d485f9f696e23e33e5c558cd22d9b00debd8aecc4",
-    "https://tokenrate.dev/models/qwen3-5-35b-a3b": "b9a52dc89828e72da7b00bef19f7c4d2ffe60cd3680baedb304bfdf98f700d2e",
+    "https://tokenrate.dev/models/qwen3-5-35b-a3b": "e5bbe5110896b5c8bcfe639cb53edc0f9172452c8932f9185105611e41fe5c11",
     "https://tokenrate.dev/models/qwen3-5-397b-a17b": "013d31d4e75cae138a1ff6682f89728b09817e0ffda358c0aa714f4d5f7b2c59",
     "https://tokenrate.dev/models/qwen3-5-9b": "96c3e359c425b6b4b5532e49718d87c70a49c33cf0e2108377461f4750c876a3",
     "https://tokenrate.dev/models/qwen3-5-flash-02-23": "cc12f80f1892927741b7f1013ffe585993b5635ec8f9f34c174b89b2458dfa2e",
@@ -417,21 +417,6 @@
       "hash": "7e6d357a7fb8bbac87a6e822cc28954224bbd859eeb14569242b3290b782f31f",
       "priority": 1,
       "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/nova-2-lite-v1": {
-      "hash": "19c4e97d1807141dedea918c5894735dbed5f43644c4008b42f8d75d654bdc63",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
-    "https://tokenrate.dev/models/nova-lite": {
-      "hash": "62b1c5122d28cb33457ee66837266f8c205ae758859f70e8d6eb9b8025bb82d0",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
-    "https://tokenrate.dev/models/nova-micro": {
-      "hash": "10837402ae951221d33a430f034fcbac3e0593af99810e7f2b85e21b2e0939ad",
-      "priority": 1,
-      "queuedAt": 1798491452122
     },
     "https://tokenrate.dev/models/nova-pro": {
       "hash": "330c01ddcc52ccb055b1f3ee8c5ec85003452efd142c4244914a03c7aa6920ca",
@@ -723,11 +708,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/models/minimax-m2-5": {
-      "hash": "04fd1cd75c84870d4017db0627757e4be145fcfcd4874af489e4e0c7ed3961a1",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
     "https://tokenrate.dev/models/minimax-m2-7": {
       "hash": "7cd40198ad609855bc469504bdfefb614589e50465b4f650ec9973576b46ed3e",
       "priority": 1,
@@ -777,26 +757,6 @@
       "hash": "be52349c1f6f2e59b5db77ded051bb2506a9930cf588a3a9e6a11b4454a6c69a",
       "priority": 1,
       "queuedAt": 1798637376269
-    },
-    "https://tokenrate.dev/models/nemotron-3-super-120b-a12b": {
-      "hash": "2ab913ae2260eb66c3193c995d739012df4a3616487771a0025a5ed5ce936455",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
-    "https://tokenrate.dev/models/nemotron-3-ultra-550b-a55b": {
-      "hash": "305ed42b184b880d111d74771cb06556486ecc378936ef2fd06e770cff528fe9",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
-    "https://tokenrate.dev/models/nemotron-3-5-lightning": {
-      "hash": "6e3cbeaa313af96f43c2e872cf4d0aac36a72b95deb138ed18f83f5f1cec4220",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
-    "https://tokenrate.dev/models/nemotron-3-5-super-vl": {
-      "hash": "ecd263a85103ca386435ddd9d7874663dc495c0d34174f55397ab5db325951c7",
-      "priority": 1,
-      "queuedAt": 1798491452122
     },
     "https://tokenrate.dev/models/gpt-4-1": {
       "hash": "75e0ddfd6ec918905ab88eebfea402f5ef0e5b2832f2bc48e2eaed4914f5f134",
@@ -1103,11 +1063,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/models/qwen3-32b": {
-      "hash": "07a10bce7a749e50b6de624443f23edc9368df1b80d386bc1857ff1eaa10959e",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
     "https://tokenrate.dev/models/qwen3-coder": {
       "hash": "cfefc17761cadf5d5d47a33389890799c6924a5abba569358696099400d82966",
       "priority": 1,
@@ -1157,11 +1112,6 @@
       "hash": "5ed2ac5f7f224a7344e85ad682af8e49a852895709180dc816e558c1286af95a",
       "priority": 1,
       "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/qwen3-5-35b-a3b": {
-      "hash": "e5bbe5110896b5c8bcfe639cb53edc0f9172452c8932f9185105611e41fe5c11",
-      "priority": 1,
-      "queuedAt": 1798491452122
     },
     "https://tokenrate.dev/models/qwen3-5-397b-a17b": {
       "hash": "afa01b952dbd44463cf5de7f8d028108e094529b5fa8177c150e994f32708a44",
@@ -1791,9 +1741,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798674733243,
+  "nextAttemptAt": 1798656735329,
   "lastAttempt": {
-    "at": "2026-12-30T13:29:38.282Z",
+    "at": "2026-12-30T17:52:15.329Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
