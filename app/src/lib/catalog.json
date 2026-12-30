@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T14:16:20.912Z",
+  "checkedAt": "2026-12-30T13:26:38.295Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -37,8 +37,8 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Batch",
       "variant": true,
-      "input": 0.5,
-      "output": 1.337,
+      "input": 0.496,
+      "output": 1.451,
       "read": 0.015,
       "write": null,
       "write1h": null,
@@ -54,7 +54,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-28T15:11:17.925Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -1943,9 +1943,9 @@
       "canonical": "deepseek/deepseek-v4-pro-20260423",
       "billing": "Standard",
       "variant": false,
-      "input": 0.89,
-      "output": 1.5069,
-      "read": 0.2,
+      "input": 0.9,
+      "output": 1.7,
+      "read": 0.08,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -1960,7 +1960,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -2109,13 +2109,14 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Standard",
       "variant": true,
-      "input": 0.015,
-      "output": 0.06,
-      "read": 0.0003,
+      "input": 0.15,
+      "output": 0.6,
+      "read": 0.003,
       "write": null,
       "write1h": null,
-      "tiered": false,
+      "tiered": true,
       "request": null,
+      "bands": [],
       "context": 1048576,
       "maxOutput": 393216,
       "created": 1797250980,
@@ -2127,7 +2128,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-29T14:16:20.912Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -2137,15 +2138,15 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20261214",
       "billing": "Batch",
       "variant": true,
-      "input": 0.038,
-      "output": 0.135,
-      "read": 0.002,
+      "input": 0.05,
+      "output": 0.15,
+      "read": 0,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 943718,
+      "maxOutput": 384000,
       "created": 1797250980,
       "quality": 40,
       "inputs": [
@@ -2155,7 +2156,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-29T14:16:20.912Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214:tee",
@@ -3548,9 +3549,9 @@
       "canonical": "google/gemma-4-26b-a4b-it-20260403",
       "billing": "Standard",
       "variant": false,
-      "input": 0.075,
-      "output": 0.225,
-      "read": 0.0375,
+      "input": 0.0455,
+      "output": 0.221,
+      "read": 0.02275,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3567,7 +3568,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-28T15:11:17.925Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
@@ -3606,9 +3607,9 @@
       "canonical": "google/gemma-4-31b-it-20260402",
       "billing": "Standard",
       "variant": false,
-      "input": 0.083,
-      "output": 0.139,
-      "read": 0.042,
+      "input": 0.061,
+      "output": 0.103,
+      "read": 0.031,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3625,7 +3626,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-29T14:16:20.912Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -8637,15 +8638,15 @@
       "canonical": "qwen/qwen3-30b-a3b-instruct-2507",
       "billing": "Standard",
       "variant": true,
-      "input": 0.09,
-      "output": 0.3,
-      "read": null,
+      "input": 0.1,
+      "output": 0.32,
+      "read": 0.05,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 235929,
+      "maxOutput": 65536,
       "created": 1753806965,
       "quality": null,
       "inputs": [
@@ -8654,7 +8655,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-26T12:09:42.422Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
@@ -9847,9 +9848,9 @@
       "canonical": "qwen/qwen4-35b-a3b-20261203",
       "billing": "Standard",
       "variant": false,
-      "input": 0.02,
-      "output": 0.15,
-      "read": null,
+      "input": 0.06,
+      "output": 0.36,
+      "read": 0.003,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -9866,7 +9867,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "qwen/qwen4-35b-a3b:batch",
@@ -10128,15 +10129,15 @@
       "canonical": "tencent/hy4-flash-20261116",
       "billing": "Standard",
       "variant": false,
-      "input": 0.035,
-      "output": 0.1405,
-      "read": 0.0015,
+      "input": 0.05,
+      "output": 0.2,
+      "read": 0.003,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 471859,
+      "maxOutput": 943718,
       "created": 1794838706,
       "quality": 22,
       "inputs": [
@@ -10146,7 +10147,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-24T12:58:58.099Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "tencent/hy4.1-flash",
@@ -10880,9 +10881,9 @@
       "canonical": "z-ai/glm-5.2-20260616",
       "billing": "Standard",
       "variant": false,
-      "input": 0.62,
-      "output": 2.42,
-      "read": 0.14,
+      "input": 0.065,
+      "output": 5.2,
+      "read": 0.055,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -10897,7 +10898,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "z-ai/glm-5.3",
@@ -10907,9 +10908,9 @@
       "canonical": "z-ai/glm-5.3-20260816",
       "billing": "Standard",
       "variant": false,
-      "input": 0.45,
-      "output": 2,
-      "read": 0,
+      "input": 0.0774,
+      "output": 1.554,
+      "read": 0.0765,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -10924,7 +10925,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-25T12:51:56.968Z"
+      "updatedAt": "2026-12-30T13:26:38.295Z"
     },
     {
       "id": "z-ai/glm-5.3-flash",
