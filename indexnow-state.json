@@ -11,7 +11,7 @@
     "https://tokenrate.dev/providers/mistral": "0e6ae0c90b52d7e38dbf13e9979dafd1daf75881e180ebc35cf9c5c2d31f82cb",
     "https://tokenrate.dev/providers/cohere": "cb98727c4ed6b92d1f525375b1861089e2859b6264e16c2f9726c614c4e37f21",
     "https://tokenrate.dev/providers/microsoft": "9cac3c5a536d524fb463525582e48a8b8f761c413543b3be50a5e2dba42e2e7f",
-    "https://tokenrate.dev/providers/nvidia": "e13309b4909caf95c537a8876315110b68c95e72322d35ad50bc79b0594c7c85",
+    "https://tokenrate.dev/providers/nvidia": "1f6a6e93bba150665b1311d22db48e0d6f3a5d99af3f7461324078899b8f0142",
     "https://tokenrate.dev/providers/perplexity": "38b9174001e6f882d40f02c7d4f7f3e32c290c68c408acff495fec163459f99d",
     "https://tokenrate.dev/providers/bytedance": "f670e35bd26674e7780153cf7a7d3ae2dca19ba98074ee81713b08912ee18c8e",
     "https://tokenrate.dev/providers/reka": "e7d39a95880000f02d0cc868d92da13e94870199c37b61dd818322154ea92bb9",
@@ -186,7 +186,7 @@
     "https://tokenrate.dev/models/qwen3-5-35b-a3b": "e5bbe5110896b5c8bcfe639cb53edc0f9172452c8932f9185105611e41fe5c11",
     "https://tokenrate.dev/models/qwen3-5-397b-a17b": "013d31d4e75cae138a1ff6682f89728b09817e0ffda358c0aa714f4d5f7b2c59",
     "https://tokenrate.dev/models/qwen3-5-9b": "96c3e359c425b6b4b5532e49718d87c70a49c33cf0e2108377461f4750c876a3",
-    "https://tokenrate.dev/models/qwen3-5-flash-02-23": "cc12f80f1892927741b7f1013ffe585993b5635ec8f9f34c174b89b2458dfa2e",
+    "https://tokenrate.dev/models/qwen3-5-flash-02-23": "1e8694c7ec98d9b2f6551b39a63b773b0e5530ce388fd5c869b607e40351c0d5",
     "https://tokenrate.dev/models/qwen3-5-plus-02-15": "afb1f3fa5a1131540fabd0a25b074bb5582b0e952f52a9f06eb3254848fade00",
     "https://tokenrate.dev/models/qwen3-6-27b": "959c344f6f2021986748fec15f35ad0248de17b757d067f4d47654728f241a88",
     "https://tokenrate.dev/models/qwen3-6-flash": "2d112e72613abed5665b6da18e1a299f6f3a9f9dd48d3e794aa4dd08538d63af",
@@ -195,11 +195,11 @@
     "https://tokenrate.dev/models/qwen3-7-max": "bb7427994adf8ebe588aeb6d31c0adaaead5e1b1cec710f5dd59b0a794ee8764",
     "https://tokenrate.dev/models/qwen3-7-plus": "6f852dfd864d66f01ceedd80e22b989d9806d20a6e68fd885afbb7069c55052c",
     "https://tokenrate.dev/models/qwen3-8-2-4t-a95b": "b5fc4f0cf6e91f2468c606891e451f52b7ec9e4a8ab58d575dbc829300174080",
-    "https://tokenrate.dev/models/qwen3-8-27b": "7c9d59a9f18da3053a5b9cf6f9bb0cabceeea42e7a0976f32adf0f2a0c5132c9",
+    "https://tokenrate.dev/models/qwen3-8-27b": "6b5435c20e653a18384f7af6be510968b887436748c170b7c7bc1cf97034868e",
     "https://tokenrate.dev/models/qwen3-8-flash": "1a8aba03657f307b5184bb4b72e50d67f3933c92fdc41a6b5d22aa4a5001488d",
     "https://tokenrate.dev/models/qwen3-8-max-prime": "3738d5535aef5909095a869242ba1681e8e3aad2615d8a7767110c64d8770a12",
     "https://tokenrate.dev/models/qwen3-8-omni-flash": "57326c317f1712a17d88a747136d80ee662ecc4ce1b7e56ccd9d05d886cf714a",
-    "https://tokenrate.dev/models/qwen4-35b-a3b": "cec7ea17889e54d6eacf5e9a528f13ce86e78b0b9704e74076029df7c309d8c6",
+    "https://tokenrate.dev/models/qwen4-35b-a3b": "8f8c7a66caf2e5fe584d66a1c89b8df39b0ff3b3ba42812452e716f5ad65586d",
     "https://tokenrate.dev/models/qwen4-max": "2cc08d67da0ed5bb08a25b39e0873777e89f392b2eed8ecd2a78b89ad28d5338",
     "https://tokenrate.dev/models/reka-edge": "29aa372c42745498fe9e5e528fd3c670bae31b66a33f1e2b377ca115e8edf073",
     "https://tokenrate.dev/models/reka-flash-3": "ca7c1c68f4ed904885048712094534477cb5e19695f927ec9b7c253e55be8007",
@@ -259,16 +259,16 @@
     "https://tokenrate.dev/blog/providers/gpt-6-3-astra-api-cost": "5f9f2084b8060b9a18134dd3b2b0223e8ddcfce873a80001e290ded1f59d8025",
     "https://tokenrate.dev/blog/providers/mistral-5-flash-api-cost": "201b31f2a51106bb5ef45838babd890e382449298aa411afc605a38027f857a3",
     "https://tokenrate.dev/blog/providers/openai-vs-anthropic-api-pricing": "11d329a8f9184d33ee74b922cf493dd0e72e5f6a4c6dc753ebdbb77f721573a8",
-    "https://tokenrate.dev/blog/building/ai-api-budget-worksheet": "12bc036003edc0b2135b355152e31b449c44e0b7c8b3738450fd6807d12e6ed8",
+    "https://tokenrate.dev/blog/building/ai-api-budget-worksheet": "863b7c54fdd96e8c5db61dfa33ee4682825a351b3002faeb1e4ffb2d1f343c4b",
     "https://tokenrate.dev/blog/comparisons/compare-ai-models-cost-per-successful-task": "e904e7690554758dd4d78ce9e7f5af308339c78e9bc0c743e89e70813f448172",
     "https://tokenrate.dev/blog/building/reconcile-ai-api-invoice": "53e2ca2ae0f8384fb7d5627fd05f37b12598262d5e0a5056bdf5db8453fc8737",
     "https://tokenrate.dev/blog/providers/claude-api-pricing-guide-2026": "a4e06f1ec0dd480e3b9b411731a4c79ea5b5af9819b4f6f4e17b3321f7266503",
-    "https://tokenrate.dev/blog/building/how-tokenrate-keeps-llm-prices-accurate": "55c51294840cc19ba30ffa090033dd90869c0e2085e9f4bb9e2fa5d2d1b6e562",
+    "https://tokenrate.dev/blog/building/how-tokenrate-keeps-llm-prices-accurate": "c3a8bd7d97be2b173445e331de9340f77499f4a5193482d3027db7792a40e97f",
     "https://tokenrate.dev/blog/providers/openai-api-pricing-guide-2026": "2e1142f17d403e766281f572d008644f5de57e81316849f27166446eef09c4f9",
     "https://tokenrate.dev/blog/fundamentals/reasoning-models-worth-the-cost": "578c4c9c4e8c2ed59b945901325c12cf6bfd9b9478b0ca1cdefc0667eaf3277c",
     "https://tokenrate.dev/blog/cost-optimization/openrouter-vs-direct-api-pricing-llm": "201b100962208085778c11a11a36c44916c70a46d8b74731bdbb156ed176041d",
     "https://tokenrate.dev/blog/comparisons/artificial-analysis-intelligence-index-vs-arena-elo": "0550feb026ebadf091dc3bf17fc5952433ef70f23157e268fdb9664b173a15b5",
-    "https://tokenrate.dev/blog/building/ai-saas-cost-per-user-calculation": "7f89dcdd4d7da7964ef4a793d13e581d2dd91902f0918d1f55846d82eaebe2ad",
+    "https://tokenrate.dev/blog/building/ai-saas-cost-per-user-calculation": "71472d78f30a4af3cacd9271cfc2bad16440126c59e3d4956247de95d41f43dd",
     "https://tokenrate.dev/blog/cost-optimization/batch-api-cut-ai-costs-in-half": "011dd19ec02724273551db0754e2c6883f09e517738c006a8c4996eda3a75bed",
     "https://tokenrate.dev/blog/cost-optimization/prompt-caching-save-90-percent-on-ai-costs": "9f352f07f2acbcef67031c2b6cdd2e41662b633f1bf3aeadace4509578f3955f",
     "https://tokenrate.dev/blog/fundamentals/understanding-context-windows-api-costs": "fc8a24764889dbfac3e68f3803af24ef52dbaff82f60dab30f69fd29253ba10c",
@@ -296,13 +296,13 @@
     "https://tokenrate.dev/models/gpt-oss-120b": "2208a83bc2c0e416b0360dd07c181992c8b534bc5666116f6030edbec0b2fe3b",
     "https://tokenrate.dev/models/minimax-m3-1-flash": "884c1271af6b84ba9acbe5f90c9da8095029afa34949c056847c32b9293df86d",
     "https://tokenrate.dev/models/minimax-m4": "92d96a4683d9f6548406c1cff20632e8074632b018f911b012fd25f3d680703f",
-    "https://tokenrate.dev/models/qwen3-6-35b-a3b": "e1dbd8098b37ce97e3e6e4f1a4cd46c8a7135d9114a433c73cd63afda3bda2b6",
+    "https://tokenrate.dev/models/qwen3-6-35b-a3b": "76a2740c2535fe2a3603fe36392c86508a0ac55f2256ca80390166b6a1a8fb91",
     "https://tokenrate.dev/providers": "83866b6d68010a15cbf7001b47c4bdd55ccc6efb09df21e89efdbbd23e856a25",
     "https://tokenrate.dev/providers/amazon": "3e68c82eb79a00d289c4d9196bea755eca9ddc63ff077a7c18f6fbc16a76994e",
-    "https://tokenrate.dev/providers/anthropic": "f4424a1a0e6ce6911d7fe6b10d465bfdeef209efb89dfe9903aa92937f6e7fb3",
+    "https://tokenrate.dev/providers/anthropic": "0507086a173bb6a889eb883ce7b00fbc8f4a6fe32f36df2dcbfe0b991c34cde0",
     "https://tokenrate.dev/providers/deepseek": "d02a213c46d6d653995902e47b2571e7b44a047032f1b3d42706e9ed1a80df76",
     "https://tokenrate.dev/providers/google": "297a08a90aad6dffc129250864056542e8d0aedfac9802f874e1001100e2c0de",
-    "https://tokenrate.dev/providers/minimax": "ee261eff744c423479bfd3a97c9dcf688fece23533c1e222a04225a782a0add8",
+    "https://tokenrate.dev/providers/minimax": "38c7cc079330aa108bd54f8fd28f8185e8e48e9325b894e549df871ce7f4b9b3",
     "https://tokenrate.dev/providers/moonshot": "42dece95c803580ad7422a1ef0cba2d2a5ad9d8590f98b01c7b1954f0365faed",
     "https://tokenrate.dev/providers/openai": "d2661eb95a4ed06f49aa6161f3c8d6d424c73046941abd53bc8c8a925d8a522b",
     "https://tokenrate.dev/providers/qwen": "dc92385a2d153a0ad2bcc577733eeb54f8b77aa762dcc73543182d9d6264dad0",
@@ -362,11 +362,6 @@
       "hash": "2b416e3e330135151db3bf498be971c92591f340e60de5f28802f99dc135972b",
       "priority": 1,
       "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/providers/nvidia": {
-      "hash": "1f6a6e93bba150665b1311d22db48e0d6f3a5d99af3f7461324078899b8f0142",
-      "priority": 1,
-      "queuedAt": 1798491452122
     },
     "https://tokenrate.dev/providers/perplexity": {
       "hash": "5ce0b2d0cb4bd1ad2f4b620348d901df93894762b6aa299bcba13c9c5b323525",
@@ -1123,11 +1118,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/models/qwen3-5-flash-02-23": {
-      "hash": "1e8694c7ec98d9b2f6551b39a63b773b0e5530ce388fd5c869b607e40351c0d5",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
     "https://tokenrate.dev/models/qwen3-5-plus-02-15": {
       "hash": "fb1b2da1ce282a081a87d8d05a9ffaa58c57828db159ef14ef39b47bae0ac84e",
       "priority": 1,
@@ -1168,11 +1158,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/models/qwen3-8-27b": {
-      "hash": "6b5435c20e653a18384f7af6be510968b887436748c170b7c7bc1cf97034868e",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
     "https://tokenrate.dev/models/qwen3-8-flash": {
       "hash": "9990770d30312caff9d0e8db2f4386dba8f093a7f4ea2c986110b776ecbf1801",
       "priority": 1,
@@ -1187,11 +1172,6 @@
       "hash": "7315ebec30a1490c06f52601a0e61b9255eef4471b8bf23c10eb6d3b3c7dbb28",
       "priority": 1,
       "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/qwen4-35b-a3b": {
-      "hash": "8f8c7a66caf2e5fe584d66a1c89b8df39b0ff3b3ba42812452e716f5ad65586d",
-      "priority": 1,
-      "queuedAt": 1798491452122
     },
     "https://tokenrate.dev/models/qwen4-max": {
       "hash": "b36258f7cca4cca3e931d817e954d842a14d5ed73418b287f19ca25774ae472f",
@@ -1483,11 +1463,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/blog/building/ai-api-budget-worksheet": {
-      "hash": "863b7c54fdd96e8c5db61dfa33ee4682825a351b3002faeb1e4ffb2d1f343c4b",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/blog/comparisons/compare-ai-models-cost-per-successful-task": {
       "hash": "554fd89e28d1283789acbb6c8d90fd8b26dda8eeb8033f91a6f297c9fad2447e",
       "priority": 1,
@@ -1500,11 +1475,6 @@
     },
     "https://tokenrate.dev/blog/providers/claude-api-pricing-guide-2026": {
       "hash": "692fb7bedc4d63f5e712ac48515bfd2352714c00749412af774713b8ffc55e69",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/building/how-tokenrate-keeps-llm-prices-accurate": {
-      "hash": "c3a8bd7d97be2b173445e331de9340f77499f4a5193482d3027db7792a40e97f",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1525,11 +1495,6 @@
     },
     "https://tokenrate.dev/blog/comparisons/artificial-analysis-intelligence-index-vs-arena-elo": {
       "hash": "1d03921ad30aa6c939ac2bb9bad9b396070769fb17d13500ff16eef134047d88",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/building/ai-saas-cost-per-user-calculation": {
-      "hash": "71472d78f30a4af3cacd9271cfc2bad16440126c59e3d4956247de95d41f43dd",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1648,11 +1613,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/models/qwen3-6-35b-a3b": {
-      "hash": "76a2740c2535fe2a3603fe36392c86508a0ac55f2256ca80390166b6a1a8fb91",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
     "https://tokenrate.dev/providers": {
       "hash": "585b5a346809cf7056de8b8cf9db118c56f0fe4d1852a79df6859c88757a6867",
       "priority": 1,
@@ -1663,11 +1623,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/providers/anthropic": {
-      "hash": "0507086a173bb6a889eb883ce7b00fbc8f4a6fe32f36df2dcbfe0b991c34cde0",
-      "priority": 1,
-      "queuedAt": 1798491452122
-    },
     "https://tokenrate.dev/providers/deepseek": {
       "hash": "151ee76c999be8bcf8294c3010486cf32edb9578c7a66ec26f06554caedecb69",
       "priority": 1,
@@ -1677,11 +1632,6 @@
       "hash": "40da4ea212d56649712fa4ca9ac75b64d27ac68a49753d3ad0ded34b18956574",
       "priority": 1,
       "queuedAt": 1798637376269
-    },
-    "https://tokenrate.dev/providers/minimax": {
-      "hash": "38c7cc079330aa108bd54f8fd28f8185e8e48e9325b894e549df871ce7f4b9b3",
-      "priority": 1,
-      "queuedAt": 1798491452122
     },
     "https://tokenrate.dev/providers/qwen": {
       "hash": "8964d2b646bde2e2ffab69eaba7ede9762bf1262e8f38c26ae5c08c4941feb4c",
@@ -1741,9 +1691,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798696314660,
+  "nextAttemptAt": 1798678317036,
   "lastAttempt": {
-    "at": "2026-12-30T17:52:15.329Z",
+    "at": "2026-12-30T23:51:57.036Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
