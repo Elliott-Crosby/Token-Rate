@@ -229,23 +229,23 @@
     "https://tokenrate.dev/models/glm-5-3-prime": "c257563a0d2b6916e4d0c03302d33fe44ff718cbd42846cdd319d18dd3e060c4",
     "https://tokenrate.dev/models/glm-5-4": "0292047bfd849eae13991748ec22fbccc2516bcd3d091a1c3ead8f27a14533f6",
     "https://tokenrate.dev/models/glm-5v-turbo": "6fabd1e8cd7e78dba71b835352333b6d1fd49889220d671ed267dae3227e90dd",
-    "https://tokenrate.dev/compare/claude-sonnet-5-vs-opus-4-8": "da2820c4b167990f092e07c3c4c663e69067390f9310144e62ee56026ae4658b",
-    "https://tokenrate.dev/compare/claude-sonnet-5-vs-sonnet-4-6": "e46130d01c443daa36850f277a55e0a4830089ca654b300a4ff76156a232224c",
+    "https://tokenrate.dev/compare/claude-sonnet-5-vs-opus-4-8": "50c6138dbbe2ebdcd41b5819e51fff37331bc808581774568e66d2826a76a7ca",
+    "https://tokenrate.dev/compare/claude-sonnet-5-vs-sonnet-4-6": "8d82b76bb371b317f8c7964395b9264192fc4dc0642908a16cf2411e41debba5",
     "https://tokenrate.dev/compare/best-models-for-coding": "068a97dec9997c6be85a80ff9643cd305fa9feca45cd7964cdde75b2ffff9b6f",
-    "https://tokenrate.dev/compare/deepseek-v3-vs-gpt-4o": "5d1a9a3ef22a925454af305d9908dded08fa73232e736d1a2d9a46cfffc331e7",
+    "https://tokenrate.dev/compare/deepseek-v3-vs-gpt-4o": "eb890a056d1522806fbb6dc2c43a0b6b499b5ba7adc64d527da75ab5dbe9496d",
     "https://tokenrate.dev/compare/open-source-vs-proprietary-llms": "af8ed3c65bbb98182348cb77d1b1f4d78554b43c3e7e5fd68aa0f8017b423355",
     "https://tokenrate.dev/compare/reasoning-models-compared": "de0ec03e055aa3e6e21ede8e84e559eb9b0b4d0a07d7b2fc8be90bd61f032679",
     "https://tokenrate.dev/compare/long-context-models-compared": "f7c0b838ff4f11cb9e45929c00768e90ca68f4436b75d5463ea2d9014ec0636d",
     "https://tokenrate.dev/compare/claude-opus-5-vs-fable-5": "40aac4f58da51ba74a4be74daf975ba577e9bda01e29d4e1b31f63ee8a06a4b7",
-    "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": "31a37472b74179d0702ec0e5f46cc522fcfab55c20c4872144714ec37d2ff900",
-    "https://tokenrate.dev/compare/claude-opus-5-vs-kimi-k3": "1c75860679a4f72c44480519576fa0176764b9200e1d7a3e21ce657a0df90698",
+    "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": "bb2f25be8cef225c9d9f6bcea397801f6e42d78a56dab1d4490d929467cb4a03",
+    "https://tokenrate.dev/compare/claude-opus-5-vs-kimi-k3": "47402eab93f6b4ce052ba48f36627a1900f43795fc7fbffc022145aa8a6ff4c7",
     "https://tokenrate.dev/compare/claude-opus-5-vs-gemini-3-1-pro": "5248d98fa6a1ed2dc3d423e87870b56c3394a7d1167e685405c605d69840ebe4",
-    "https://tokenrate.dev/compare/claude-opus-5-vs-opus-4-8": "1602f8d786df1cc113f9f5205e77d21ef3a577a8b517dcb319f679d25db7ad34",
+    "https://tokenrate.dev/compare/claude-opus-5-vs-opus-4-8": "678b9c7a0879792b6477ded21457b4f6272c4ca888dac86dfa63cc6658615766",
     "https://tokenrate.dev/compare/claude-haiku-5-5-vs-gpt-6-luna": "d37e05e0a0823048fc996093c565626336010ee4d243ef6047ca04924cca7eab",
-    "https://tokenrate.dev/compare/gemini-4-carbon-vs-gemini-4-neon": "e89b3eb91628f5331c982a60d04e68e80ccaf1bc516326d9243457226ea4519a",
-    "https://tokenrate.dev/compare/gpt-6-2-sol-vs-claude-sonnet-5-5": "e24fe9309a913c35420c837011b4d62de82e5b9c5ae77a5a68d313556774fd90",
-    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-claude-fable-5-2": "fd56012d652735c36b3a816b7a366c216a34d9d2eae13bf37d0f817b6a6f6227",
-    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-gemini-4-carbon": "43cff0967f6b3f9a9f199fb18572f08420abd04fe3c3f3273ea8ebd93e4655d0",
+    "https://tokenrate.dev/compare/gemini-4-carbon-vs-gemini-4-neon": "e9d9f9bde04e373235c72a2d7e90cec69c9b0d22d8226ced28637d866e16a113",
+    "https://tokenrate.dev/compare/gpt-6-2-sol-vs-claude-sonnet-5-5": "3ce3093330523f87331d6684b1a741820e91df78f5cf24ad5248a15c72c6e01b",
+    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-claude-fable-5-2": "cec4d7fd4e8af977231b155eb96033addf5084a0129f473395ac731850f3cfb5",
+    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-gemini-4-carbon": "dde0c441025b710e91ad8f23731aa1efeab23ac34134804891907b6f23096d45",
     "https://tokenrate.dev/blog/fundamentals": "c13475d20bb8dc78c78e7235ce69fa250e95444f7c5eb2a5df704efadac06b5a",
     "https://tokenrate.dev/blog/cost-optimization": "66fafd3784b1de521361ae33c93230baf0b9d914f38b914d91a72b264c05caa0",
     "https://tokenrate.dev/blog/providers": "5fc10816055740a0d323626a617054333843b1d06e5967bbbb898eec592af51c",
@@ -1361,21 +1361,6 @@
       "priority": 1,
       "queuedAt": 1798637376269
     },
-    "https://tokenrate.dev/compare/claude-sonnet-5-vs-opus-4-8": {
-      "hash": "50c6138dbbe2ebdcd41b5819e51fff37331bc808581774568e66d2826a76a7ca",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/claude-sonnet-5-vs-sonnet-4-6": {
-      "hash": "8d82b76bb371b317f8c7964395b9264192fc4dc0642908a16cf2411e41debba5",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/deepseek-v3-vs-gpt-4o": {
-      "hash": "eb890a056d1522806fbb6dc2c43a0b6b499b5ba7adc64d527da75ab5dbe9496d",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/compare/open-source-vs-proprietary-llms": {
       "hash": "665031db882e7441abc07db88c9b0c7e483cc7343192ba0bd4944b4d850fb46f",
       "priority": 1,
@@ -1388,41 +1373,6 @@
     },
     "https://tokenrate.dev/compare/long-context-models-compared": {
       "hash": "1f5ea7df6a27681126bc0f045b4868e066b88a35e1717823a84766095be9949e",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": {
-      "hash": "bb2f25be8cef225c9d9f6bcea397801f6e42d78a56dab1d4490d929467cb4a03",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/claude-opus-5-vs-kimi-k3": {
-      "hash": "47402eab93f6b4ce052ba48f36627a1900f43795fc7fbffc022145aa8a6ff4c7",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/claude-opus-5-vs-opus-4-8": {
-      "hash": "678b9c7a0879792b6477ded21457b4f6272c4ca888dac86dfa63cc6658615766",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/gemini-4-carbon-vs-gemini-4-neon": {
-      "hash": "e9d9f9bde04e373235c72a2d7e90cec69c9b0d22d8226ced28637d866e16a113",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/gpt-6-2-sol-vs-claude-sonnet-5-5": {
-      "hash": "3ce3093330523f87331d6684b1a741820e91df78f5cf24ad5248a15c72c6e01b",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-claude-fable-5-2": {
-      "hash": "cec4d7fd4e8af977231b155eb96033addf5084a0129f473395ac731850f3cfb5",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/gpt-6-3-astra-vs-gemini-4-carbon": {
-      "hash": "dde0c441025b710e91ad8f23731aa1efeab23ac34134804891907b6f23096d45",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1604,9 +1554,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798776037119,
+  "nextAttemptAt": 1798758039061,
   "lastAttempt": {
-    "at": "2026-12-31T15:33:24.983Z",
+    "at": "2026-12-31T22:00:39.061Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
