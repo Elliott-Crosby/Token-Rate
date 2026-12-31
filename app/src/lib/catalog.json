@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T13:26:38.295Z",
+  "checkedAt": "2026-12-31T13:41:57.259Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -37,8 +37,8 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Batch",
       "variant": true,
-      "input": 0.496,
-      "output": 1.451,
+      "input": 0.468,
+      "output": 1.403,
       "read": 0.015,
       "write": null,
       "write1h": null,
@@ -54,7 +54,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-30T13:26:38.295Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -1943,15 +1943,15 @@
       "canonical": "deepseek/deepseek-v4-pro-20260423",
       "billing": "Standard",
       "variant": false,
-      "input": 0.9,
-      "output": 1.7,
-      "read": 0.08,
+      "input": 1.3,
+      "output": 2.6,
+      "read": 0.1,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 1048576,
-      "maxOutput": 393216,
+      "maxOutput": 943718,
       "created": 1777000679,
       "quality": null,
       "inputs": [
@@ -1960,7 +1960,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-30T13:26:38.295Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -1997,9 +1997,9 @@
       "canonical": "deepseek/deepseek-v4.1-flash-20260910",
       "billing": "Standard",
       "variant": false,
-      "input": 0.05,
-      "output": 0.24,
-      "read": 0.018,
+      "input": 0.13,
+      "output": 0.59,
+      "read": 0.002,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -2015,7 +2015,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-29T14:16:20.912Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -3521,15 +3521,15 @@
       "canonical": "google/gemma-3-4b-it",
       "billing": "Standard",
       "variant": false,
-      "input": 0.05,
-      "output": 0.1,
-      "read": null,
+      "input": 0.04,
+      "output": 0.05,
+      "read": 0.02,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "created": 1741905510,
       "quality": null,
       "inputs": [
@@ -3539,7 +3539,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-23T12:54:31.794Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -3607,9 +3607,9 @@
       "canonical": "google/gemma-4-31b-it-20260402",
       "billing": "Standard",
       "variant": false,
-      "input": 0.061,
-      "output": 0.103,
-      "read": 0.031,
+      "input": 0.059,
+      "output": 0.098,
+      "read": 0.029,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3626,7 +3626,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-30T13:26:38.295Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -3931,33 +3931,6 @@
       "updatedAt": "2026-12-18T00:06:49.802Z"
     },
     {
-      "id": "microsoft/phi-4",
-      "slug": "phi-4",
-      "name": "Phi 4",
-      "creator": "microsoft",
-      "canonical": "microsoft/phi-4",
-      "billing": "Standard",
-      "variant": false,
-      "input": 0.07,
-      "output": 0.14,
-      "read": null,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 16384,
-      "maxOutput": 14745,
-      "created": 1736489872,
-      "quality": null,
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
       "id": "minimax/minimax-m2.5",
       "slug": "minimax-m2-5",
       "name": "MiniMax M2.5",
@@ -4127,62 +4100,6 @@
         "text"
       ],
       "updatedAt": "2026-12-25T12:51:56.968Z"
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "slug": "codestral-2508",
-      "name": "Codestral 2508",
-      "creator": "mistral",
-      "canonical": "mistralai/codestral-2508",
-      "billing": "Standard",
-      "variant": true,
-      "input": 0.3,
-      "output": 0.9,
-      "read": 0.03,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 256000,
-      "maxOutput": 204800,
-      "created": 1754079630,
-      "quality": null,
-      "inputs": [
-        "text",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "slug": "codestral-2508-batch",
-      "name": "Codestral 2508 (batch)",
-      "creator": "mistral",
-      "canonical": "mistralai/codestral-2508",
-      "billing": "Batch",
-      "variant": true,
-      "input": 0.15,
-      "output": 0.45,
-      "read": 0.015,
-      "write": null,
-      "write1h": null,
-      "tiered": false,
-      "request": null,
-      "context": 256000,
-      "maxOutput": 204800,
-      "created": 1754079630,
-      "quality": null,
-      "inputs": [
-        "text",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -8167,7 +8084,7 @@
       "variant": true,
       "input": 0.0296,
       "output": 0.136,
-      "read": null,
+      "read": 0.0148,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -8182,7 +8099,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "openai/gpt-oss-120b:tee",
@@ -8248,7 +8165,7 @@
       "variant": true,
       "input": 0.024,
       "output": 0.112,
-      "read": null,
+      "read": 0.012,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -8263,7 +8180,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "openai/gpt-oss-safeguard-20b",
@@ -9644,9 +9561,9 @@
       "canonical": "qwen/qwen3.8-27b-20260814",
       "billing": "Batch",
       "variant": true,
-      "input": 0.16,
-      "output": 2,
-      "read": 0.04,
+      "input": 0.12,
+      "output": 1.5,
+      "read": 0.03,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -9663,7 +9580,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "qwen/qwen3.8-27b:tee",
@@ -9848,9 +9765,9 @@
       "canonical": "qwen/qwen4-35b-a3b-20261203",
       "billing": "Standard",
       "variant": false,
-      "input": 0.06,
-      "output": 0.36,
-      "read": 0.003,
+      "input": 0.02,
+      "output": 0.15,
+      "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -9867,7 +9784,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-30T13:26:38.295Z"
+      "updatedAt": "2026-12-31T13:41:57.259Z"
     },
     {
       "id": "qwen/qwen4-35b-a3b:batch",
@@ -11259,6 +11176,16 @@
       "name": "Codestral"
     },
     {
+      "id": "mistralai/codestral-2508",
+      "slug": "codestral-2508",
+      "name": "Codestral 2508"
+    },
+    {
+      "id": "mistralai/codestral-2508:batch",
+      "slug": "codestral-2508-batch",
+      "name": "Codestral 2508 (batch)"
+    },
+    {
       "id": "cohere/command-r",
       "slug": "command-r",
       "name": "Command R"
@@ -11437,6 +11364,11 @@
       "id": "openai/o4-mini",
       "slug": "o4-mini",
       "name": "OpenAI o4-mini"
+    },
+    {
+      "id": "microsoft/phi-4",
+      "slug": "phi-4",
+      "name": "Phi 4"
     },
     {
       "id": "mistralai/pixtral-12b",
