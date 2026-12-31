@@ -231,17 +231,17 @@
     "https://tokenrate.dev/models/glm-5v-turbo": "6fabd1e8cd7e78dba71b835352333b6d1fd49889220d671ed267dae3227e90dd",
     "https://tokenrate.dev/compare/claude-sonnet-5-vs-opus-4-8": "da2820c4b167990f092e07c3c4c663e69067390f9310144e62ee56026ae4658b",
     "https://tokenrate.dev/compare/claude-sonnet-5-vs-sonnet-4-6": "e46130d01c443daa36850f277a55e0a4830089ca654b300a4ff76156a232224c",
-    "https://tokenrate.dev/compare/best-models-for-coding": "8e21bae6e0d41b0bf91a948f7589da5d3dfc9d88d1e858f1f53b9a19373a997e",
+    "https://tokenrate.dev/compare/best-models-for-coding": "068a97dec9997c6be85a80ff9643cd305fa9feca45cd7964cdde75b2ffff9b6f",
     "https://tokenrate.dev/compare/deepseek-v3-vs-gpt-4o": "5d1a9a3ef22a925454af305d9908dded08fa73232e736d1a2d9a46cfffc331e7",
     "https://tokenrate.dev/compare/open-source-vs-proprietary-llms": "af8ed3c65bbb98182348cb77d1b1f4d78554b43c3e7e5fd68aa0f8017b423355",
     "https://tokenrate.dev/compare/reasoning-models-compared": "de0ec03e055aa3e6e21ede8e84e559eb9b0b4d0a07d7b2fc8be90bd61f032679",
     "https://tokenrate.dev/compare/long-context-models-compared": "f7c0b838ff4f11cb9e45929c00768e90ca68f4436b75d5463ea2d9014ec0636d",
-    "https://tokenrate.dev/compare/claude-opus-5-vs-fable-5": "68e02b769cf475d6ccf227b939f8e578bf39196ae3234a8ffc7c549863dec54d",
+    "https://tokenrate.dev/compare/claude-opus-5-vs-fable-5": "40aac4f58da51ba74a4be74daf975ba577e9bda01e29d4e1b31f63ee8a06a4b7",
     "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": "31a37472b74179d0702ec0e5f46cc522fcfab55c20c4872144714ec37d2ff900",
     "https://tokenrate.dev/compare/claude-opus-5-vs-kimi-k3": "1c75860679a4f72c44480519576fa0176764b9200e1d7a3e21ce657a0df90698",
-    "https://tokenrate.dev/compare/claude-opus-5-vs-gemini-3-1-pro": "462d849a6175a54bc3597c621772badfbb768ff51855b3d42a12eaae2ca76726",
+    "https://tokenrate.dev/compare/claude-opus-5-vs-gemini-3-1-pro": "5248d98fa6a1ed2dc3d423e87870b56c3394a7d1167e685405c605d69840ebe4",
     "https://tokenrate.dev/compare/claude-opus-5-vs-opus-4-8": "1602f8d786df1cc113f9f5205e77d21ef3a577a8b517dcb319f679d25db7ad34",
-    "https://tokenrate.dev/compare/claude-haiku-5-5-vs-gpt-6-luna": "83a735e6cf09e7fbb571b5f86a6efb927d8b5bc6219e3b17101a3476e8291d24",
+    "https://tokenrate.dev/compare/claude-haiku-5-5-vs-gpt-6-luna": "d37e05e0a0823048fc996093c565626336010ee4d243ef6047ca04924cca7eab",
     "https://tokenrate.dev/compare/gemini-4-carbon-vs-gemini-4-neon": "e89b3eb91628f5331c982a60d04e68e80ccaf1bc516326d9243457226ea4519a",
     "https://tokenrate.dev/compare/gpt-6-2-sol-vs-claude-sonnet-5-5": "e24fe9309a913c35420c837011b4d62de82e5b9c5ae77a5a68d313556774fd90",
     "https://tokenrate.dev/compare/gpt-6-3-astra-vs-claude-fable-5-2": "fd56012d652735c36b3a816b7a366c216a34d9d2eae13bf37d0f817b6a6f6227",
@@ -253,16 +253,16 @@
     "https://tokenrate.dev/blog/comparisons/ai-model-routing-cost-analysis": "070deb59d055af9113a2a17606c09ee195ffdcd02a9654e3c1959dc23c5a7d0e",
     "https://tokenrate.dev/blog/providers/claude-haiku-5-5-long-context-pricing": "a8c8197d8b6166878c039d8c1a5d2f1aee9cd1cb2757b51dedbdee8804f3c428",
     "https://tokenrate.dev/blog/providers/gemini-3-8-flash-price-change": "e116012a3a6b683fddf61e898a729fade5ecd44b05011252267ae478d621635c",
-    "https://tokenrate.dev/blog/providers/gemini-4-api-pricing-comparison": "274bb3efbf97af41da0eb1fc312bd182d495ddb67c39fb9f3709f04c5704424d",
-    "https://tokenrate.dev/blog/providers/gpt-6-3-astra-api-cost": "5f9f2084b8060b9a18134dd3b2b0223e8ddcfce873a80001e290ded1f59d8025",
-    "https://tokenrate.dev/blog/providers/mistral-5-flash-api-cost": "201b31f2a51106bb5ef45838babd890e382449298aa411afc605a38027f857a3",
-    "https://tokenrate.dev/blog/providers/openai-vs-anthropic-api-pricing": "11d329a8f9184d33ee74b922cf493dd0e72e5f6a4c6dc753ebdbb77f721573a8",
+    "https://tokenrate.dev/blog/providers/gemini-4-api-pricing-comparison": "fab248b739b9acc201bf0cc6f66adfa68bd7eb9cea7573939488e824e309bf3e",
+    "https://tokenrate.dev/blog/providers/gpt-6-3-astra-api-cost": "a7bdcd0dbea0523d02fc2c62168ee59c22719cee127b581a9479d454e6697433",
+    "https://tokenrate.dev/blog/providers/mistral-5-flash-api-cost": "4816a14fc2fd870de499109afcc75b8266f903b79c31dbf06684c5a90fe0d843",
+    "https://tokenrate.dev/blog/providers/openai-vs-anthropic-api-pricing": "1a88eef714236cc3ba1b59ae9cdc759ef5d720c5642a8cce67dcc99d6170d29d",
     "https://tokenrate.dev/blog/building/ai-api-budget-worksheet": "863b7c54fdd96e8c5db61dfa33ee4682825a351b3002faeb1e4ffb2d1f343c4b",
     "https://tokenrate.dev/blog/comparisons/compare-ai-models-cost-per-successful-task": "554fd89e28d1283789acbb6c8d90fd8b26dda8eeb8033f91a6f297c9fad2447e",
     "https://tokenrate.dev/blog/building/reconcile-ai-api-invoice": "3ec7df6cb37b6bfcbc60206db70590b0c7206d9f6c987c5ca5d141f6f4b3dfb2",
     "https://tokenrate.dev/blog/providers/claude-api-pricing-guide-2026": "692fb7bedc4d63f5e712ac48515bfd2352714c00749412af774713b8ffc55e69",
     "https://tokenrate.dev/blog/building/how-tokenrate-keeps-llm-prices-accurate": "c3a8bd7d97be2b173445e331de9340f77499f4a5193482d3027db7792a40e97f",
-    "https://tokenrate.dev/blog/providers/openai-api-pricing-guide-2026": "2e1142f17d403e766281f572d008644f5de57e81316849f27166446eef09c4f9",
+    "https://tokenrate.dev/blog/providers/openai-api-pricing-guide-2026": "bb161cf666192e9091a6af41db5ce9f4dc351d68e90ea4a91b579d4d45d8882b",
     "https://tokenrate.dev/blog/fundamentals/reasoning-models-worth-the-cost": "fd6ae82c8d1d87dedce1434fb7ac046574cd0bc01f3e55a69dd4d325882cf5f5",
     "https://tokenrate.dev/blog/cost-optimization/openrouter-vs-direct-api-pricing-llm": "275babe1f3bc3c97c38cbb4e8c3ec1e1eb2f9d7dc7db8e8c3791c1d04c608e73",
     "https://tokenrate.dev/blog/comparisons/artificial-analysis-intelligence-index-vs-arena-elo": "1d03921ad30aa6c939ac2bb9bad9b396070769fb17d13500ff16eef134047d88",
@@ -279,7 +279,7 @@
     "https://tokenrate.dev/blog": "88ad0d1b33e5241abc1bc2a290fec6cc41887e2e3fec14ea2ca691891413eedf",
     "https://tokenrate.dev/blog/comparisons": "16a6e933de20c79968962533b38da8eed6282ba6bc9ab66eec116ccada9fb529",
     "https://tokenrate.dev/changes": "e45c22eba7c5d28cec997c6e66f791ad6cd4734a792355bb86b372f52d1527e8",
-    "https://tokenrate.dev/compare": "2451c3b6faefa247c7fee7be7d1335ca296f2e3efe30e7c33f76540dc050e257",
+    "https://tokenrate.dev/compare": "e0c07cfe381bb34080b3e238c8a5d2cd8341df4a08b46a100921fc8bb08e3fc4",
     "https://tokenrate.dev/compare/cheapest-ai-models": "cab4795007c2896748a17ef329be623302d34f3085535d69458003d9d941f2e2",
     "https://tokenrate.dev/models": "e37ffcc0667be43de0245a852c05e60cce0d0c8185f0b9eb7078e8b441f8fceb",
     "https://tokenrate.dev/models/claude-opus-5-6": "27aa45d372398f4b9a7d213e4eb5965e179a41556b9b03f6a8b7928c447cae28",
@@ -1371,11 +1371,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/compare/best-models-for-coding": {
-      "hash": "068a97dec9997c6be85a80ff9643cd305fa9feca45cd7964cdde75b2ffff9b6f",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/compare/deepseek-v3-vs-gpt-4o": {
       "hash": "eb890a056d1522806fbb6dc2c43a0b6b499b5ba7adc64d527da75ab5dbe9496d",
       "priority": 1,
@@ -1396,11 +1391,6 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/compare/claude-opus-5-vs-fable-5": {
-      "hash": "40aac4f58da51ba74a4be74daf975ba577e9bda01e29d4e1b31f63ee8a06a4b7",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": {
       "hash": "bb2f25be8cef225c9d9f6bcea397801f6e42d78a56dab1d4490d929467cb4a03",
       "priority": 1,
@@ -1411,18 +1401,8 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/compare/claude-opus-5-vs-gemini-3-1-pro": {
-      "hash": "5248d98fa6a1ed2dc3d423e87870b56c3394a7d1167e685405c605d69840ebe4",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/compare/claude-opus-5-vs-opus-4-8": {
       "hash": "678b9c7a0879792b6477ded21457b4f6272c4ca888dac86dfa63cc6658615766",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/claude-haiku-5-5-vs-gpt-6-luna": {
-      "hash": "d37e05e0a0823048fc996093c565626336010ee4d243ef6047ca04924cca7eab",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1456,31 +1436,6 @@
       "priority": 1,
       "queuedAt": 1798569364047
     },
-    "https://tokenrate.dev/blog/providers/gemini-4-api-pricing-comparison": {
-      "hash": "fab248b739b9acc201bf0cc6f66adfa68bd7eb9cea7573939488e824e309bf3e",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/providers/gpt-6-3-astra-api-cost": {
-      "hash": "a7bdcd0dbea0523d02fc2c62168ee59c22719cee127b581a9479d454e6697433",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/providers/mistral-5-flash-api-cost": {
-      "hash": "4816a14fc2fd870de499109afcc75b8266f903b79c31dbf06684c5a90fe0d843",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/providers/openai-vs-anthropic-api-pricing": {
-      "hash": "1a88eef714236cc3ba1b59ae9cdc759ef5d720c5642a8cce67dcc99d6170d29d",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/providers/openai-api-pricing-guide-2026": {
-      "hash": "bb161cf666192e9091a6af41db5ce9f4dc351d68e90ea4a91b579d4d45d8882b",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/blog/comparisons/text-workload-price-report": {
       "hash": "f6b297082e20a36d4c7a909f2eb03ecc7d061cebd583fcc0a8057bc72f6c7445",
       "priority": 1,
@@ -1505,11 +1460,6 @@
       "hash": "e1a8dddb00072c76ca4c48148dc498a4a9e43f9b40f9ea7d6a7313a499cd1161",
       "priority": 1,
       "queuedAt": 1798637376269
-    },
-    "https://tokenrate.dev/compare": {
-      "hash": "e0c07cfe381bb34080b3e238c8a5d2cd8341df4a08b46a100921fc8bb08e3fc4",
-      "priority": 1,
-      "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/compare/cheapest-ai-models": {
       "hash": "27ce5fda4032ed311f6cd27082513ee3bcf18d8befe61072eef8956a7d99fc6f",
@@ -1654,9 +1604,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798752802752,
+  "nextAttemptAt": 1798734804983,
   "lastAttempt": {
-    "at": "2026-12-31T13:45:42.995Z",
+    "at": "2026-12-31T15:33:24.983Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
