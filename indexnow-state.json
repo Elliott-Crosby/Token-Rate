@@ -10,7 +10,6 @@
     "https://tokenrate.dev/providers/xai": "772095de32ee8076b362f6421513feabef6d394f432d2344d630eb7386cdb4b1",
     "https://tokenrate.dev/providers/mistral": "0e6ae0c90b52d7e38dbf13e9979dafd1daf75881e180ebc35cf9c5c2d31f82cb",
     "https://tokenrate.dev/providers/cohere": "cb98727c4ed6b92d1f525375b1861089e2859b6264e16c2f9726c614c4e37f21",
-    "https://tokenrate.dev/providers/microsoft": "9cac3c5a536d524fb463525582e48a8b8f761c413543b3be50a5e2dba42e2e7f",
     "https://tokenrate.dev/providers/nvidia": "1f6a6e93bba150665b1311d22db48e0d6f3a5d99af3f7461324078899b8f0142",
     "https://tokenrate.dev/providers/perplexity": "38b9174001e6f882d40f02c7d4f7f3e32c290c68c408acff495fec163459f99d",
     "https://tokenrate.dev/providers/bytedance": "f670e35bd26674e7780153cf7a7d3ae2dca19ba98074ee81713b08912ee18c8e",
@@ -91,7 +90,6 @@
     "https://tokenrate.dev/models/llama-4-maverick": "b55f76e606fca7301b3fe74f1bf05f320c94270c351e57fd0e53646633e2eb53",
     "https://tokenrate.dev/models/llama-4-scout": "39843c51ec8ea5b3bca26d143cc881df65287cba201ea5a16c70d1c5d9860425",
     "https://tokenrate.dev/models/llama-guard-4-12b": "3c911e57aeaef838769dd43ff53d13a433face3af4ec72e45a314a4897a17ff7",
-    "https://tokenrate.dev/models/phi-4": "efda0474caa7ea12a4da303c003593444d14c48da8924544356f3d687125d674",
     "https://tokenrate.dev/models/minimax-m2-5": "04fd1cd75c84870d4017db0627757e4be145fcfcd4874af489e4e0c7ed3961a1",
     "https://tokenrate.dev/models/minimax-m2-7": "9ac28417bed9e20f605831177ff78439d0b2c438136f1414c26eedb42ebc523d",
     "https://tokenrate.dev/models/minimax-m3": "833e1dd5653918615fb11d45f623fbd85c7e0c098b1cec5984f2c94177750888",
@@ -250,11 +248,11 @@
     "https://tokenrate.dev/compare/gpt-6-3-astra-vs-gemini-4-carbon": "43cff0967f6b3f9a9f199fb18572f08420abd04fe3c3f3273ea8ebd93e4655d0",
     "https://tokenrate.dev/blog/fundamentals": "c13475d20bb8dc78c78e7235ce69fa250e95444f7c5eb2a5df704efadac06b5a",
     "https://tokenrate.dev/blog/cost-optimization": "66fafd3784b1de521361ae33c93230baf0b9d914f38b914d91a72b264c05caa0",
-    "https://tokenrate.dev/blog/providers": "0541ac09cd6a0715ea1a7c0e746b9b9f36f232183712650ef463a0b5d2a98d7d",
+    "https://tokenrate.dev/blog/providers": "5fc10816055740a0d323626a617054333843b1d06e5967bbbb898eec592af51c",
     "https://tokenrate.dev/blog/building": "02c1d951e8f082ae2b7a4e35101097663ecf201088b538bed97a9c5a1e146ba4",
     "https://tokenrate.dev/blog/comparisons/ai-model-routing-cost-analysis": "070deb59d055af9113a2a17606c09ee195ffdcd02a9654e3c1959dc23c5a7d0e",
-    "https://tokenrate.dev/blog/providers/claude-haiku-5-5-long-context-pricing": "5bc98ba44058f0d22faee3e01d09fef2ea95fdfaa7076cb3bd40ae5cd710e964",
-    "https://tokenrate.dev/blog/providers/gemini-3-8-flash-price-change": "4c56c5e5b6ac21245364351cf8beb33586830348a846053c380986707fec101d",
+    "https://tokenrate.dev/blog/providers/claude-haiku-5-5-long-context-pricing": "a8c8197d8b6166878c039d8c1a5d2f1aee9cd1cb2757b51dedbdee8804f3c428",
+    "https://tokenrate.dev/blog/providers/gemini-3-8-flash-price-change": "e116012a3a6b683fddf61e898a729fade5ecd44b05011252267ae478d621635c",
     "https://tokenrate.dev/blog/providers/gemini-4-api-pricing-comparison": "274bb3efbf97af41da0eb1fc312bd182d495ddb67c39fb9f3709f04c5704424d",
     "https://tokenrate.dev/blog/providers/gpt-6-3-astra-api-cost": "5f9f2084b8060b9a18134dd3b2b0223e8ddcfce873a80001e290ded1f59d8025",
     "https://tokenrate.dev/blog/providers/mistral-5-flash-api-cost": "201b31f2a51106bb5ef45838babd890e382449298aa411afc605a38027f857a3",
@@ -262,18 +260,18 @@
     "https://tokenrate.dev/blog/building/ai-api-budget-worksheet": "863b7c54fdd96e8c5db61dfa33ee4682825a351b3002faeb1e4ffb2d1f343c4b",
     "https://tokenrate.dev/blog/comparisons/compare-ai-models-cost-per-successful-task": "554fd89e28d1283789acbb6c8d90fd8b26dda8eeb8033f91a6f297c9fad2447e",
     "https://tokenrate.dev/blog/building/reconcile-ai-api-invoice": "3ec7df6cb37b6bfcbc60206db70590b0c7206d9f6c987c5ca5d141f6f4b3dfb2",
-    "https://tokenrate.dev/blog/providers/claude-api-pricing-guide-2026": "a4e06f1ec0dd480e3b9b411731a4c79ea5b5af9819b4f6f4e17b3321f7266503",
+    "https://tokenrate.dev/blog/providers/claude-api-pricing-guide-2026": "692fb7bedc4d63f5e712ac48515bfd2352714c00749412af774713b8ffc55e69",
     "https://tokenrate.dev/blog/building/how-tokenrate-keeps-llm-prices-accurate": "c3a8bd7d97be2b173445e331de9340f77499f4a5193482d3027db7792a40e97f",
     "https://tokenrate.dev/blog/providers/openai-api-pricing-guide-2026": "2e1142f17d403e766281f572d008644f5de57e81316849f27166446eef09c4f9",
-    "https://tokenrate.dev/blog/fundamentals/reasoning-models-worth-the-cost": "578c4c9c4e8c2ed59b945901325c12cf6bfd9b9478b0ca1cdefc0667eaf3277c",
+    "https://tokenrate.dev/blog/fundamentals/reasoning-models-worth-the-cost": "fd6ae82c8d1d87dedce1434fb7ac046574cd0bc01f3e55a69dd4d325882cf5f5",
     "https://tokenrate.dev/blog/cost-optimization/openrouter-vs-direct-api-pricing-llm": "275babe1f3bc3c97c38cbb4e8c3ec1e1eb2f9d7dc7db8e8c3791c1d04c608e73",
     "https://tokenrate.dev/blog/comparisons/artificial-analysis-intelligence-index-vs-arena-elo": "1d03921ad30aa6c939ac2bb9bad9b396070769fb17d13500ff16eef134047d88",
     "https://tokenrate.dev/blog/building/ai-saas-cost-per-user-calculation": "71472d78f30a4af3cacd9271cfc2bad16440126c59e3d4956247de95d41f43dd",
     "https://tokenrate.dev/blog/cost-optimization/batch-api-cut-ai-costs-in-half": "68dd7d183c203e4868133b9252411a00839396dda00f1b666d8e9722876eadff",
     "https://tokenrate.dev/blog/cost-optimization/prompt-caching-save-90-percent-on-ai-costs": "ddc3668f83188628c28f84025e739c23cba526fdc3e3568d9967113833eb427b",
-    "https://tokenrate.dev/blog/fundamentals/understanding-context-windows-api-costs": "fc8a24764889dbfac3e68f3803af24ef52dbaff82f60dab30f69fd29253ba10c",
-    "https://tokenrate.dev/blog/fundamentals/tokens-to-dollars-conversion": "9e9eab0c8b83ae1cfc7ec548a3dc48208d3b3d863b88b5324cd5bfa58374bff3",
-    "https://tokenrate.dev/blog/fundamentals/what-are-ai-tokens": "2f256ac2d318bb9c61f1d3471fc66f426fd6d6c700ddfc121b2011d49fae343e",
+    "https://tokenrate.dev/blog/fundamentals/understanding-context-windows-api-costs": "e8816c140fe40d96e08beca633ba78c8496bb40224f4065a574580926ac89480",
+    "https://tokenrate.dev/blog/fundamentals/tokens-to-dollars-conversion": "826a54abc245b9bd6a5a4a37b56132f60141fc272f7cc386d4e6c6fc358d7b0c",
+    "https://tokenrate.dev/blog/fundamentals/what-are-ai-tokens": "a9fb4952ae6f1ba274899e13547c5bbad5b3ee64f4aef79f0d45d4e1caae5e32",
     "https://tokenrate.dev/blog/fundamentals/how-many-tokens-in-1000-words": "28facb743e4a20dee0067d505a86ca1f08306504c742c70c94d956cbc79d763d",
     "https://tokenrate.dev/blog/fundamentals/how-ai-api-pricing-works": "14e025b7df39f35eb079360001bf83d8e09590540281bffcc5de7804565d20bc",
     "https://tokenrate.dev/blog/comparisons/text-workload-price-report": "c38f91bb57d45d24be71b9b48697efab4835e1b88965dec0cc9ed38df14c946e",
@@ -361,11 +359,6 @@
     "https://tokenrate.dev/providers/cohere": {
       "hash": "3c904ebadbe89e82c2caf7c08a11be6df1d110873c37b1480aa771e89ac99980",
       "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/providers/microsoft": {
-      "hash": null,
-      "priority": 0,
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/providers/perplexity": {
@@ -716,11 +709,6 @@
     "https://tokenrate.dev/models/llama-guard-4-12b": {
       "hash": "0ecdbc0af9c5f8b23c1513cd1292cd70d516fefa2ce9449ea0764a3818bdc0b5",
       "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/phi-4": {
-      "hash": null,
-      "priority": 0,
       "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/models/minimax-m2-7": {
@@ -1463,25 +1451,10 @@
       "priority": 1,
       "queuedAt": 1798569364047
     },
-    "https://tokenrate.dev/blog/providers": {
-      "hash": "5fc10816055740a0d323626a617054333843b1d06e5967bbbb898eec592af51c",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/blog/building": {
       "hash": "b2c3aba6e08f38b046b3be0d7b18b6e1b5226a5aaea8df5beb644a48098001d4",
       "priority": 1,
       "queuedAt": 1798569364047
-    },
-    "https://tokenrate.dev/blog/providers/claude-haiku-5-5-long-context-pricing": {
-      "hash": "a8c8197d8b6166878c039d8c1a5d2f1aee9cd1cb2757b51dedbdee8804f3c428",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/providers/gemini-3-8-flash-price-change": {
-      "hash": "e116012a3a6b683fddf61e898a729fade5ecd44b05011252267ae478d621635c",
-      "priority": 1,
-      "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/blog/providers/gemini-4-api-pricing-comparison": {
       "hash": "fab248b739b9acc201bf0cc6f66adfa68bd7eb9cea7573939488e824e309bf3e",
@@ -1503,33 +1476,8 @@
       "priority": 1,
       "queuedAt": 1798516176551
     },
-    "https://tokenrate.dev/blog/providers/claude-api-pricing-guide-2026": {
-      "hash": "692fb7bedc4d63f5e712ac48515bfd2352714c00749412af774713b8ffc55e69",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/blog/providers/openai-api-pricing-guide-2026": {
       "hash": "bb161cf666192e9091a6af41db5ce9f4dc351d68e90ea4a91b579d4d45d8882b",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/fundamentals/reasoning-models-worth-the-cost": {
-      "hash": "fd6ae82c8d1d87dedce1434fb7ac046574cd0bc01f3e55a69dd4d325882cf5f5",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/fundamentals/understanding-context-windows-api-costs": {
-      "hash": "e8816c140fe40d96e08beca633ba78c8496bb40224f4065a574580926ac89480",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/fundamentals/tokens-to-dollars-conversion": {
-      "hash": "826a54abc245b9bd6a5a4a37b56132f60141fc272f7cc386d4e6c6fc358d7b0c",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/blog/fundamentals/what-are-ai-tokens": {
-      "hash": "a9fb4952ae6f1ba274899e13547c5bbad5b3ee64f4aef79f0d45d4e1caae5e32",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1706,9 +1654,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798746341049,
+  "nextAttemptAt": 1798728342995,
   "lastAttempt": {
-    "at": "2026-12-31T06:58:52.101Z",
+    "at": "2026-12-31T13:45:42.995Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
