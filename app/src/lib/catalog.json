@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T13:41:57.259Z",
+  "checkedAt": "2027-01-01T14:13:30.099Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -37,8 +37,8 @@
       "canonical": "amazon/ergo-1.0-20261201",
       "billing": "Batch",
       "variant": true,
-      "input": 0.468,
-      "output": 1.403,
+      "input": 0.409,
+      "output": 1.226,
       "read": 0.015,
       "write": null,
       "write1h": null,
@@ -54,7 +54,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-31T13:41:57.259Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "amazon/ergo-1.0:tee",
@@ -2766,10 +2766,10 @@
       "canonical": "google/gemini-3.6-flash-20260721",
       "billing": "Standard",
       "variant": false,
-      "input": 0.75,
-      "output": 3.75,
-      "read": 0.075,
-      "write": 0.0416666666666667,
+      "input": 1.5,
+      "output": 7.5,
+      "read": 0.15,
+      "write": 0.0833333333333333,
       "write1h": null,
       "tiered": false,
       "request": null,
@@ -2787,7 +2787,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "google/gemini-3.6-flash:batch",
@@ -2797,10 +2797,10 @@
       "canonical": "google/gemini-3.6-flash-20260721",
       "billing": "Batch",
       "variant": true,
-      "input": 0.375,
-      "output": 1.875,
-      "read": 0.0375,
-      "write": 0.0416666666666667,
+      "input": 0.75,
+      "output": 3.75,
+      "read": 0.075,
+      "write": 0.0833333333333333,
       "write1h": null,
       "tiered": false,
       "request": null,
@@ -2818,7 +2818,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "google/gemini-3.7-flash",
@@ -2828,10 +2828,10 @@
       "canonical": "google/gemini-3.7-flash-20260813",
       "billing": "Standard",
       "variant": false,
-      "input": 0.75,
-      "output": 3.75,
-      "read": 0.075,
-      "write": 0.0416666666666667,
+      "input": 1.5,
+      "output": 7.5,
+      "read": 0.15,
+      "write": 0.0833333333333333,
       "write1h": null,
       "tiered": false,
       "request": null,
@@ -2849,7 +2849,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "google/gemini-3.7-flash:batch",
@@ -2859,10 +2859,10 @@
       "canonical": "google/gemini-3.7-flash-20260813",
       "billing": "Batch",
       "variant": true,
-      "input": 0.375,
-      "output": 1.875,
-      "read": 0.0375,
-      "write": 0.0416666666666667,
+      "input": 0.75,
+      "output": 3.75,
+      "read": 0.075,
+      "write": 0.0833333333333333,
       "write1h": null,
       "tiered": false,
       "request": null,
@@ -2880,7 +2880,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "google/gemini-3.8-flash",
@@ -2890,10 +2890,10 @@
       "canonical": "google/gemini-3.8-flash-20260902",
       "billing": "Standard",
       "variant": false,
-      "input": 0.825,
-      "output": 4.125,
-      "read": 0.0825,
-      "write": 0.0416666666666667,
+      "input": 1.65,
+      "output": 8.25,
+      "read": 0.165,
+      "write": 0.0833333333333333,
       "write1h": null,
       "tiered": false,
       "request": null,
@@ -2911,7 +2911,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "google/gemini-3.8-flash:batch",
@@ -2921,10 +2921,10 @@
       "canonical": "google/gemini-3.8-flash-20260902",
       "billing": "Batch",
       "variant": true,
-      "input": 0.375,
-      "output": 1.875,
-      "read": 0.0375,
-      "write": 0.0416666666666667,
+      "input": 0.75,
+      "output": 3.75,
+      "read": 0.075,
+      "write": 0.0833333333333333,
       "write1h": null,
       "tiered": false,
       "request": null,
@@ -2942,7 +2942,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "google/gemini-4-argon",
@@ -8190,15 +8190,15 @@
       "canonical": "openai/gpt-oss-safeguard-20b",
       "billing": "Standard",
       "variant": false,
-      "input": 0.17,
-      "output": 0.36,
-      "read": 0.09,
+      "input": 0.07,
+      "output": 0.2,
+      "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 131072,
-      "maxOutput": 65536,
+      "maxOutput": 117964,
       "created": 1761752836,
       "quality": null,
       "inputs": [
@@ -8207,7 +8207,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "perplexity/sonar",
@@ -8955,15 +8955,15 @@
       "canonical": "qwen/qwen3.5-27b-20260224",
       "billing": "Standard",
       "variant": false,
-      "input": 0.26,
-      "output": 2.6,
+      "input": 0.195,
+      "output": 1.56,
       "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 81920,
+      "maxOutput": 65536,
       "created": 1772053810,
       "quality": null,
       "inputs": [
@@ -8974,7 +8974,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-18T00:06:49.802Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "qwen/qwen3.5-27b:tee",
@@ -9205,15 +9205,15 @@
       "canonical": "qwen/qwen3.6-27b-20260422",
       "billing": "Standard",
       "variant": false,
-      "input": 0.45,
+      "input": 0.32,
       "output": 3.2,
-      "read": 0.1,
+      "read": null,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 262144,
-      "maxOutput": 32768,
+      "maxOutput": 81920,
       "created": 1777255064,
       "quality": null,
       "inputs": [
@@ -9224,7 +9224,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "qwen/qwen3.6-27b:tee",
@@ -11098,6 +11098,35 @@
         "text"
       ],
       "updatedAt": "2026-12-19T11:15:42.600Z"
+    },
+    {
+      "id": "z-ai/glm-5.4:tee",
+      "slug": "glm-5-4-tee",
+      "name": "GLM 5.4 (TEE)",
+      "creator": "zhipu",
+      "canonical": "z-ai/glm-5.4-20261202",
+      "billing": "Standard",
+      "variant": true,
+      "input": 1.4,
+      "output": 4.4,
+      "read": 0.25998,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 262144,
+      "maxOutput": 131072,
+      "created": 1796186836,
+      "quality": 37,
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2027-01-01T14:13:30.099Z"
     },
     {
       "id": "z-ai/glm-5v-turbo",
