@@ -25,16 +25,16 @@
     "https://tokenrate.dev/models/nova-lite": "62b1c5122d28cb33457ee66837266f8c205ae758859f70e8d6eb9b8025bb82d0",
     "https://tokenrate.dev/models/nova-micro": "10837402ae951221d33a430f034fcbac3e0593af99810e7f2b85e21b2e0939ad",
     "https://tokenrate.dev/models/nova-pro": "165bd14249709ec2ec8d54fb4a0723ed7a56b45393c42c806dd54284a2265d03",
-    "https://tokenrate.dev/models/claude-fable-5": "03f42fcc8c89191a707380258ec738bdcb592fbe4254e6448a0df73379e7b841",
-    "https://tokenrate.dev/models/claude-fable-5-1": "288ec6bef486c8b33dfbcc8c1798907e037c7dd30eedf86ced8523a69b63fae2",
+    "https://tokenrate.dev/models/claude-fable-5": "78532408581b0cf4cdab3b794c1cf0272592957fc2a05a6c269f1f66fe8241ae",
+    "https://tokenrate.dev/models/claude-fable-5-1": "3fc095becaf5336f0862f38573738e77d8e03aaf0acef367c63db03a2f7b4959",
     "https://tokenrate.dev/models/claude-fable-5-2": "9ff5954640d63ab12505b4cdf38f2d7bad33cf6095b7b58caa6a56eb2b479538",
-    "https://tokenrate.dev/models/claude-haiku-4-5": "0bca3f5ce3569fe4c57a6440da416e0e9d4d33c5a58fb9f41cc2408a524db59c",
-    "https://tokenrate.dev/models/claude-haiku-5-5": "7f55fed1b0ccc8c7e9b585339fca378bbfc25b14526b3e1af9b8cef9cbdca797",
-    "https://tokenrate.dev/models/claude-mythos-5": "fb50d960e4f625f42eb30f4ff935ba285b504c672bbbb2e9643bd3ee308d45e1",
-    "https://tokenrate.dev/models/claude-mythos-5-1": "cf4299d1e321896ad94a9bc5e0348d7895f9c617e064555a37f458edbecd8177",
+    "https://tokenrate.dev/models/claude-haiku-4-5": "17aab3d01c0809a295be948783da6a424c1df4f43ddb2825cd712aa4c8554daf",
+    "https://tokenrate.dev/models/claude-haiku-5-5": "43e83429b092ab0f6f74b7d65872895ab11361d83b2942bf3c526ed495a93f26",
+    "https://tokenrate.dev/models/claude-mythos-5": "180ad5621d3d177e204883c2e0062f323aa926aebbf56b832a39e67f0115cab3",
+    "https://tokenrate.dev/models/claude-mythos-5-1": "072b6128c3ef45a8f774de793bc7edbc60744b6ff556a6db3989bc989814aac8",
     "https://tokenrate.dev/models/claude-mythos-5-2": "419adb0d655362be2193b1f6f4a900a652c727b843997aab3b5728a01da3f528",
     "https://tokenrate.dev/models/claude-opus-4-1": "43d8876912ab9698a3863dd7627ef262f98090810c9f6ab1f7afcb4d84004971",
-    "https://tokenrate.dev/models/claude-opus-4-5": "f209fea8163dee8d6a479f5fb205229888a792261cc6de3456d125aa53f5de3e",
+    "https://tokenrate.dev/models/claude-opus-4-5": "380b0c0e7a7cc7626113e502908b54fb8d332572720b2b133ca4500a6459e4dc",
     "https://tokenrate.dev/models/claude-opus-4-6": "30cb8d13bddd59bb69760245213f5e3cb8ab17417a803dfdbc3de0d6fb99c17e",
     "https://tokenrate.dev/models/claude-opus-4-7": "0625fd35029a783a1644c42db1a13c39027076f04b27656cdf79298c55a42371",
     "https://tokenrate.dev/models/claude-opus-4-8": "44cfac316630304e0ea3fe51dbb2b25ebc5d73b32c26a96548686bd543b12e40",
@@ -233,9 +233,9 @@
     "https://tokenrate.dev/compare/claude-sonnet-5-vs-sonnet-4-6": "8d82b76bb371b317f8c7964395b9264192fc4dc0642908a16cf2411e41debba5",
     "https://tokenrate.dev/compare/best-models-for-coding": "068a97dec9997c6be85a80ff9643cd305fa9feca45cd7964cdde75b2ffff9b6f",
     "https://tokenrate.dev/compare/deepseek-v3-vs-gpt-4o": "eb890a056d1522806fbb6dc2c43a0b6b499b5ba7adc64d527da75ab5dbe9496d",
-    "https://tokenrate.dev/compare/open-source-vs-proprietary-llms": "af8ed3c65bbb98182348cb77d1b1f4d78554b43c3e7e5fd68aa0f8017b423355",
-    "https://tokenrate.dev/compare/reasoning-models-compared": "de0ec03e055aa3e6e21ede8e84e559eb9b0b4d0a07d7b2fc8be90bd61f032679",
-    "https://tokenrate.dev/compare/long-context-models-compared": "f7c0b838ff4f11cb9e45929c00768e90ca68f4436b75d5463ea2d9014ec0636d",
+    "https://tokenrate.dev/compare/open-source-vs-proprietary-llms": "665031db882e7441abc07db88c9b0c7e483cc7343192ba0bd4944b4d850fb46f",
+    "https://tokenrate.dev/compare/reasoning-models-compared": "9934da101e95ea39a8d8ec0fbc48fba1940cf5744a38086cdcf0d43b285f81d8",
+    "https://tokenrate.dev/compare/long-context-models-compared": "1f5ea7df6a27681126bc0f045b4868e066b88a35e1717823a84766095be9949e",
     "https://tokenrate.dev/compare/claude-opus-5-vs-fable-5": "40aac4f58da51ba74a4be74daf975ba577e9bda01e29d4e1b31f63ee8a06a4b7",
     "https://tokenrate.dev/compare/claude-opus-5-vs-gpt-5-6-sol": "bb2f25be8cef225c9d9f6bcea397801f6e42d78a56dab1d4490d929467cb4a03",
     "https://tokenrate.dev/compare/claude-opus-5-vs-kimi-k3": "47402eab93f6b4ce052ba48f36627a1900f43795fc7fbffc022145aa8a6ff4c7",
@@ -430,41 +430,6 @@
       "hash": "9057870ff1307d3779ae99a0039c95e5597ac137cb35fb08eb934b12cd94d9d6",
       "priority": 1,
       "queuedAt": 1798637376269
-    },
-    "https://tokenrate.dev/models/claude-fable-5": {
-      "hash": "78532408581b0cf4cdab3b794c1cf0272592957fc2a05a6c269f1f66fe8241ae",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/claude-fable-5-1": {
-      "hash": "3fc095becaf5336f0862f38573738e77d8e03aaf0acef367c63db03a2f7b4959",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/claude-haiku-4-5": {
-      "hash": "17aab3d01c0809a295be948783da6a424c1df4f43ddb2825cd712aa4c8554daf",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/claude-haiku-5-5": {
-      "hash": "43e83429b092ab0f6f74b7d65872895ab11361d83b2942bf3c526ed495a93f26",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/claude-mythos-5": {
-      "hash": "180ad5621d3d177e204883c2e0062f323aa926aebbf56b832a39e67f0115cab3",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/claude-mythos-5-1": {
-      "hash": "072b6128c3ef45a8f774de793bc7edbc60744b6ff556a6db3989bc989814aac8",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/claude-opus-4-5": {
-      "hash": "380b0c0e7a7cc7626113e502908b54fb8d332572720b2b133ca4500a6459e4dc",
-      "priority": 1,
-      "queuedAt": 1798516176551
     },
     "https://tokenrate.dev/models/claude-opus-4-6": {
       "hash": "ac04aab95820a2c9aae76e5dff1973665de726c47e784b1067ceab7ce0ab85c9",
@@ -1361,21 +1326,6 @@
       "priority": 1,
       "queuedAt": 1798637376269
     },
-    "https://tokenrate.dev/compare/open-source-vs-proprietary-llms": {
-      "hash": "665031db882e7441abc07db88c9b0c7e483cc7343192ba0bd4944b4d850fb46f",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/reasoning-models-compared": {
-      "hash": "9934da101e95ea39a8d8ec0fbc48fba1940cf5744a38086cdcf0d43b285f81d8",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/compare/long-context-models-compared": {
-      "hash": "1f5ea7df6a27681126bc0f045b4868e066b88a35e1717823a84766095be9949e",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
     "https://tokenrate.dev/blog/cost-optimization": {
       "hash": "2caa943f53180c313d93d0cebfd8527d60140f04c332b0c257e60df8860e8880",
       "priority": 1,
@@ -1554,9 +1504,9 @@
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798793928976,
+  "nextAttemptAt": 1798775930788,
   "lastAttempt": {
-    "at": "2026-12-31T22:00:39.061Z",
+    "at": "2027-01-01T02:58:50.788Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
