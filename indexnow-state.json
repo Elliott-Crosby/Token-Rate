@@ -123,15 +123,15 @@
     "https://tokenrate.dev/models/gpt-5-1-codex-mini": "f13c6ce078d648948b69129c9effc79381681412a4e6cb354790b768b78aa43b",
     "https://tokenrate.dev/models/gpt-5-2": "032eba720b80c7f0c1188d0a749bae31ec4835cf3abb29cc2155cc4f29b6c699",
     "https://tokenrate.dev/models/gpt-5-2-chat": "a3868ac59db34fb8d2073a413548f4e0b565fff83da1eb0346e50b1d55c1cbb5",
-    "https://tokenrate.dev/models/gpt-5-2-codex": "7bc6270f26d84be965aefbebf7f0b71a2bc5ed90eccaa18d80a229772a5b9469",
-    "https://tokenrate.dev/models/gpt-5-2-pro": "fdf334791f77b476a9eb424178807add5185ab7378f9b2af4a3e4eeabbd45343",
-    "https://tokenrate.dev/models/gpt-5-3-codex": "416329115418a32f57c874317387cbbd0021abe2ea43275cc6178f519bcd6b8a",
-    "https://tokenrate.dev/models/gpt-5-4": "f539e478bcb5e8f084fb3bcac4ca5101fe3644155445983ca91b1bc4344369db",
-    "https://tokenrate.dev/models/gpt-5-4-image-2": "12982bfe2fb676ff6c6d34cf9c431857a08c414325ae35f8269b12d161e6d3e3",
-    "https://tokenrate.dev/models/gpt-5-4-mini": "8f1c5def72ec1dc2ceb6ceec2e823a8fec03f7305601c5ee61c12412b82c004b",
-    "https://tokenrate.dev/models/gpt-5-4-nano": "e5d9dfa86870b64bcd19b709613d5fe5849d94b2ebc25a97d0e5f120fdd4f098",
-    "https://tokenrate.dev/models/gpt-5-4-pro": "4404277923b09c25119d2ca6bf1ff63f265275bada89b83bf79806b61e53217c",
-    "https://tokenrate.dev/models/gpt-5-5": "0cb14b986a39f5c2f2f72fa9a474774f8b5c34ac38a56158bf5a5e608ab35d9f",
+    "https://tokenrate.dev/models/gpt-5-2-codex": "90bb62bf8814de14e130f2a17558b179440fd91abb1575c56dd018a4c89b45f1",
+    "https://tokenrate.dev/models/gpt-5-2-pro": "5512bc5d4ae973f2cb9ef7b85922c736d01bbd38ef9ab7c3b45927ccade286bf",
+    "https://tokenrate.dev/models/gpt-5-3-codex": "6f5e22a6b684ae1e883f8f4d7a14e726ae7d8d5c4d6c0b8b9236d3e1610e01e5",
+    "https://tokenrate.dev/models/gpt-5-4": "dac1969ecb1e15f9bb1d0f1104d6b660eb7789698bb9bd9174ba7f0b79a3cad8",
+    "https://tokenrate.dev/models/gpt-5-4-image-2": "eb5d028a56f6a806094f5773c4acfaf064269c16631ca08a87b2aaed656a7ce1",
+    "https://tokenrate.dev/models/gpt-5-4-mini": "b130b18c15932b53ed6983b42910146ea83186a9fe68786bb476ac789c5ccb5e",
+    "https://tokenrate.dev/models/gpt-5-4-nano": "9136c31db0eb8673489424bfa0709079b61b83d402108bdafaac7f49e3d87bbf",
+    "https://tokenrate.dev/models/gpt-5-4-pro": "2d51ed94ee5ae83e03a53fe5a37690b1b4c855b044040a971a9514b4a42ef9fb",
+    "https://tokenrate.dev/models/gpt-5-5": "d6ea46f9a09174fdfe8d3ae97fdcabb23bd4aabec54486d83c3fdb3445a26831",
     "https://tokenrate.dev/models/gpt-5-5-pro": "e88c63b7692773af8f67f25e19f284588f598545a82755c5ba0bc2f85238c950",
     "https://tokenrate.dev/models/gpt-5-6-cyber": "0e3e76293043b5086443363a6563505220b0912fea0bd2e6e0303698bf53bac1",
     "https://tokenrate.dev/models/gpt-5-6-luna": "7071d6560bd4a206bb3c393289ba11cf74c17c239aeffa6665fc8689c311ae50",
@@ -328,7 +328,8 @@
     "https://tokenrate.dev/blog/building/rag-cost-per-query": "b42827748b6d4bda14b34188c8af86f69f8bdb8c5a849ae1e317dd09ead098b5",
     "https://tokenrate.dev/blog/comparisons/ai-coding-assistant-pricing-comparison": "af4d01ca2bbcbeb519d6ced9c9eb0e1d5912bd7d7124b45b04324ee717ddea32",
     "https://tokenrate.dev/blog/cost-optimization/free-ai-apis-and-limits": "9460a1f5668eb1a1d7eab14650fbb36a01685b9f0a00b549a29479d1c65d5917",
-    "https://tokenrate.dev/blog/providers/deepseek-v4-1-flash-pricing": "4f987bb145ea2d348a92daaaedcfa83a0057ab5f7909d7b71ef29c1db604b56e"
+    "https://tokenrate.dev/blog/providers/deepseek-v4-1-flash-pricing": "4f987bb145ea2d348a92daaaedcfa83a0057ab5f7909d7b71ef29c1db604b56e",
+    "https://tokenrate.dev/models/solar-mini4": "59dfed3d4bf4135396ca1c1c6e50a37bf82a57883e5a7814c066d797fb79ed3a"
   },
   "pending": {
     "https://tokenrate.dev/privacy": {
@@ -618,51 +619,6 @@
     },
     "https://tokenrate.dev/models/gpt-5-nano": {
       "hash": "43148e6f2e0ea83541c1fdcbd0aed2ef8a04a7064b7de56f729ee60effde93f6",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-2-codex": {
-      "hash": "90bb62bf8814de14e130f2a17558b179440fd91abb1575c56dd018a4c89b45f1",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-2-pro": {
-      "hash": "5512bc5d4ae973f2cb9ef7b85922c736d01bbd38ef9ab7c3b45927ccade286bf",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-3-codex": {
-      "hash": "6f5e22a6b684ae1e883f8f4d7a14e726ae7d8d5c4d6c0b8b9236d3e1610e01e5",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-4": {
-      "hash": "dac1969ecb1e15f9bb1d0f1104d6b660eb7789698bb9bd9174ba7f0b79a3cad8",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-4-image-2": {
-      "hash": "eb5d028a56f6a806094f5773c4acfaf064269c16631ca08a87b2aaed656a7ce1",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-4-mini": {
-      "hash": "b130b18c15932b53ed6983b42910146ea83186a9fe68786bb476ac789c5ccb5e",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-4-nano": {
-      "hash": "9136c31db0eb8673489424bfa0709079b61b83d402108bdafaac7f49e3d87bbf",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-4-pro": {
-      "hash": "2d51ed94ee5ae83e03a53fe5a37690b1b4c855b044040a971a9514b4a42ef9fb",
-      "priority": 1,
-      "queuedAt": 1798516176551
-    },
-    "https://tokenrate.dev/models/gpt-5-5": {
-      "hash": "d6ea46f9a09174fdfe8d3ae97fdcabb23bd4aabec54486d83c3fdb3445a26831",
       "priority": 1,
       "queuedAt": 1798516176551
     },
@@ -1325,18 +1281,13 @@
       "hash": "f33a7ece56e9702f87d501959242a0b922803cb351e4f3082e6359928d018c6d",
       "priority": 1,
       "queuedAt": 1798637376269
-    },
-    "https://tokenrate.dev/models/solar-mini4": {
-      "hash": "59dfed3d4bf4135396ca1c1c6e50a37bf82a57883e5a7814c066d797fb79ed3a",
-      "priority": 0,
-      "queuedAt": 1798894388755
     }
   },
   "batchSize": 10,
   "failures": 0,
-  "nextAttemptAt": 1798915988755,
+  "nextAttemptAt": 1798897990741,
   "lastAttempt": {
-    "at": "2027-01-02T08:12:54.912Z",
+    "at": "2027-01-02T12:53:10.741Z",
     "status": 200,
     "urlCount": 10,
     "ok": true
