@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T14:13:30.099Z",
+  "checkedAt": "2027-01-02T12:49:51.892Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -3549,9 +3549,9 @@
       "canonical": "google/gemma-4-26b-a4b-it-20260403",
       "billing": "Standard",
       "variant": false,
-      "input": 0.0455,
-      "output": 0.221,
-      "read": 0.02275,
+      "input": 0.032878,
+      "output": 0.120553,
+      "read": 0.009225,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3568,7 +3568,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-30T13:26:38.295Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "google/gemma-4-26b-a4b-it:tee",
@@ -3607,9 +3607,9 @@
       "canonical": "google/gemma-4-31b-it-20260402",
       "billing": "Standard",
       "variant": false,
-      "input": 0.059,
-      "output": 0.098,
-      "read": 0.029,
+      "input": 0.083,
+      "output": 0.14,
+      "read": 0.042,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -3626,7 +3626,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-31T13:41:57.259Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "google/gemma-4-31b-it:tee",
@@ -3773,15 +3773,15 @@
       "canonical": "meta-llama/llama-3.1-8b-instruct",
       "billing": "Standard",
       "variant": false,
-      "input": 0.02,
-      "output": 0.04,
-      "read": null,
+      "input": 0.05,
+      "output": 0.08,
+      "read": 0.025,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 131072,
-      "maxOutput": 16384,
+      "maxOutput": 117964,
       "created": 1721692800,
       "quality": null,
       "inputs": [
@@ -3790,7 +3790,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-24T12:58:58.099Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "meta-llama/llama-3.2-3b-instruct",
@@ -4221,9 +4221,9 @@
       "canonical": "mistralai/mistral-5-flash-20261217",
       "billing": "Standard",
       "variant": false,
-      "input": 0.084,
-      "output": 0.24,
-      "read": 0.01,
+      "input": 0.168,
+      "output": 0.48,
+      "read": 0.02,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -4239,7 +4239,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "mistralai/mistral-5-nano",
@@ -4249,9 +4249,9 @@
       "canonical": "mistralai/mistral-5-nano-20261217",
       "billing": "Standard",
       "variant": false,
-      "input": 0.042,
-      "output": 0.12,
-      "read": 0.005,
+      "input": 0.084,
+      "output": 0.24,
+      "read": 0.01,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -4267,7 +4267,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-24T12:58:58.099Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -4279,7 +4279,7 @@
       "variant": true,
       "input": 0.5,
       "output": 1.5,
-      "read": null,
+      "read": 0.05,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -4296,7 +4296,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-27T12:24:07.585Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "mistralai/mistral-large-2512:batch",
@@ -4365,7 +4365,7 @@
       "variant": false,
       "input": 1.5,
       "output": 7.5,
-      "read": null,
+      "read": 0.15,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -4382,7 +4382,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "mistralai/mistral-medium-3-5:batch",
@@ -4394,7 +4394,7 @@
       "variant": true,
       "input": 0.75,
       "output": 3.75,
-      "read": null,
+      "read": 0.075,
       "write": null,
       "write1h": null,
       "tiered": false,
@@ -4411,7 +4411,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-19T11:15:42.600Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "mistralai/mistral-nemo",
@@ -8663,8 +8663,8 @@
       "canonical": "qwen/qwen3-coder-30b-a3b-instruct",
       "billing": "Standard",
       "variant": false,
-      "input": 0.07,
-      "output": 0.28,
+      "input": 0.15,
+      "output": 0.6,
       "read": null,
       "write": null,
       "write1h": null,
@@ -8680,7 +8680,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-29T14:16:20.912Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "qwen/qwen3-coder-flash",
@@ -10150,6 +10150,33 @@
       "updatedAt": "2026-12-19T11:15:42.600Z"
     },
     {
+      "id": "upstage/solar-mini4",
+      "slug": "solar-mini4",
+      "name": "Solar Mini 4",
+      "creator": "upstage",
+      "canonical": "upstage/solar-mini4-20260922",
+      "billing": "Standard",
+      "variant": false,
+      "input": 0.05,
+      "output": 0.2,
+      "read": 0.005,
+      "write": null,
+      "write1h": null,
+      "tiered": false,
+      "request": null,
+      "context": 524288,
+      "maxOutput": 131072,
+      "created": 1790160358,
+      "quality": null,
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "updatedAt": "2027-01-02T12:49:51.892Z"
+    },
+    {
       "id": "upstage/solar-pro-4-contributor",
       "slug": "solar-pro-4-contributor",
       "name": "Solar Pro 4 Contributor",
@@ -10744,15 +10771,15 @@
       "canonical": "z-ai/glm-5.1-20260406",
       "billing": "Standard",
       "variant": false,
-      "input": 1.95,
-      "output": 6.2,
-      "read": 0.312,
+      "input": 1.19,
+      "output": 3.74,
+      "read": 0.6,
       "write": null,
       "write1h": null,
       "tiered": false,
       "request": null,
       "context": 204800,
-      "maxOutput": 65535,
+      "maxOutput": 131072,
       "created": 1775578025,
       "quality": null,
       "inputs": [
@@ -10761,7 +10788,7 @@
       "outputs": [
         "text"
       ],
-      "updatedAt": "2026-12-27T12:24:07.585Z"
+      "updatedAt": "2027-01-02T12:49:51.892Z"
     },
     {
       "id": "z-ai/glm-5.1:tee",
